@@ -67,7 +67,7 @@ python -m drn.transfer --suite exchange --shuffle-seed 90277
 
 ## 扩容混训
 
-准备好正文后，仅在缺少 `examples/training/expanded.jsonl` 时运行 `python -m examples.source.expand`。生成文件不纳入 Git。
+[扩展课程](../examples/training/expanded.jsonl) 已随仓库提供。如需重新生成，请在独立目录准备正文并运行 `python -m examples.source.expand`，生成器不会覆盖已有文件。
 
 [离线编制器](../examples/source/expand.py) 保留 Clear 的 5,718 条示范，增加 39,042 条短串复述、33,600 条带线索补全、36,000 条情境问答，生成 114,360 条不同的自然语言指令。新增复述来自训练正文早期部分，补全沿用训练线索并变化表达，问答使用新物品与属性组合。20 倍是不同指令数，不是 20 倍独立概念。训练不读取编制器、题型或参考测验。运行和断点约束见 [后台控制](../research/README.md)。
 

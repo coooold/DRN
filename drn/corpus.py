@@ -3,7 +3,9 @@
 import hashlib
 import json
 import os
+import shutil
 import subprocess
+import tempfile
 import unicodedata
 from pathlib import Path
 
@@ -34,6 +36,23 @@ def normalize(line):
     return b" ".join(ascii_text.split()).translate(None, bytes(range(32)) + b"\x7f")
 
 
+def restore_parts(src, checksum):
+    """Prefer the bundled bytes; only a missing bundle permits download."""
+    parts = sorted((ROOT / "data" / "wikitext").glob(src.name + ".[0-9][0-9][0-9]"))
+    if not parts:
+        return False
+    with tempfile.TemporaryDirectory(dir=src.parent) as directory:
+        tmp = Path(directory) / src.name
+        with tmp.open("wb") as out:
+            for part in parts:
+                with part.open("rb") as stream:
+                    shutil.copyfileobj(stream, out)
+        if digest(tmp) != checksum:
+            raise ValueError(f"Incomplete or corrupt WikiText parts: {src.name}")
+        os.replace(tmp, src)
+    return True
+
+
 def main():
     import pyarrow.parquet as pq
 
@@ -54,7 +73,9 @@ def main():
                 if not name.startswith(split + "-"):
                     continue
                 src = raw / (name + ".parquet")
-                if not src.exists() or digest(src) != checksum:
+                if (not src.exists() or digest(src) != checksum) and not restore_parts(
+                    src, checksum
+                ):
                     subprocess.run(
                         [
                             "curl",

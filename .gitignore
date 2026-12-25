@@ -9,11 +9,10 @@ __pycache__/
 *.tmp
 .env
 
-# Local data, generated courses and single-lineage state
+# Materialized corpus, local archives and single-lineage state
 /archive/
 /corpus/
 /evolution/
-/examples/training/expanded.jsonl
 /research/*
 !/research/README.md
 *.npz
