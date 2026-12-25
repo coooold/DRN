@@ -1,0 +1,134 @@
+drn/__main__.py
+  s_09f78a95026960::t_355012b91a63bb 33,82
+drn/clear_run.py
+  s_48697a4903c3d2::t_ac0a93b893d899 86-92,119,215
+drn/transfer.py
+  s_33eb78fd304db4::t_db4d0b0cf81d30 100,102,107
+  s_e960e0c3848070::t_9bc873cfd8c47a 3-4,42-43,117-123,136-138,146
+drn/live.py
+  s_09f78a95026960::t_54241eaac75873 1-8,10-26,28-31,33-153
+drn/listening.py
+  s_33eb78fd304db4::t_1668e1ccc33724 1-13,15-28,40-61,64-85,89-93,105-109,117,149-151,162-176,182-197,203-219,225-227,272-277,280-303,313-314,325-327
+Makefile
+  s_04752a77db5da5::t_9b5f1e9bb9ae97 9-13
+  s_09f78a95026960::t_70b51e6f022673 14
+drn/validation.py
+  s_e960e0c3848070::t_e09e4580c11706 6,100,149-152
+  s_b73c64a09bb9f0::t_b3ad851e93c7f5 28-34,39-47,54-69,78-81,84-85,99,108,116-120,123-125
+drn/association.metal
+  s_e960e0c3848070::t_d6a4f84f9e58b0 556,656,661-664,666
+  s_0fe894584f65a1::t_ed3bd63cc83cc3 650-655,708-710
+drn/microscopy.py
+  s_48697a4903c3d2::t_f9f3b5a053c0ca 272
+drn/development.py
+  s_e960e0c3848070::t_567b0f7143613b 163,178,182,247-250
+drn/lineage.py
+  s_33eb78fd304db4::t_cf4ff1df55cec9 350,444-448
+  s_0fe894584f65a1::t_5ab73da908e4ce 76-90,93-102,316-319,336-338,388
+drn/play.py
+  s_09f78a95026960::t_da4e4f849e7d35 6-7,11-12,16-22,26-28,32-36
+drn/atlas.py
+  s_0fe894584f65a1::t_8a2deb67ab3c5a 40-54,181-207
+drn/capacity.py
+  s_b73c64a09bb9f0::t_7efed7b2109eb8 1,3-7
+drn/compact.metal
+  s_0fe894584f65a1::t_4d2ea21b37ebb7 4-11,24-25,27,65-71,84-85,108-110,113-114,143,157,169-171,177-178,209-210,246-252,359-360,373,375,411-413
+drn/completion.py
+  s_b73c64a09bb9f0::t_7a473643ed212c 1-5,17-22,24-33
+drn/continuation.py
+  s_b73c64a09bb9f0::t_c91e116cdbfeef 1-8
+drn/core.py
+  s_0fe894584f65a1::t_200a0332439ea3 16-17,177-181,193-209,282-285,309-310,471-476,478-481
+drn/instruct.py
+  s_b73c64a09bb9f0::t_38bd24349e2be9 83-89,175,201-203,207-209,212,214,233,241
+drn/metric.metal
+  s_0fe894584f65a1::t_12f3e62ad45ade 11-23,25-26,30-31,38-43,58-63,79-80,103-104,141-142,144-149
+drn/mixed.py
+  s_0fe894584f65a1::t_3e6d8cf6fb494e 113,115-118,122-123,128-129,131,166,208-216,233-237,249-253,271,278-284,298-312,317-321,343,345
+drn/recall.py
+  s_b73c64a09bb9f0::t_dcd18305597d90 1-15,20-30,34-38,40
+drn/scoring.py
+  s_b73c64a09bb9f0::t_8edd925dcf28eb 1-7,53-54,69-74,83,87-88
+drn/stability.py
+  s_b73c64a09bb9f0::t_6adf49a17b78c6 1,3-7
+experiments/basket.metal
+  s_e960e0c3848070::t_213496e4b53049 5-14,16,18-21,23-25,27-35
+experiments/coexist.py
+  s_0fe894584f65a1::t_3ca6cf65bcd664 25-26,40-43,46,57,63,212
+experiments/expanded_mix.py
+  s_e960e0c3848070::t_9d3bea91a563ea 1-4,7-11,13-14,20-23,45-56,58-59,64-67,70-75,79-81,88
+experiments/inhibit.py
+  s_0fe894584f65a1::t_0a75b775c9286a 17-41,43,57,63,164-168,370-378,587-598,610
+experiments/inhibitory.metal
+  s_e960e0c3848070::t_450e6d89a684ae 4-10,15-20
+experiments/interneurons.metal
+  s_e960e0c3848070::t_c65893321422d2 4-6,10-12,14-19
+experiments/precision.py
+  s_0fe894584f65a1::t_a7aed808b5ecb8 1-7,10-14,16-18,21-25,27-37,39-54,56-71,73-75,78-88
+experiments/scale_mix.py
+  s_0fe894584f65a1::t_83943c1d1c8a90 1-26,28-63,65-77,82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "d7cb60f1e1779be6d123ead800438d01376fa56f",
+  "prompts": {},
+  "sessions": {
+    "s_04752a77db5da5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a27d-a7cb-7560-8a24-73d72d094503",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    },
+    "s_09f78a95026960": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a1de-054c-7521-9953-fbf08bb9c2b9",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    },
+    "s_0fe894584f65a1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a76c-f6cb-71d0-98ca-3ff63ab7bc8a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    },
+    "s_33eb78fd304db4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a364-3873-7603-bf11-b028e43662ab",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    },
+    "s_48697a4903c3d2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a373-18ea-7f12-b6d6-55c62e30b3d5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    },
+    "s_b73c64a09bb9f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a2b2-8712-70d0-902d-4e29ac8a9c8c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    },
+    "s_e960e0c3848070": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a202-4535-73f3-a72e-55ea56d9c287",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "fangming <fangming@didiglobal.com>"
+    }
+  }
+}
