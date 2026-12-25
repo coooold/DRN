@@ -46,6 +46,6 @@ make smoke            # 临时网络：编译、输入一个字符并检查状�
 python -m drn.corpus  # 从仓库分块离线生成正文，仅首次准备时运行
 ```
 
-仓库包含训练数据，**不包含已训练权重**。冒烟测试不创建正式模型。已有校验通过的本地主线时，可用 `make stats` 查看状态，或用 `make instruct` 交互。训练期间不要重建正文。
+仓库只包含 **阶段 380 的全模型**：[权重](evolution/stage-00000380/model.npz) · [训练报告](evolution/stage-00000380/report.json)。`evolution/live` 指向这一阶段。用 `make stats` 校验模型，`make demo` 运行示例，或用 `make instruct` 交互。训练期间不要重建正文或用 Git 切换模型。
 
 [网络结构](docs/architecture.md) · [课程与训练](docs/training.md) · [交互与评测](docs/evaluation.md) · [研究原型](experiments/README.md) · [后台控制](research/README.md)

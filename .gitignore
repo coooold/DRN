@@ -12,7 +12,14 @@ __pycache__/
 # Materialized corpus, local archives and single-lineage state
 /archive/
 /corpus/
-/evolution/
 /research/*
 !/research/README.md
 *.npz
+
+# Publish only the verified stage 380 live checkpoint
+/evolution/*
+!/evolution/live
+!/evolution/stage-00000380/
+/evolution/stage-00000380/*
+!/evolution/stage-00000380/model.npz
+!/evolution/stage-00000380/report.json
