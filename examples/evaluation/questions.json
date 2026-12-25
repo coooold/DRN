@@ -1,0 +1,24 @@
+{
+  "groups": {
+    "novel_wording": {
+      "size": 24,
+      "paired": true
+    },
+    "new_relation": {
+      "size": 24,
+      "paired": true
+    },
+    "numbers_seen": {
+      "size": 20,
+      "paired": true
+    },
+    "numbers_novel": {
+      "size": 40,
+      "paired": true
+    },
+    "numbers_rephrased": {
+      "size": 40,
+      "paired": true
+    }
+  }
+}

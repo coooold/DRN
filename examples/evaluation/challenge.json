@@ -1,0 +1,43 @@
+{
+  "groups": {
+    "codes_seen": {
+      "size": 16
+    },
+    "codes_novel": {
+      "size": 32
+    },
+    "symbols_seen": {
+      "size": 16
+    },
+    "symbols_novel": {
+      "size": 64
+    },
+    "larger_seen": {
+      "size": 16
+    },
+    "larger_novel": {
+      "size": 26
+    },
+    "category_seen": {
+      "size": 16
+    },
+    "category_novel": {
+      "size": 32
+    },
+    "relations_seen": {
+      "size": 24,
+      "paired": true
+    },
+    "relations_novel": {
+      "size": 40,
+      "paired": true
+    },
+    "symbol_unseen": {
+      "size": 16
+    },
+    "chain": {
+      "size": 8,
+      "paired": true
+    }
+  }
+}

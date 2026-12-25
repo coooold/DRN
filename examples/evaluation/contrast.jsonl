@@ -1,0 +1,640 @@
+{"instruction": "Is this number even: 10?", "response": "yes"}
+{"instruction": "Is this number odd: 10?", "response": "no"}
+{"instruction": "Is this number even: 11?", "response": "no"}
+{"instruction": "Is this number odd: 11?", "response": "yes"}
+{"instruction": "Is this number even: 12?", "response": "yes"}
+{"instruction": "Is this number odd: 12?", "response": "no"}
+{"instruction": "Is this number even: 13?", "response": "no"}
+{"instruction": "Is this number odd: 13?", "response": "yes"}
+{"instruction": "Is this number even: 14?", "response": "yes"}
+{"instruction": "Is this number odd: 14?", "response": "no"}
+{"instruction": "Is this number even: 15?", "response": "no"}
+{"instruction": "Is this number odd: 15?", "response": "yes"}
+{"instruction": "Is this number even: 16?", "response": "yes"}
+{"instruction": "Is this number odd: 16?", "response": "no"}
+{"instruction": "Is this number even: 17?", "response": "no"}
+{"instruction": "Is this number odd: 17?", "response": "yes"}
+{"instruction": "Is this number even: 18?", "response": "yes"}
+{"instruction": "Is this number odd: 18?", "response": "no"}
+{"instruction": "Is this number even: 19?", "response": "no"}
+{"instruction": "Is this number odd: 19?", "response": "yes"}
+{"instruction": "Is this number even: 20?", "response": "yes"}
+{"instruction": "Is this number odd: 20?", "response": "no"}
+{"instruction": "Is this number even: 21?", "response": "no"}
+{"instruction": "Is this number odd: 21?", "response": "yes"}
+{"instruction": "Is this number even: 22?", "response": "yes"}
+{"instruction": "Is this number odd: 22?", "response": "no"}
+{"instruction": "Is this number even: 23?", "response": "no"}
+{"instruction": "Is this number odd: 23?", "response": "yes"}
+{"instruction": "Is this number even: 24?", "response": "yes"}
+{"instruction": "Is this number odd: 24?", "response": "no"}
+{"instruction": "Is this number even: 25?", "response": "no"}
+{"instruction": "Is this number odd: 25?", "response": "yes"}
+{"instruction": "Is this number even: 26?", "response": "yes"}
+{"instruction": "Is this number odd: 26?", "response": "no"}
+{"instruction": "Is this number even: 27?", "response": "no"}
+{"instruction": "Is this number odd: 27?", "response": "yes"}
+{"instruction": "Is this number even: 28?", "response": "yes"}
+{"instruction": "Is this number odd: 28?", "response": "no"}
+{"instruction": "Is this number even: 29?", "response": "no"}
+{"instruction": "Is this number odd: 29?", "response": "yes"}
+{"instruction": "Is this number even: 30?", "response": "yes"}
+{"instruction": "Is this number odd: 30?", "response": "no"}
+{"instruction": "Is this number even: 31?", "response": "no"}
+{"instruction": "Is this number odd: 31?", "response": "yes"}
+{"instruction": "Is this number even: 32?", "response": "yes"}
+{"instruction": "Is this number odd: 32?", "response": "no"}
+{"instruction": "Is this number even: 33?", "response": "no"}
+{"instruction": "Is this number odd: 33?", "response": "yes"}
+{"instruction": "Is this number even: 34?", "response": "yes"}
+{"instruction": "Is this number odd: 34?", "response": "no"}
+{"instruction": "Is this number even: 35?", "response": "no"}
+{"instruction": "Is this number odd: 35?", "response": "yes"}
+{"instruction": "Is this number even: 36?", "response": "yes"}
+{"instruction": "Is this number odd: 36?", "response": "no"}
+{"instruction": "Is this number even: 37?", "response": "no"}
+{"instruction": "Is this number odd: 37?", "response": "yes"}
+{"instruction": "Is this number even: 38?", "response": "yes"}
+{"instruction": "Is this number odd: 38?", "response": "no"}
+{"instruction": "Is this number even: 39?", "response": "no"}
+{"instruction": "Is this number odd: 39?", "response": "yes"}
+{"instruction": "Is this number even: 40?", "response": "yes"}
+{"instruction": "Is this number odd: 40?", "response": "no"}
+{"instruction": "Is this number even: 41?", "response": "no"}
+{"instruction": "Is this number odd: 41?", "response": "yes"}
+{"instruction": "Is this number even: 42?", "response": "yes"}
+{"instruction": "Is this number odd: 42?", "response": "no"}
+{"instruction": "Is this number even: 43?", "response": "no"}
+{"instruction": "Is this number odd: 43?", "response": "yes"}
+{"instruction": "Is this number even: 44?", "response": "yes"}
+{"instruction": "Is this number odd: 44?", "response": "no"}
+{"instruction": "Is this number even: 45?", "response": "no"}
+{"instruction": "Is this number odd: 45?", "response": "yes"}
+{"instruction": "Is this number even: 46?", "response": "yes"}
+{"instruction": "Is this number odd: 46?", "response": "no"}
+{"instruction": "Is this number even: 47?", "response": "no"}
+{"instruction": "Is this number odd: 47?", "response": "yes"}
+{"instruction": "Is this number even: 48?", "response": "yes"}
+{"instruction": "Is this number odd: 48?", "response": "no"}
+{"instruction": "Is this number even: 49?", "response": "no"}
+{"instruction": "Is this number odd: 49?", "response": "yes"}
+{"instruction": "Is this number even: 50?", "response": "yes"}
+{"instruction": "Is this number odd: 50?", "response": "no"}
+{"instruction": "Is this number even: 51?", "response": "no"}
+{"instruction": "Is this number odd: 51?", "response": "yes"}
+{"instruction": "Is this number even: 52?", "response": "yes"}
+{"instruction": "Is this number odd: 52?", "response": "no"}
+{"instruction": "Is this number even: 53?", "response": "no"}
+{"instruction": "Is this number odd: 53?", "response": "yes"}
+{"instruction": "Is this number even: 54?", "response": "yes"}
+{"instruction": "Is this number odd: 54?", "response": "no"}
+{"instruction": "Is this number even: 55?", "response": "no"}
+{"instruction": "Is this number odd: 55?", "response": "yes"}
+{"instruction": "Is this number even: 56?", "response": "yes"}
+{"instruction": "Is this number odd: 56?", "response": "no"}
+{"instruction": "Is this number even: 57?", "response": "no"}
+{"instruction": "Is this number odd: 57?", "response": "yes"}
+{"instruction": "Is this number even: 58?", "response": "yes"}
+{"instruction": "Is this number odd: 58?", "response": "no"}
+{"instruction": "Is this number even: 59?", "response": "no"}
+{"instruction": "Is this number odd: 59?", "response": "yes"}
+{"instruction": "Is this number even: 60?", "response": "yes"}
+{"instruction": "Is this number odd: 60?", "response": "no"}
+{"instruction": "Is this number even: 61?", "response": "no"}
+{"instruction": "Is this number odd: 61?", "response": "yes"}
+{"instruction": "Is this number even: 62?", "response": "yes"}
+{"instruction": "Is this number odd: 62?", "response": "no"}
+{"instruction": "Is this number even: 63?", "response": "no"}
+{"instruction": "Is this number odd: 63?", "response": "yes"}
+{"instruction": "Is this number even: 64?", "response": "yes"}
+{"instruction": "Is this number odd: 64?", "response": "no"}
+{"instruction": "Is this number even: 65?", "response": "no"}
+{"instruction": "Is this number odd: 65?", "response": "yes"}
+{"instruction": "Is this number even: 66?", "response": "yes"}
+{"instruction": "Is this number odd: 66?", "response": "no"}
+{"instruction": "Is this number even: 67?", "response": "no"}
+{"instruction": "Is this number odd: 67?", "response": "yes"}
+{"instruction": "Is this number even: 68?", "response": "yes"}
+{"instruction": "Is this number odd: 68?", "response": "no"}
+{"instruction": "Is this number even: 69?", "response": "no"}
+{"instruction": "Is this number odd: 69?", "response": "yes"}
+{"instruction": "Is this number even: 70?", "response": "yes"}
+{"instruction": "Is this number odd: 70?", "response": "no"}
+{"instruction": "Is this number even: 71?", "response": "no"}
+{"instruction": "Is this number odd: 71?", "response": "yes"}
+{"instruction": "Is this number even: 72?", "response": "yes"}
+{"instruction": "Is this number odd: 72?", "response": "no"}
+{"instruction": "Is this number even: 73?", "response": "no"}
+{"instruction": "Is this number odd: 73?", "response": "yes"}
+{"instruction": "Is this number even: 74?", "response": "yes"}
+{"instruction": "Is this number odd: 74?", "response": "no"}
+{"instruction": "Is this number even: 75?", "response": "no"}
+{"instruction": "Is this number odd: 75?", "response": "yes"}
+{"instruction": "Is this number even: 76?", "response": "yes"}
+{"instruction": "Is this number odd: 76?", "response": "no"}
+{"instruction": "Is this number even: 77?", "response": "no"}
+{"instruction": "Is this number odd: 77?", "response": "yes"}
+{"instruction": "Is this number even: 78?", "response": "yes"}
+{"instruction": "Is this number odd: 78?", "response": "no"}
+{"instruction": "Is this number even: 79?", "response": "no"}
+{"instruction": "Is this number odd: 79?", "response": "yes"}
+{"instruction": "Is this number even: 80?", "response": "yes"}
+{"instruction": "Is this number odd: 80?", "response": "no"}
+{"instruction": "Is this number even: 81?", "response": "no"}
+{"instruction": "Is this number odd: 81?", "response": "yes"}
+{"instruction": "Is this number even: 82?", "response": "yes"}
+{"instruction": "Is this number odd: 82?", "response": "no"}
+{"instruction": "Is this number even: 83?", "response": "no"}
+{"instruction": "Is this number odd: 83?", "response": "yes"}
+{"instruction": "Is this number even: 84?", "response": "yes"}
+{"instruction": "Is this number odd: 84?", "response": "no"}
+{"instruction": "Is this number even: 85?", "response": "no"}
+{"instruction": "Is this number odd: 85?", "response": "yes"}
+{"instruction": "Is this number even: 86?", "response": "yes"}
+{"instruction": "Is this number odd: 86?", "response": "no"}
+{"instruction": "Is this number even: 87?", "response": "no"}
+{"instruction": "Is this number odd: 87?", "response": "yes"}
+{"instruction": "Is this number even: 88?", "response": "yes"}
+{"instruction": "Is this number odd: 88?", "response": "no"}
+{"instruction": "Is this number even: 89?", "response": "no"}
+{"instruction": "Is this number odd: 89?", "response": "yes"}
+{"instruction": "Is this number even: 1000?", "response": "yes"}
+{"instruction": "Is this number odd: 1000?", "response": "no"}
+{"instruction": "Is this number even: 1001?", "response": "no"}
+{"instruction": "Is this number odd: 1001?", "response": "yes"}
+{"instruction": "Is this number even: 1002?", "response": "yes"}
+{"instruction": "Is this number odd: 1002?", "response": "no"}
+{"instruction": "Is this number even: 1003?", "response": "no"}
+{"instruction": "Is this number odd: 1003?", "response": "yes"}
+{"instruction": "Is this number even: 1004?", "response": "yes"}
+{"instruction": "Is this number odd: 1004?", "response": "no"}
+{"instruction": "Is this number even: 1005?", "response": "no"}
+{"instruction": "Is this number odd: 1005?", "response": "yes"}
+{"instruction": "Is this number even: 1006?", "response": "yes"}
+{"instruction": "Is this number odd: 1006?", "response": "no"}
+{"instruction": "Is this number even: 1007?", "response": "no"}
+{"instruction": "Is this number odd: 1007?", "response": "yes"}
+{"instruction": "Is this number even: 1008?", "response": "yes"}
+{"instruction": "Is this number odd: 1008?", "response": "no"}
+{"instruction": "Is this number even: 1009?", "response": "no"}
+{"instruction": "Is this number odd: 1009?", "response": "yes"}
+{"instruction": "Is this number even: 1010?", "response": "yes"}
+{"instruction": "Is this number odd: 1010?", "response": "no"}
+{"instruction": "Is this number even: 1011?", "response": "no"}
+{"instruction": "Is this number odd: 1011?", "response": "yes"}
+{"instruction": "Is this number even: 1012?", "response": "yes"}
+{"instruction": "Is this number odd: 1012?", "response": "no"}
+{"instruction": "Is this number even: 1013?", "response": "no"}
+{"instruction": "Is this number odd: 1013?", "response": "yes"}
+{"instruction": "Is this number even: 1014?", "response": "yes"}
+{"instruction": "Is this number odd: 1014?", "response": "no"}
+{"instruction": "Is this number even: 1015?", "response": "no"}
+{"instruction": "Is this number odd: 1015?", "response": "yes"}
+{"instruction": "Is this number even: 1016?", "response": "yes"}
+{"instruction": "Is this number odd: 1016?", "response": "no"}
+{"instruction": "Is this number even: 1017?", "response": "no"}
+{"instruction": "Is this number odd: 1017?", "response": "yes"}
+{"instruction": "Is this number even: 1018?", "response": "yes"}
+{"instruction": "Is this number odd: 1018?", "response": "no"}
+{"instruction": "Is this number even: 1019?", "response": "no"}
+{"instruction": "Is this number odd: 1019?", "response": "yes"}
+{"instruction": "Is this number even: 1020?", "response": "yes"}
+{"instruction": "Is this number odd: 1020?", "response": "no"}
+{"instruction": "Is this number even: 1021?", "response": "no"}
+{"instruction": "Is this number odd: 1021?", "response": "yes"}
+{"instruction": "Is this number even: 1022?", "response": "yes"}
+{"instruction": "Is this number odd: 1022?", "response": "no"}
+{"instruction": "Is this number even: 1023?", "response": "no"}
+{"instruction": "Is this number odd: 1023?", "response": "yes"}
+{"instruction": "Is this number even: 1024?", "response": "yes"}
+{"instruction": "Is this number odd: 1024?", "response": "no"}
+{"instruction": "Is this number even: 1025?", "response": "no"}
+{"instruction": "Is this number odd: 1025?", "response": "yes"}
+{"instruction": "Is this number even: 1026?", "response": "yes"}
+{"instruction": "Is this number odd: 1026?", "response": "no"}
+{"instruction": "Is this number even: 1027?", "response": "no"}
+{"instruction": "Is this number odd: 1027?", "response": "yes"}
+{"instruction": "Is this number even: 1028?", "response": "yes"}
+{"instruction": "Is this number odd: 1028?", "response": "no"}
+{"instruction": "Is this number even: 1029?", "response": "no"}
+{"instruction": "Is this number odd: 1029?", "response": "yes"}
+{"instruction": "Is this number even: 1030?", "response": "yes"}
+{"instruction": "Is this number odd: 1030?", "response": "no"}
+{"instruction": "Is this number even: 1031?", "response": "no"}
+{"instruction": "Is this number odd: 1031?", "response": "yes"}
+{"instruction": "Is this number even: 1032?", "response": "yes"}
+{"instruction": "Is this number odd: 1032?", "response": "no"}
+{"instruction": "Is this number even: 1033?", "response": "no"}
+{"instruction": "Is this number odd: 1033?", "response": "yes"}
+{"instruction": "Is this number even: 1034?", "response": "yes"}
+{"instruction": "Is this number odd: 1034?", "response": "no"}
+{"instruction": "Is this number even: 1035?", "response": "no"}
+{"instruction": "Is this number odd: 1035?", "response": "yes"}
+{"instruction": "Is this number even: 1036?", "response": "yes"}
+{"instruction": "Is this number odd: 1036?", "response": "no"}
+{"instruction": "Is this number even: 1037?", "response": "no"}
+{"instruction": "Is this number odd: 1037?", "response": "yes"}
+{"instruction": "Is this number even: 1038?", "response": "yes"}
+{"instruction": "Is this number odd: 1038?", "response": "no"}
+{"instruction": "Is this number even: 1039?", "response": "no"}
+{"instruction": "Is this number odd: 1039?", "response": "yes"}
+{"instruction": "Is this number even: 1040?", "response": "yes"}
+{"instruction": "Is this number odd: 1040?", "response": "no"}
+{"instruction": "Is this number even: 1041?", "response": "no"}
+{"instruction": "Is this number odd: 1041?", "response": "yes"}
+{"instruction": "Is this number even: 1042?", "response": "yes"}
+{"instruction": "Is this number odd: 1042?", "response": "no"}
+{"instruction": "Is this number even: 1043?", "response": "no"}
+{"instruction": "Is this number odd: 1043?", "response": "yes"}
+{"instruction": "Is this number even: 1044?", "response": "yes"}
+{"instruction": "Is this number odd: 1044?", "response": "no"}
+{"instruction": "Is this number even: 1045?", "response": "no"}
+{"instruction": "Is this number odd: 1045?", "response": "yes"}
+{"instruction": "Is this number even: 1046?", "response": "yes"}
+{"instruction": "Is this number odd: 1046?", "response": "no"}
+{"instruction": "Is this number even: 1047?", "response": "no"}
+{"instruction": "Is this number odd: 1047?", "response": "yes"}
+{"instruction": "Is this number even: 1048?", "response": "yes"}
+{"instruction": "Is this number odd: 1048?", "response": "no"}
+{"instruction": "Is this number even: 1049?", "response": "no"}
+{"instruction": "Is this number odd: 1049?", "response": "yes"}
+{"instruction": "Is this number even: 1050?", "response": "yes"}
+{"instruction": "Is this number odd: 1050?", "response": "no"}
+{"instruction": "Is this number even: 1051?", "response": "no"}
+{"instruction": "Is this number odd: 1051?", "response": "yes"}
+{"instruction": "Is this number even: 1052?", "response": "yes"}
+{"instruction": "Is this number odd: 1052?", "response": "no"}
+{"instruction": "Is this number even: 1053?", "response": "no"}
+{"instruction": "Is this number odd: 1053?", "response": "yes"}
+{"instruction": "Is this number even: 1054?", "response": "yes"}
+{"instruction": "Is this number odd: 1054?", "response": "no"}
+{"instruction": "Is this number even: 1055?", "response": "no"}
+{"instruction": "Is this number odd: 1055?", "response": "yes"}
+{"instruction": "Is this number even: 1056?", "response": "yes"}
+{"instruction": "Is this number odd: 1056?", "response": "no"}
+{"instruction": "Is this number even: 1057?", "response": "no"}
+{"instruction": "Is this number odd: 1057?", "response": "yes"}
+{"instruction": "Is this number even: 1058?", "response": "yes"}
+{"instruction": "Is this number odd: 1058?", "response": "no"}
+{"instruction": "Is this number even: 1059?", "response": "no"}
+{"instruction": "Is this number odd: 1059?", "response": "yes"}
+{"instruction": "Is this number even: 1060?", "response": "yes"}
+{"instruction": "Is this number odd: 1060?", "response": "no"}
+{"instruction": "Is this number even: 1061?", "response": "no"}
+{"instruction": "Is this number odd: 1061?", "response": "yes"}
+{"instruction": "Is this number even: 1062?", "response": "yes"}
+{"instruction": "Is this number odd: 1062?", "response": "no"}
+{"instruction": "Is this number even: 1063?", "response": "no"}
+{"instruction": "Is this number odd: 1063?", "response": "yes"}
+{"instruction": "Is this number even: 1064?", "response": "yes"}
+{"instruction": "Is this number odd: 1064?", "response": "no"}
+{"instruction": "Is this number even: 1065?", "response": "no"}
+{"instruction": "Is this number odd: 1065?", "response": "yes"}
+{"instruction": "Is this number even: 1066?", "response": "yes"}
+{"instruction": "Is this number odd: 1066?", "response": "no"}
+{"instruction": "Is this number even: 1067?", "response": "no"}
+{"instruction": "Is this number odd: 1067?", "response": "yes"}
+{"instruction": "Is this number even: 1068?", "response": "yes"}
+{"instruction": "Is this number odd: 1068?", "response": "no"}
+{"instruction": "Is this number even: 1069?", "response": "no"}
+{"instruction": "Is this number odd: 1069?", "response": "yes"}
+{"instruction": "Is this number even: 1070?", "response": "yes"}
+{"instruction": "Is this number odd: 1070?", "response": "no"}
+{"instruction": "Is this number even: 1071?", "response": "no"}
+{"instruction": "Is this number odd: 1071?", "response": "yes"}
+{"instruction": "Is this number even: 1072?", "response": "yes"}
+{"instruction": "Is this number odd: 1072?", "response": "no"}
+{"instruction": "Is this number even: 1073?", "response": "no"}
+{"instruction": "Is this number odd: 1073?", "response": "yes"}
+{"instruction": "Is this number even: 1074?", "response": "yes"}
+{"instruction": "Is this number odd: 1074?", "response": "no"}
+{"instruction": "Is this number even: 1075?", "response": "no"}
+{"instruction": "Is this number odd: 1075?", "response": "yes"}
+{"instruction": "Is this number even: 1076?", "response": "yes"}
+{"instruction": "Is this number odd: 1076?", "response": "no"}
+{"instruction": "Is this number even: 1077?", "response": "no"}
+{"instruction": "Is this number odd: 1077?", "response": "yes"}
+{"instruction": "Is this number even: 1078?", "response": "yes"}
+{"instruction": "Is this number odd: 1078?", "response": "no"}
+{"instruction": "Is this number even: 1079?", "response": "no"}
+{"instruction": "Is this number odd: 1079?", "response": "yes"}
+{"instruction": "Is the given value even: 2000?", "response": "yes"}
+{"instruction": "Is the given value odd: 2000?", "response": "no"}
+{"instruction": "Is the given value even: 2001?", "response": "no"}
+{"instruction": "Is the given value odd: 2001?", "response": "yes"}
+{"instruction": "Is the given value even: 2002?", "response": "yes"}
+{"instruction": "Is the given value odd: 2002?", "response": "no"}
+{"instruction": "Is the given value even: 2003?", "response": "no"}
+{"instruction": "Is the given value odd: 2003?", "response": "yes"}
+{"instruction": "Is the given value even: 2004?", "response": "yes"}
+{"instruction": "Is the given value odd: 2004?", "response": "no"}
+{"instruction": "Is the given value even: 2005?", "response": "no"}
+{"instruction": "Is the given value odd: 2005?", "response": "yes"}
+{"instruction": "Is the given value even: 2006?", "response": "yes"}
+{"instruction": "Is the given value odd: 2006?", "response": "no"}
+{"instruction": "Is the given value even: 2007?", "response": "no"}
+{"instruction": "Is the given value odd: 2007?", "response": "yes"}
+{"instruction": "Is the given value even: 2008?", "response": "yes"}
+{"instruction": "Is the given value odd: 2008?", "response": "no"}
+{"instruction": "Is the given value even: 2009?", "response": "no"}
+{"instruction": "Is the given value odd: 2009?", "response": "yes"}
+{"instruction": "Is the given value even: 2010?", "response": "yes"}
+{"instruction": "Is the given value odd: 2010?", "response": "no"}
+{"instruction": "Is the given value even: 2011?", "response": "no"}
+{"instruction": "Is the given value odd: 2011?", "response": "yes"}
+{"instruction": "Is the given value even: 2012?", "response": "yes"}
+{"instruction": "Is the given value odd: 2012?", "response": "no"}
+{"instruction": "Is the given value even: 2013?", "response": "no"}
+{"instruction": "Is the given value odd: 2013?", "response": "yes"}
+{"instruction": "Is the given value even: 2014?", "response": "yes"}
+{"instruction": "Is the given value odd: 2014?", "response": "no"}
+{"instruction": "Is the given value even: 2015?", "response": "no"}
+{"instruction": "Is the given value odd: 2015?", "response": "yes"}
+{"instruction": "Is the given value even: 2016?", "response": "yes"}
+{"instruction": "Is the given value odd: 2016?", "response": "no"}
+{"instruction": "Is the given value even: 2017?", "response": "no"}
+{"instruction": "Is the given value odd: 2017?", "response": "yes"}
+{"instruction": "Is the given value even: 2018?", "response": "yes"}
+{"instruction": "Is the given value odd: 2018?", "response": "no"}
+{"instruction": "Is the given value even: 2019?", "response": "no"}
+{"instruction": "Is the given value odd: 2019?", "response": "yes"}
+{"instruction": "Is the given value even: 2020?", "response": "yes"}
+{"instruction": "Is the given value odd: 2020?", "response": "no"}
+{"instruction": "Is the given value even: 2021?", "response": "no"}
+{"instruction": "Is the given value odd: 2021?", "response": "yes"}
+{"instruction": "Is the given value even: 2022?", "response": "yes"}
+{"instruction": "Is the given value odd: 2022?", "response": "no"}
+{"instruction": "Is the given value even: 2023?", "response": "no"}
+{"instruction": "Is the given value odd: 2023?", "response": "yes"}
+{"instruction": "Is the given value even: 2024?", "response": "yes"}
+{"instruction": "Is the given value odd: 2024?", "response": "no"}
+{"instruction": "Is the given value even: 2025?", "response": "no"}
+{"instruction": "Is the given value odd: 2025?", "response": "yes"}
+{"instruction": "Is the given value even: 2026?", "response": "yes"}
+{"instruction": "Is the given value odd: 2026?", "response": "no"}
+{"instruction": "Is the given value even: 2027?", "response": "no"}
+{"instruction": "Is the given value odd: 2027?", "response": "yes"}
+{"instruction": "Is the given value even: 2028?", "response": "yes"}
+{"instruction": "Is the given value odd: 2028?", "response": "no"}
+{"instruction": "Is the given value even: 2029?", "response": "no"}
+{"instruction": "Is the given value odd: 2029?", "response": "yes"}
+{"instruction": "Is the given value even: 2030?", "response": "yes"}
+{"instruction": "Is the given value odd: 2030?", "response": "no"}
+{"instruction": "Is the given value even: 2031?", "response": "no"}
+{"instruction": "Is the given value odd: 2031?", "response": "yes"}
+{"instruction": "Is the given value even: 2032?", "response": "yes"}
+{"instruction": "Is the given value odd: 2032?", "response": "no"}
+{"instruction": "Is the given value even: 2033?", "response": "no"}
+{"instruction": "Is the given value odd: 2033?", "response": "yes"}
+{"instruction": "Is the given value even: 2034?", "response": "yes"}
+{"instruction": "Is the given value odd: 2034?", "response": "no"}
+{"instruction": "Is the given value even: 2035?", "response": "no"}
+{"instruction": "Is the given value odd: 2035?", "response": "yes"}
+{"instruction": "Is the given value even: 2036?", "response": "yes"}
+{"instruction": "Is the given value odd: 2036?", "response": "no"}
+{"instruction": "Is the given value even: 2037?", "response": "no"}
+{"instruction": "Is the given value odd: 2037?", "response": "yes"}
+{"instruction": "Is the given value even: 2038?", "response": "yes"}
+{"instruction": "Is the given value odd: 2038?", "response": "no"}
+{"instruction": "Is the given value even: 2039?", "response": "no"}
+{"instruction": "Is the given value odd: 2039?", "response": "yes"}
+{"instruction": "Is the given value even: 2040?", "response": "yes"}
+{"instruction": "Is the given value odd: 2040?", "response": "no"}
+{"instruction": "Is the given value even: 2041?", "response": "no"}
+{"instruction": "Is the given value odd: 2041?", "response": "yes"}
+{"instruction": "Is the given value even: 2042?", "response": "yes"}
+{"instruction": "Is the given value odd: 2042?", "response": "no"}
+{"instruction": "Is the given value even: 2043?", "response": "no"}
+{"instruction": "Is the given value odd: 2043?", "response": "yes"}
+{"instruction": "Is the given value even: 2044?", "response": "yes"}
+{"instruction": "Is the given value odd: 2044?", "response": "no"}
+{"instruction": "Is the given value even: 2045?", "response": "no"}
+{"instruction": "Is the given value odd: 2045?", "response": "yes"}
+{"instruction": "Is the given value even: 2046?", "response": "yes"}
+{"instruction": "Is the given value odd: 2046?", "response": "no"}
+{"instruction": "Is the given value even: 2047?", "response": "no"}
+{"instruction": "Is the given value odd: 2047?", "response": "yes"}
+{"instruction": "Is the given value even: 2048?", "response": "yes"}
+{"instruction": "Is the given value odd: 2048?", "response": "no"}
+{"instruction": "Is the given value even: 2049?", "response": "no"}
+{"instruction": "Is the given value odd: 2049?", "response": "yes"}
+{"instruction": "Is the given value even: 2050?", "response": "yes"}
+{"instruction": "Is the given value odd: 2050?", "response": "no"}
+{"instruction": "Is the given value even: 2051?", "response": "no"}
+{"instruction": "Is the given value odd: 2051?", "response": "yes"}
+{"instruction": "Is the given value even: 2052?", "response": "yes"}
+{"instruction": "Is the given value odd: 2052?", "response": "no"}
+{"instruction": "Is the given value even: 2053?", "response": "no"}
+{"instruction": "Is the given value odd: 2053?", "response": "yes"}
+{"instruction": "Is the given value even: 2054?", "response": "yes"}
+{"instruction": "Is the given value odd: 2054?", "response": "no"}
+{"instruction": "Is the given value even: 2055?", "response": "no"}
+{"instruction": "Is the given value odd: 2055?", "response": "yes"}
+{"instruction": "Is the given value even: 2056?", "response": "yes"}
+{"instruction": "Is the given value odd: 2056?", "response": "no"}
+{"instruction": "Is the given value even: 2057?", "response": "no"}
+{"instruction": "Is the given value odd: 2057?", "response": "yes"}
+{"instruction": "Is the given value even: 2058?", "response": "yes"}
+{"instruction": "Is the given value odd: 2058?", "response": "no"}
+{"instruction": "Is the given value even: 2059?", "response": "no"}
+{"instruction": "Is the given value odd: 2059?", "response": "yes"}
+{"instruction": "Is the given value even: 2060?", "response": "yes"}
+{"instruction": "Is the given value odd: 2060?", "response": "no"}
+{"instruction": "Is the given value even: 2061?", "response": "no"}
+{"instruction": "Is the given value odd: 2061?", "response": "yes"}
+{"instruction": "Is the given value even: 2062?", "response": "yes"}
+{"instruction": "Is the given value odd: 2062?", "response": "no"}
+{"instruction": "Is the given value even: 2063?", "response": "no"}
+{"instruction": "Is the given value odd: 2063?", "response": "yes"}
+{"instruction": "Is the given value even: 2064?", "response": "yes"}
+{"instruction": "Is the given value odd: 2064?", "response": "no"}
+{"instruction": "Is the given value even: 2065?", "response": "no"}
+{"instruction": "Is the given value odd: 2065?", "response": "yes"}
+{"instruction": "Is the given value even: 2066?", "response": "yes"}
+{"instruction": "Is the given value odd: 2066?", "response": "no"}
+{"instruction": "Is the given value even: 2067?", "response": "no"}
+{"instruction": "Is the given value odd: 2067?", "response": "yes"}
+{"instruction": "Is the given value even: 2068?", "response": "yes"}
+{"instruction": "Is the given value odd: 2068?", "response": "no"}
+{"instruction": "Is the given value even: 2069?", "response": "no"}
+{"instruction": "Is the given value odd: 2069?", "response": "yes"}
+{"instruction": "Is the given value even: 2070?", "response": "yes"}
+{"instruction": "Is the given value odd: 2070?", "response": "no"}
+{"instruction": "Is the given value even: 2071?", "response": "no"}
+{"instruction": "Is the given value odd: 2071?", "response": "yes"}
+{"instruction": "Is the given value even: 2072?", "response": "yes"}
+{"instruction": "Is the given value odd: 2072?", "response": "no"}
+{"instruction": "Is the given value even: 2073?", "response": "no"}
+{"instruction": "Is the given value odd: 2073?", "response": "yes"}
+{"instruction": "Is the given value even: 2074?", "response": "yes"}
+{"instruction": "Is the given value odd: 2074?", "response": "no"}
+{"instruction": "Is the given value even: 2075?", "response": "no"}
+{"instruction": "Is the given value odd: 2075?", "response": "yes"}
+{"instruction": "Is the given value even: 2076?", "response": "yes"}
+{"instruction": "Is the given value odd: 2076?", "response": "no"}
+{"instruction": "Is the given value even: 2077?", "response": "no"}
+{"instruction": "Is the given value odd: 2077?", "response": "yes"}
+{"instruction": "Is the given value even: 2078?", "response": "yes"}
+{"instruction": "Is the given value odd: 2078?", "response": "no"}
+{"instruction": "Is the given value even: 2079?", "response": "no"}
+{"instruction": "Is the given value odd: 2079?", "response": "yes"}
+{"instruction": "Is 3000 an even number?", "response": "yes"}
+{"instruction": "Is 3000 an odd number?", "response": "no"}
+{"instruction": "Is 3001 an even number?", "response": "no"}
+{"instruction": "Is 3001 an odd number?", "response": "yes"}
+{"instruction": "Is 3002 an even number?", "response": "yes"}
+{"instruction": "Is 3002 an odd number?", "response": "no"}
+{"instruction": "Is 3003 an even number?", "response": "no"}
+{"instruction": "Is 3003 an odd number?", "response": "yes"}
+{"instruction": "Is 3004 an even number?", "response": "yes"}
+{"instruction": "Is 3004 an odd number?", "response": "no"}
+{"instruction": "Is 3005 an even number?", "response": "no"}
+{"instruction": "Is 3005 an odd number?", "response": "yes"}
+{"instruction": "Is 3006 an even number?", "response": "yes"}
+{"instruction": "Is 3006 an odd number?", "response": "no"}
+{"instruction": "Is 3007 an even number?", "response": "no"}
+{"instruction": "Is 3007 an odd number?", "response": "yes"}
+{"instruction": "Is 3008 an even number?", "response": "yes"}
+{"instruction": "Is 3008 an odd number?", "response": "no"}
+{"instruction": "Is 3009 an even number?", "response": "no"}
+{"instruction": "Is 3009 an odd number?", "response": "yes"}
+{"instruction": "Is 3010 an even number?", "response": "yes"}
+{"instruction": "Is 3010 an odd number?", "response": "no"}
+{"instruction": "Is 3011 an even number?", "response": "no"}
+{"instruction": "Is 3011 an odd number?", "response": "yes"}
+{"instruction": "Is 3012 an even number?", "response": "yes"}
+{"instruction": "Is 3012 an odd number?", "response": "no"}
+{"instruction": "Is 3013 an even number?", "response": "no"}
+{"instruction": "Is 3013 an odd number?", "response": "yes"}
+{"instruction": "Is 3014 an even number?", "response": "yes"}
+{"instruction": "Is 3014 an odd number?", "response": "no"}
+{"instruction": "Is 3015 an even number?", "response": "no"}
+{"instruction": "Is 3015 an odd number?", "response": "yes"}
+{"instruction": "Is 3016 an even number?", "response": "yes"}
+{"instruction": "Is 3016 an odd number?", "response": "no"}
+{"instruction": "Is 3017 an even number?", "response": "no"}
+{"instruction": "Is 3017 an odd number?", "response": "yes"}
+{"instruction": "Is 3018 an even number?", "response": "yes"}
+{"instruction": "Is 3018 an odd number?", "response": "no"}
+{"instruction": "Is 3019 an even number?", "response": "no"}
+{"instruction": "Is 3019 an odd number?", "response": "yes"}
+{"instruction": "Is 3020 an even number?", "response": "yes"}
+{"instruction": "Is 3020 an odd number?", "response": "no"}
+{"instruction": "Is 3021 an even number?", "response": "no"}
+{"instruction": "Is 3021 an odd number?", "response": "yes"}
+{"instruction": "Is 3022 an even number?", "response": "yes"}
+{"instruction": "Is 3022 an odd number?", "response": "no"}
+{"instruction": "Is 3023 an even number?", "response": "no"}
+{"instruction": "Is 3023 an odd number?", "response": "yes"}
+{"instruction": "Is 3024 an even number?", "response": "yes"}
+{"instruction": "Is 3024 an odd number?", "response": "no"}
+{"instruction": "Is 3025 an even number?", "response": "no"}
+{"instruction": "Is 3025 an odd number?", "response": "yes"}
+{"instruction": "Is 3026 an even number?", "response": "yes"}
+{"instruction": "Is 3026 an odd number?", "response": "no"}
+{"instruction": "Is 3027 an even number?", "response": "no"}
+{"instruction": "Is 3027 an odd number?", "response": "yes"}
+{"instruction": "Is 3028 an even number?", "response": "yes"}
+{"instruction": "Is 3028 an odd number?", "response": "no"}
+{"instruction": "Is 3029 an even number?", "response": "no"}
+{"instruction": "Is 3029 an odd number?", "response": "yes"}
+{"instruction": "Is 3030 an even number?", "response": "yes"}
+{"instruction": "Is 3030 an odd number?", "response": "no"}
+{"instruction": "Is 3031 an even number?", "response": "no"}
+{"instruction": "Is 3031 an odd number?", "response": "yes"}
+{"instruction": "Is 3032 an even number?", "response": "yes"}
+{"instruction": "Is 3032 an odd number?", "response": "no"}
+{"instruction": "Is 3033 an even number?", "response": "no"}
+{"instruction": "Is 3033 an odd number?", "response": "yes"}
+{"instruction": "Is 3034 an even number?", "response": "yes"}
+{"instruction": "Is 3034 an odd number?", "response": "no"}
+{"instruction": "Is 3035 an even number?", "response": "no"}
+{"instruction": "Is 3035 an odd number?", "response": "yes"}
+{"instruction": "Is 3036 an even number?", "response": "yes"}
+{"instruction": "Is 3036 an odd number?", "response": "no"}
+{"instruction": "Is 3037 an even number?", "response": "no"}
+{"instruction": "Is 3037 an odd number?", "response": "yes"}
+{"instruction": "Is 3038 an even number?", "response": "yes"}
+{"instruction": "Is 3038 an odd number?", "response": "no"}
+{"instruction": "Is 3039 an even number?", "response": "no"}
+{"instruction": "Is 3039 an odd number?", "response": "yes"}
+{"instruction": "Is 3040 an even number?", "response": "yes"}
+{"instruction": "Is 3040 an odd number?", "response": "no"}
+{"instruction": "Is 3041 an even number?", "response": "no"}
+{"instruction": "Is 3041 an odd number?", "response": "yes"}
+{"instruction": "Is 3042 an even number?", "response": "yes"}
+{"instruction": "Is 3042 an odd number?", "response": "no"}
+{"instruction": "Is 3043 an even number?", "response": "no"}
+{"instruction": "Is 3043 an odd number?", "response": "yes"}
+{"instruction": "Is 3044 an even number?", "response": "yes"}
+{"instruction": "Is 3044 an odd number?", "response": "no"}
+{"instruction": "Is 3045 an even number?", "response": "no"}
+{"instruction": "Is 3045 an odd number?", "response": "yes"}
+{"instruction": "Is 3046 an even number?", "response": "yes"}
+{"instruction": "Is 3046 an odd number?", "response": "no"}
+{"instruction": "Is 3047 an even number?", "response": "no"}
+{"instruction": "Is 3047 an odd number?", "response": "yes"}
+{"instruction": "Is 3048 an even number?", "response": "yes"}
+{"instruction": "Is 3048 an odd number?", "response": "no"}
+{"instruction": "Is 3049 an even number?", "response": "no"}
+{"instruction": "Is 3049 an odd number?", "response": "yes"}
+{"instruction": "Is 3050 an even number?", "response": "yes"}
+{"instruction": "Is 3050 an odd number?", "response": "no"}
+{"instruction": "Is 3051 an even number?", "response": "no"}
+{"instruction": "Is 3051 an odd number?", "response": "yes"}
+{"instruction": "Is 3052 an even number?", "response": "yes"}
+{"instruction": "Is 3052 an odd number?", "response": "no"}
+{"instruction": "Is 3053 an even number?", "response": "no"}
+{"instruction": "Is 3053 an odd number?", "response": "yes"}
+{"instruction": "Is 3054 an even number?", "response": "yes"}
+{"instruction": "Is 3054 an odd number?", "response": "no"}
+{"instruction": "Is 3055 an even number?", "response": "no"}
+{"instruction": "Is 3055 an odd number?", "response": "yes"}
+{"instruction": "Is 3056 an even number?", "response": "yes"}
+{"instruction": "Is 3056 an odd number?", "response": "no"}
+{"instruction": "Is 3057 an even number?", "response": "no"}
+{"instruction": "Is 3057 an odd number?", "response": "yes"}
+{"instruction": "Is 3058 an even number?", "response": "yes"}
+{"instruction": "Is 3058 an odd number?", "response": "no"}
+{"instruction": "Is 3059 an even number?", "response": "no"}
+{"instruction": "Is 3059 an odd number?", "response": "yes"}
+{"instruction": "Is 3060 an even number?", "response": "yes"}
+{"instruction": "Is 3060 an odd number?", "response": "no"}
+{"instruction": "Is 3061 an even number?", "response": "no"}
+{"instruction": "Is 3061 an odd number?", "response": "yes"}
+{"instruction": "Is 3062 an even number?", "response": "yes"}
+{"instruction": "Is 3062 an odd number?", "response": "no"}
+{"instruction": "Is 3063 an even number?", "response": "no"}
+{"instruction": "Is 3063 an odd number?", "response": "yes"}
+{"instruction": "Is 3064 an even number?", "response": "yes"}
+{"instruction": "Is 3064 an odd number?", "response": "no"}
+{"instruction": "Is 3065 an even number?", "response": "no"}
+{"instruction": "Is 3065 an odd number?", "response": "yes"}
+{"instruction": "Is 3066 an even number?", "response": "yes"}
+{"instruction": "Is 3066 an odd number?", "response": "no"}
+{"instruction": "Is 3067 an even number?", "response": "no"}
+{"instruction": "Is 3067 an odd number?", "response": "yes"}
+{"instruction": "Is 3068 an even number?", "response": "yes"}
+{"instruction": "Is 3068 an odd number?", "response": "no"}
+{"instruction": "Is 3069 an even number?", "response": "no"}
+{"instruction": "Is 3069 an odd number?", "response": "yes"}
+{"instruction": "Is 3070 an even number?", "response": "yes"}
+{"instruction": "Is 3070 an odd number?", "response": "no"}
+{"instruction": "Is 3071 an even number?", "response": "no"}
+{"instruction": "Is 3071 an odd number?", "response": "yes"}
+{"instruction": "Is 3072 an even number?", "response": "yes"}
+{"instruction": "Is 3072 an odd number?", "response": "no"}
+{"instruction": "Is 3073 an even number?", "response": "no"}
+{"instruction": "Is 3073 an odd number?", "response": "yes"}
+{"instruction": "Is 3074 an even number?", "response": "yes"}
+{"instruction": "Is 3074 an odd number?", "response": "no"}
+{"instruction": "Is 3075 an even number?", "response": "no"}
+{"instruction": "Is 3075 an odd number?", "response": "yes"}
+{"instruction": "Is 3076 an even number?", "response": "yes"}
+{"instruction": "Is 3076 an odd number?", "response": "no"}
+{"instruction": "Is 3077 an even number?", "response": "no"}
+{"instruction": "Is 3077 an odd number?", "response": "yes"}
+{"instruction": "Is 3078 an even number?", "response": "yes"}
+{"instruction": "Is 3078 an odd number?", "response": "no"}
+{"instruction": "Is 3079 an even number?", "response": "no"}
+{"instruction": "Is 3079 an odd number?", "response": "yes"}

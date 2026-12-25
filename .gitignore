@@ -1,0 +1,19 @@
+# Python and native builds
+.venv/
+__pycache__/
+*.py[cod]
+*.dylib
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+*.tmp
+.env
+
+# Local data, generated courses and single-lineage state
+/archive/
+/corpus/
+/evolution/
+/examples/training/expanded.jsonl
+/research/*
+!/research/README.md
+*.npz

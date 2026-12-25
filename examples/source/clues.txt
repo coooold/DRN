@@ -1,0 +1,200 @@
+cat|a pet that meows|a kitten grows into this
+car|a vehicle such as a sedan or coupe|a hatchback is this kind of vehicle
+dog|a pet that barks|a puppy grows into this
+dot|a tiny round mark|a period is one
+sun|the star Earth orbits|the star we see by day
+sum|the result of addition|the total when numbers are added
+pen|a tool for writing with ink|a fountain writing tool
+pet|an animal kept for company|a tame animal kept at home
+fox|a wild canine with a bushy tail|a vixen is a female one
+fog|a cloud near the ground|thick mist on the road
+map|a drawing of roads and places|a chart of a country
+mat|a small rug at a door|a pad for yoga
+cup|a small drinking vessel|a container with a handle for tea
+cub|a young bear|a baby lion
+bed|furniture for sleeping|a frame with a mattress
+bee|an insect that makes honey|a buzzing insect in a hive
+hat|a head covering with a brim|a brimmed thing you wear on your head
+ham|meat from a pig's hind leg|a cured leg of pork
+pig|a farm animal that oinks|a farm animal with a curly tail that grunts
+pin|a thin sharp fastener|a sewing fastener with a tiny head
+box|a cardboard container|a carton for packing things
+bow|a weapon for shooting arrows|an archer uses this with an arrow
+fig|a fruit that grows on a ficus tree|a fruit often dried and eaten
+fin|a fish's swimming appendage|a shark has one on its back
+hen|a female chicken|a chicken that lays eggs
+hem|a folded sewn edge of cloth|the stitched bottom edge of a skirt
+lip|the upper or lower edge of the mouth|one of the two parts around the mouth
+lid|a cover for a jar|the top of a pot
+jar|a glass container for jam|a wide-mouthed glass container
+jam|a sweet fruit spread|a spread made with fruit and sugar
+net|a mesh for catching fish|a mesh across a tennis court
+new|the opposite of old|never used before
+owl|a night bird that hoots|a night bird with large eyes
+owe|to be in debt|to have a debt to pay
+rat|a long-tailed rodent larger than a mouse|a rodent with a long bare tail
+ram|a male sheep|the male of a ewe
+bus|a large passenger road vehicle|a public vehicle with many seats and stops
+bug|an error in a computer program|a beetle in everyday speech
+toy|a plaything for children|a plaything such as a doll
+toe|a digit on a foot|one of five digits on a typical foot
+van|a covered road vehicle for deliveries|a delivery vehicle with sliding doors
+vat|a very large tub|a large tank for storing liquid
+pot|a vessel for cooking soup|a container for growing a plant
+pop|the sound of a bursting balloon|a short explosive sound
+bat|a flying mammal|a mammal that hangs upside down
+bag|a sack for carrying things|a flexible container with handles
+cow|a farm animal that moos|a female bovine
+cot|a small folding bed|a narrow folding bed for camping
+gum|a chewy substance blown into bubbles|something chewed but not swallowed
+gun|a weapon that fires bullets|a pistol is one
+log|a section of a felled tree trunk|a chunk of wood for a fireplace
+low|the opposite of high|not high up
+ink|the liquid in a fountain pen|a colored fluid for writing
+inn|a small hotel|a small hotel for travelers
+drag|to pull along the ground|to pull a heavy object across the floor
+draw|to sketch a picture|to make a picture with a pencil
+sea|a large body of salt water|the Mediterranean is one
+sew|to join cloth with thread|to stitch using a needle
+pup|a young dog|a baby seal
+pun|a play on words|a joke using two meanings of a word
+yam|an edible starchy tuber|a tropical root vegetable
+yak|a shaggy animal from Tibet|a long-haired Himalayan bovine
+arm|a limb between shoulder and wrist|a limb with an elbow
+art|painting and sculpture together|creative work such as painting
+dig|to make a hole with a shovel|to break up soil with a spade
+dim|not very bright|faintly lit
+ear|the organ that senses sound|a body part with a lobe for jewelry
+eat|to chew and swallow food|to consume a meal
+fly|a small insect with two wings|to move through the air like a bird
+flu|a viral illness with fever and body aches|a seasonal illness prevented by an annual shot
+fun|enjoyment or amusement|something enjoyable
+fur|the soft hair of an animal|a coat of animal hair
+gap|a space between two things|a break in a fence
+gas|a state of matter like air|neither solid nor liquid in the basic three states
+hit|the opposite of miss in target practice|to strike a target
+hip|the joint between thigh and pelvis|the joint above the thigh
+hug|an embrace|to hold someone close in your arms
+hut|a small simple shelter|a tiny dwelling made of sticks
+job|paid employment|work you do for pay
+joy|great happiness|a feeling of delight
+lab|a room for science experiments|a room where chemists work
+lap|one circuit of a running track|one trip around a racetrack
+oak|a tree that grows acorns|a tree that sprouts from an acorn
+oar|a pole for rowing a boat|a rowing blade
+sad|the opposite of happy|feeling unhappy
+saw|a tool with teeth for cutting wood|the past tense of see
+tie|a band worn around the neck with a suit|a game with equal scores
+tin|the metal with symbol Sn|a metal can for food
+run|to move faster than a walk on foot|to move on foot at racing speed
+rug|a small carpet|a movable floor covering
+big|the opposite of small|large in size
+bit|a binary digit|a zero or one in binary
+mud|wet sticky soil|dirt mixed with water
+mug|a large cup with a handle|a thick cup for coffee
+fan|a device that blows air|a machine with blades for cooling a room
+fat|a nutrient found in butter|an oily nutrient stored under the skin
+win|the opposite of lose|to be victorious
+wig|a covering of artificial hair|false hair worn on the head
+key|a tool for unlocking a door|a metal object that opens a lock
+keg|a small barrel|a small cask
+ice|frozen water|water in solid form
+icy|covered in frozen water|slippery with frost
+day|the opposite of night|a period of twenty-four hours
+dad|an informal word for father|a child might call their father this
+wet|the opposite of dry|covered in water
+web|a spider spins this|a spider uses this to catch flies
+tap|a faucet|a device controlling water at a sink
+tag|a small label|a label showing a price
+book|a bound collection of pages|a volume on a library shelf
+boot|footwear that covers the ankle|a tall sturdy shoe
+fish|an aquatic animal with gills and fins|a salmon is one
+fist|a tightly closed hand|a hand clenched for punching
+hand|the body part with fingers|the part at the end of the wrist
+hang|to suspend from a hook|to put a coat on a peg
+star|a distant sun in the sky|a glowing ball of gas in space
+stay|the opposite of leave|to remain in place
+rain|water falling from clouds|drops of water from the sky
+rail|a steel bar under train wheels|a track bar for a train
+moon|Earth's natural satellite|the bright body that orbits Earth
+mood|a temporary state of mind|how someone feels emotionally
+door|a hinged entrance to a room|a panel that swings open to enter a room
+doom|a terrible fate|an unavoidable bad fate
+milk|a white drink from a cow|a white dairy drink
+mill|a building where grain is ground|a place where wheat becomes flour
+card|a greeting sent on a birthday|one of the 52 pieces in a poker deck
+cart|a wheeled basket for shopping|a two-wheeled vehicle pulled by a horse
+cold|the opposite of hot|a low temperature
+colt|a young male horse|a male foal
+wind|moving air outdoors|a breeze is a light one
+wing|a bird's limb for flying|a feathered limb on a bird
+leaf|a flat green part of a plant|a blade on a tree branch
+lean|to tilt to one side|to rest at an angle
+sand|tiny grains on a beach|loose grains in a desert
+sang|the past tense of sing|performed a song in the past
+bell|a metal instrument that rings|a hollow object with a clapper
+belt|a strap worn around the waist|a strap that holds trousers up
+bear|a large mammal that may hibernate|a grizzly is one
+bean|an edible seed in a pod|a kidney or lima seed
+boat|a small vessel on water|a small craft with oars
+boar|a male pig|a wild pig with tusks
+goat|a farm animal with a beard and horns|a kid grows into this farm animal
+goal|the target in soccer|a point scored in soccer
+coat|an outer garment for winter|a warm outer garment with sleeves
+coal|a black rock burned for fuel|a black fossil fuel mined underground
+rose|a flower with a thorny stem|a fragrant flower often given on Valentine's Day
+rosy|pink like a blush|pink and healthy in color
+ring|a band worn on a finger|a circular piece of finger jewelry
+rink|a place to skate on ice|a skating arena
+head|the body part containing the brain|the part above the neck
+heat|thermal energy in transfer|warmth from a fire
+hair|strands growing on the scalp|what a barber cuts
+hail|small balls of ice falling from the sky|frozen pellets falling in a storm
+pear|a fruit narrow at the stem|a fruit shaped like a light bulb
+peak|the highest point of a mountain|the summit of a mountain
+road|a route for cars|a paved way for vehicles
+roar|a lion's loud cry|the sound a lion makes
+wood|the material of tree trunks|timber from trees
+wool|the fleece of a sheep|fiber used to knit a warm sweater from sheep
+fork|a utensil with prongs|a dining tool with tines
+fort|a military stronghold|a defensive stronghold
+pink|a pale shade of red|the color made by mixing red and white paint
+pine|an evergreen tree with needles|a tree with needles and cones
+wave|a moving ridge on water|a swell that breaks on a beach
+wavy|having a series of curves|not straight or curly but in between
+ship|a large vessel at sea|a large seagoing craft
+shin|the front of the lower leg|the part between knee and ankle in front
+duck|a bird that quacks|a water bird that quacks
+duct|a tube carrying air|a channel for air in a building
+soak|to leave in water|to make thoroughly wet
+soap|a bar used for washing|a cleansing bar that makes lather
+limb|an arm or a leg|a large branch of a tree
+lime|a small green citrus fruit|a sour green citrus fruit
+mail|letters delivered by a postal worker|letters sent through the post
+main|most important|principal or chief
+seed|a grain that grows into a plant|the part of a plant that sprouts
+seek|to search for|to try to find
+hill|a small rise in the land|a natural rise lower than a mountain
+hilt|the handle of a sword|the grip of a dagger
+meat|animal flesh used as food|beef and pork are types of this
+meal|breakfast or dinner|lunch is one
+seat|a place to sit|a place on a bus to sit
+seal|a marine mammal with flippers|a whiskered marine mammal
+lock|a device opened by a key|a fastening opened with a key
+loch|a Scottish lake|the Scottish word for a lake
+lamb|a baby sheep|a young sheep
+lamp|a light on a bedside table|a device that lights a desk
+rice|a grain used in sushi|a grain grown in paddies
+rich|the opposite of poor|having a lot of money
+feet|the plural of foot|the body parts that wear shoes
+feel|to sense by touch|to experience an emotion
+read|to understand written words|to go through a book with your eyes
+real|the opposite of imaginary|not fake
+bank|a place to deposit money|a business that lends money
+band|a group of musicians|a group that plays music together
+park|a public green space in a city|a public place with lawns and paths
+part|a piece of a whole|one portion of something
+deep|the opposite of shallow|extending far below the surface
+deer|a wild animal with antlers|a fawn grows into this
+pain|a feeling of physical hurt|what an aching tooth causes
+pair|a set of two|two matching things together

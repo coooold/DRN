@@ -1,0 +1,240 @@
+{"instruction": "Is this number even: 448?", "response": "yes"}
+{"instruction": "Is this number even: 449?", "response": "no"}
+{"instruction": "Is this number even: 462?", "response": "yes"}
+{"instruction": "Is this number even: 463?", "response": "no"}
+{"instruction": "Is this number even: 468?", "response": "yes"}
+{"instruction": "Is this number even: 469?", "response": "no"}
+{"instruction": "Is this number even: 476?", "response": "yes"}
+{"instruction": "Is this number even: 477?", "response": "no"}
+{"instruction": "Is this number even: 422?", "response": "yes"}
+{"instruction": "Is this number even: 423?", "response": "no"}
+{"instruction": "Is this number even: 440?", "response": "yes"}
+{"instruction": "Is this number even: 441?", "response": "no"}
+{"instruction": "Is this number even: 402?", "response": "yes"}
+{"instruction": "Is this number even: 403?", "response": "no"}
+{"instruction": "Is this number even: 418?", "response": "yes"}
+{"instruction": "Is this number even: 419?", "response": "no"}
+{"instruction": "Is this number even: 414?", "response": "yes"}
+{"instruction": "Is this number even: 415?", "response": "no"}
+{"instruction": "Is this number even: 458?", "response": "yes"}
+{"instruction": "Is this number even: 459?", "response": "no"}
+{"instruction": "Is this number even: 484?", "response": "yes"}
+{"instruction": "Is this number even: 485?", "response": "no"}
+{"instruction": "Is this number even: 492?", "response": "yes"}
+{"instruction": "Is this number even: 493?", "response": "no"}
+{"instruction": "Is this number even: 472?", "response": "yes"}
+{"instruction": "Is this number even: 473?", "response": "no"}
+{"instruction": "Is this number even: 460?", "response": "yes"}
+{"instruction": "Is this number even: 461?", "response": "no"}
+{"instruction": "Is this number even: 410?", "response": "yes"}
+{"instruction": "Is this number even: 411?", "response": "no"}
+{"instruction": "Is this number even: 470?", "response": "yes"}
+{"instruction": "Is this number even: 471?", "response": "no"}
+{"instruction": "Is this number even: 494?", "response": "yes"}
+{"instruction": "Is this number even: 495?", "response": "no"}
+{"instruction": "Is this number even: 480?", "response": "yes"}
+{"instruction": "Is this number even: 481?", "response": "no"}
+{"instruction": "Is this number even: 400?", "response": "yes"}
+{"instruction": "Is this number even: 401?", "response": "no"}
+{"instruction": "Is this number even: 454?", "response": "yes"}
+{"instruction": "Is this number even: 455?", "response": "no"}
+{"instruction": "Is this number even: 420?", "response": "yes"}
+{"instruction": "Is this number even: 421?", "response": "no"}
+{"instruction": "Is this number even: 430?", "response": "yes"}
+{"instruction": "Is this number even: 431?", "response": "no"}
+{"instruction": "Is this number even: 478?", "response": "yes"}
+{"instruction": "Is this number even: 479?", "response": "no"}
+{"instruction": "Is this number even: 432?", "response": "yes"}
+{"instruction": "Is this number even: 433?", "response": "no"}
+{"instruction": "Would you describe 636 as even?", "response": "yes"}
+{"instruction": "Would you describe 637 as even?", "response": "no"}
+{"instruction": "Would you describe 620 as even?", "response": "yes"}
+{"instruction": "Would you describe 621 as even?", "response": "no"}
+{"instruction": "Would you describe 632 as even?", "response": "yes"}
+{"instruction": "Would you describe 633 as even?", "response": "no"}
+{"instruction": "Would you describe 640 as even?", "response": "yes"}
+{"instruction": "Would you describe 641 as even?", "response": "no"}
+{"instruction": "Would you describe 612 as even?", "response": "yes"}
+{"instruction": "Would you describe 613 as even?", "response": "no"}
+{"instruction": "Would you describe 668 as even?", "response": "yes"}
+{"instruction": "Would you describe 669 as even?", "response": "no"}
+{"instruction": "Would you describe 604 as even?", "response": "yes"}
+{"instruction": "Would you describe 605 as even?", "response": "no"}
+{"instruction": "Would you describe 642 as even?", "response": "yes"}
+{"instruction": "Would you describe 643 as even?", "response": "no"}
+{"instruction": "Would you describe 660 as even?", "response": "yes"}
+{"instruction": "Would you describe 661 as even?", "response": "no"}
+{"instruction": "Would you describe 634 as even?", "response": "yes"}
+{"instruction": "Would you describe 635 as even?", "response": "no"}
+{"instruction": "Would you describe 666 as even?", "response": "yes"}
+{"instruction": "Would you describe 667 as even?", "response": "no"}
+{"instruction": "Would you describe 622 as even?", "response": "yes"}
+{"instruction": "Would you describe 623 as even?", "response": "no"}
+{"instruction": "Would you describe 682 as even?", "response": "yes"}
+{"instruction": "Would you describe 683 as even?", "response": "no"}
+{"instruction": "Would you describe 630 as even?", "response": "yes"}
+{"instruction": "Would you describe 631 as even?", "response": "no"}
+{"instruction": "Would you describe 654 as even?", "response": "yes"}
+{"instruction": "Would you describe 655 as even?", "response": "no"}
+{"instruction": "Would you describe 662 as even?", "response": "yes"}
+{"instruction": "Would you describe 663 as even?", "response": "no"}
+{"instruction": "Would you describe 690 as even?", "response": "yes"}
+{"instruction": "Would you describe 691 as even?", "response": "no"}
+{"instruction": "Would you describe 664 as even?", "response": "yes"}
+{"instruction": "Would you describe 665 as even?", "response": "no"}
+{"instruction": "Would you describe 624 as even?", "response": "yes"}
+{"instruction": "Would you describe 625 as even?", "response": "no"}
+{"instruction": "Would you describe 674 as even?", "response": "yes"}
+{"instruction": "Would you describe 675 as even?", "response": "no"}
+{"instruction": "Would you describe 670 as even?", "response": "yes"}
+{"instruction": "Would you describe 671 as even?", "response": "no"}
+{"instruction": "Would you describe 626 as even?", "response": "yes"}
+{"instruction": "Would you describe 627 as even?", "response": "no"}
+{"instruction": "Would you describe 676 as even?", "response": "yes"}
+{"instruction": "Would you describe 677 as even?", "response": "no"}
+{"instruction": "Would you describe 602 as even?", "response": "yes"}
+{"instruction": "Would you describe 603 as even?", "response": "no"}
+{"instruction": "Is the following value even: 878?", "response": "yes"}
+{"instruction": "Is the following value even: 879?", "response": "no"}
+{"instruction": "Is the following value even: 840?", "response": "yes"}
+{"instruction": "Is the following value even: 841?", "response": "no"}
+{"instruction": "Is the following value even: 832?", "response": "yes"}
+{"instruction": "Is the following value even: 833?", "response": "no"}
+{"instruction": "Is the following value even: 848?", "response": "yes"}
+{"instruction": "Is the following value even: 849?", "response": "no"}
+{"instruction": "Is the following value even: 854?", "response": "yes"}
+{"instruction": "Is the following value even: 855?", "response": "no"}
+{"instruction": "Is the following value even: 856?", "response": "yes"}
+{"instruction": "Is the following value even: 857?", "response": "no"}
+{"instruction": "Is the following value even: 830?", "response": "yes"}
+{"instruction": "Is the following value even: 831?", "response": "no"}
+{"instruction": "Is the following value even: 814?", "response": "yes"}
+{"instruction": "Is the following value even: 815?", "response": "no"}
+{"instruction": "Is the following value even: 864?", "response": "yes"}
+{"instruction": "Is the following value even: 865?", "response": "no"}
+{"instruction": "Is the following value even: 866?", "response": "yes"}
+{"instruction": "Is the following value even: 867?", "response": "no"}
+{"instruction": "Is the following value even: 818?", "response": "yes"}
+{"instruction": "Is the following value even: 819?", "response": "no"}
+{"instruction": "Is the following value even: 808?", "response": "yes"}
+{"instruction": "Is the following value even: 809?", "response": "no"}
+{"instruction": "Is the following value even: 836?", "response": "yes"}
+{"instruction": "Is the following value even: 837?", "response": "no"}
+{"instruction": "Is the following value even: 862?", "response": "yes"}
+{"instruction": "Is the following value even: 863?", "response": "no"}
+{"instruction": "Is the following value even: 806?", "response": "yes"}
+{"instruction": "Is the following value even: 807?", "response": "no"}
+{"instruction": "Is the following value even: 800?", "response": "yes"}
+{"instruction": "Is the following value even: 801?", "response": "no"}
+{"instruction": "Is the following value even: 844?", "response": "yes"}
+{"instruction": "Is the following value even: 845?", "response": "no"}
+{"instruction": "Is the following value even: 824?", "response": "yes"}
+{"instruction": "Is the following value even: 825?", "response": "no"}
+{"instruction": "Is the following value even: 870?", "response": "yes"}
+{"instruction": "Is the following value even: 871?", "response": "no"}
+{"instruction": "Is the following value even: 860?", "response": "yes"}
+{"instruction": "Is the following value even: 861?", "response": "no"}
+{"instruction": "Is the following value even: 802?", "response": "yes"}
+{"instruction": "Is the following value even: 803?", "response": "no"}
+{"instruction": "Is the following value even: 892?", "response": "yes"}
+{"instruction": "Is the following value even: 893?", "response": "no"}
+{"instruction": "Is the following value even: 850?", "response": "yes"}
+{"instruction": "Is the following value even: 851?", "response": "no"}
+{"instruction": "Is the following value even: 876?", "response": "yes"}
+{"instruction": "Is the following value even: 877?", "response": "no"}
+{"instruction": "Fern is taller than Sol. Is Fern taller than Sol?", "response": "yes"}
+{"instruction": "Sol is taller than Fern. Is Fern taller than Sol?", "response": "no"}
+{"instruction": "Joe is taller than Ada. Is Joe taller than Ada?", "response": "yes"}
+{"instruction": "Ada is taller than Joe. Is Joe taller than Ada?", "response": "no"}
+{"instruction": "Zane is taller than Jude. Is Zane taller than Jude?", "response": "yes"}
+{"instruction": "Jude is taller than Zane. Is Zane taller than Jude?", "response": "no"}
+{"instruction": "Jude is taller than Mai. Is Jude taller than Mai?", "response": "yes"}
+{"instruction": "Mai is taller than Jude. Is Jude taller than Mai?", "response": "no"}
+{"instruction": "Janet is taller than Fern. Is Janet taller than Fern?", "response": "yes"}
+{"instruction": "Fern is taller than Janet. Is Janet taller than Fern?", "response": "no"}
+{"instruction": "Joe is taller than Jude. Is Joe taller than Jude?", "response": "yes"}
+{"instruction": "Jude is taller than Joe. Is Joe taller than Jude?", "response": "no"}
+{"instruction": "Wes is taller than Sol. Is Wes taller than Sol?", "response": "yes"}
+{"instruction": "Sol is taller than Wes. Is Wes taller than Sol?", "response": "no"}
+{"instruction": "Eva is taller than Fern. Is Eva taller than Fern?", "response": "yes"}
+{"instruction": "Fern is taller than Eva. Is Eva taller than Fern?", "response": "no"}
+{"instruction": "Liam is taller than Nia. Is Liam taller than Nia?", "response": "yes"}
+{"instruction": "Nia is taller than Liam. Is Liam taller than Nia?", "response": "no"}
+{"instruction": "Eva is taller than Janet. Is Eva taller than Janet?", "response": "yes"}
+{"instruction": "Janet is taller than Eva. Is Eva taller than Janet?", "response": "no"}
+{"instruction": "Nell is taller than Zane. Is Nell taller than Zane?", "response": "yes"}
+{"instruction": "Zane is taller than Nell. Is Nell taller than Zane?", "response": "no"}
+{"instruction": "Liam is taller than Eva. Is Liam taller than Eva?", "response": "yes"}
+{"instruction": "Eva is taller than Liam. Is Liam taller than Eva?", "response": "no"}
+{"instruction": "Eva is taller than Joe. Is Eva taller than Joe?", "response": "yes"}
+{"instruction": "Joe is taller than Eva. Is Eva taller than Joe?", "response": "no"}
+{"instruction": "Quin is taller than Ada. Is Quin taller than Ada?", "response": "yes"}
+{"instruction": "Ada is taller than Quin. Is Quin taller than Ada?", "response": "no"}
+{"instruction": "Jude is taller than Eva. Is Jude taller than Eva?", "response": "yes"}
+{"instruction": "Eva is taller than Jude. Is Jude taller than Eva?", "response": "no"}
+{"instruction": "Oli is taller than Zane. Is Oli taller than Zane?", "response": "yes"}
+{"instruction": "Zane is taller than Oli. Is Oli taller than Zane?", "response": "no"}
+{"instruction": "Liam is taller than Jude. Is Liam taller than Jude?", "response": "yes"}
+{"instruction": "Jude is taller than Liam. Is Liam taller than Jude?", "response": "no"}
+{"instruction": "Opal is taller than Liam. Is Opal taller than Liam?", "response": "yes"}
+{"instruction": "Liam is taller than Opal. Is Opal taller than Liam?", "response": "no"}
+{"instruction": "Fern is taller than Oli. Is Fern taller than Oli?", "response": "yes"}
+{"instruction": "Oli is taller than Fern. Is Fern taller than Oli?", "response": "no"}
+{"instruction": "Zane is taller than Liam. Is Zane taller than Liam?", "response": "yes"}
+{"instruction": "Liam is taller than Zane. Is Zane taller than Liam?", "response": "no"}
+{"instruction": "Quin is taller than Sol. Is Quin taller than Sol?", "response": "yes"}
+{"instruction": "Sol is taller than Quin. Is Quin taller than Sol?", "response": "no"}
+{"instruction": "Quin is taller than Joe. Is Quin taller than Joe?", "response": "yes"}
+{"instruction": "Joe is taller than Quin. Is Quin taller than Joe?", "response": "no"}
+{"instruction": "Oli is taller than Cole. Is Oli taller than Cole?", "response": "yes"}
+{"instruction": "Cole is taller than Oli. Is Oli taller than Cole?", "response": "no"}
+{"instruction": "Oli is taller than Liam. Is Oli taller than Liam?", "response": "yes"}
+{"instruction": "Liam is taller than Oli. Is Oli taller than Liam?", "response": "no"}
+{"instruction": "Fern is taller than Oli. Oli is taller than Sol. Is Fern taller than Sol?", "response": "yes"}
+{"instruction": "Sol is taller than Oli. Oli is taller than Fern. Is Fern taller than Sol?", "response": "no"}
+{"instruction": "Joe is taller than Oli. Oli is taller than Ada. Is Joe taller than Ada?", "response": "yes"}
+{"instruction": "Ada is taller than Oli. Oli is taller than Joe. Is Joe taller than Ada?", "response": "no"}
+{"instruction": "Zane is taller than Ada. Ada is taller than Jude. Is Zane taller than Jude?", "response": "yes"}
+{"instruction": "Jude is taller than Ada. Ada is taller than Zane. Is Zane taller than Jude?", "response": "no"}
+{"instruction": "Jude is taller than Nell. Nell is taller than Mai. Is Jude taller than Mai?", "response": "yes"}
+{"instruction": "Mai is taller than Nell. Nell is taller than Jude. Is Jude taller than Mai?", "response": "no"}
+{"instruction": "Janet is taller than Quin. Quin is taller than Fern. Is Janet taller than Fern?", "response": "yes"}
+{"instruction": "Fern is taller than Quin. Quin is taller than Janet. Is Janet taller than Fern?", "response": "no"}
+{"instruction": "Joe is taller than Zane. Zane is taller than Jude. Is Joe taller than Jude?", "response": "yes"}
+{"instruction": "Jude is taller than Zane. Zane is taller than Joe. Is Joe taller than Jude?", "response": "no"}
+{"instruction": "Wes is taller than Jude. Jude is taller than Sol. Is Wes taller than Sol?", "response": "yes"}
+{"instruction": "Sol is taller than Jude. Jude is taller than Wes. Is Wes taller than Sol?", "response": "no"}
+{"instruction": "Eva is taller than Quin. Quin is taller than Fern. Is Eva taller than Fern?", "response": "yes"}
+{"instruction": "Fern is taller than Quin. Quin is taller than Eva. Is Eva taller than Fern?", "response": "no"}
+{"instruction": "Liam is taller than Ada. Ada is taller than Nia. Is Liam taller than Nia?", "response": "yes"}
+{"instruction": "Nia is taller than Ada. Ada is taller than Liam. Is Liam taller than Nia?", "response": "no"}
+{"instruction": "Eva is taller than Cole. Cole is taller than Janet. Is Eva taller than Janet?", "response": "yes"}
+{"instruction": "Janet is taller than Cole. Cole is taller than Eva. Is Eva taller than Janet?", "response": "no"}
+{"instruction": "Nell is taller than Fern. Fern is taller than Zane. Is Nell taller than Zane?", "response": "yes"}
+{"instruction": "Zane is taller than Fern. Fern is taller than Nell. Is Nell taller than Zane?", "response": "no"}
+{"instruction": "Liam is taller than Nia. Nia is taller than Eva. Is Liam taller than Eva?", "response": "yes"}
+{"instruction": "Eva is taller than Nia. Nia is taller than Liam. Is Liam taller than Eva?", "response": "no"}
+{"instruction": "Eva is taller than Opal. Opal is taller than Joe. Is Eva taller than Joe?", "response": "yes"}
+{"instruction": "Joe is taller than Opal. Opal is taller than Eva. Is Eva taller than Joe?", "response": "no"}
+{"instruction": "Quin is taller than Joe. Joe is taller than Ada. Is Quin taller than Ada?", "response": "yes"}
+{"instruction": "Ada is taller than Joe. Joe is taller than Quin. Is Quin taller than Ada?", "response": "no"}
+{"instruction": "Jude is taller than Cole. Cole is taller than Eva. Is Jude taller than Eva?", "response": "yes"}
+{"instruction": "Eva is taller than Cole. Cole is taller than Jude. Is Jude taller than Eva?", "response": "no"}
+{"instruction": "Oli is taller than Quin. Quin is taller than Zane. Is Oli taller than Zane?", "response": "yes"}
+{"instruction": "Zane is taller than Quin. Quin is taller than Oli. Is Oli taller than Zane?", "response": "no"}
+{"instruction": "Liam is taller than Janet. Janet is taller than Jude. Is Liam taller than Jude?", "response": "yes"}
+{"instruction": "Jude is taller than Janet. Janet is taller than Liam. Is Liam taller than Jude?", "response": "no"}
+{"instruction": "Opal is taller than Mai. Mai is taller than Liam. Is Opal taller than Liam?", "response": "yes"}
+{"instruction": "Liam is taller than Mai. Mai is taller than Opal. Is Opal taller than Liam?", "response": "no"}
+{"instruction": "Fern is taller than Opal. Opal is taller than Oli. Is Fern taller than Oli?", "response": "yes"}
+{"instruction": "Oli is taller than Opal. Opal is taller than Fern. Is Fern taller than Oli?", "response": "no"}
+{"instruction": "Zane is taller than Yuri. Yuri is taller than Liam. Is Zane taller than Liam?", "response": "yes"}
+{"instruction": "Liam is taller than Yuri. Yuri is taller than Zane. Is Zane taller than Liam?", "response": "no"}
+{"instruction": "Quin is taller than Opal. Opal is taller than Sol. Is Quin taller than Sol?", "response": "yes"}
+{"instruction": "Sol is taller than Opal. Opal is taller than Quin. Is Quin taller than Sol?", "response": "no"}
+{"instruction": "Quin is taller than Ada. Ada is taller than Joe. Is Quin taller than Joe?", "response": "yes"}
+{"instruction": "Joe is taller than Ada. Ada is taller than Quin. Is Quin taller than Joe?", "response": "no"}
+{"instruction": "Oli is taller than Nia. Nia is taller than Cole. Is Oli taller than Cole?", "response": "yes"}
+{"instruction": "Cole is taller than Nia. Nia is taller than Oli. Is Oli taller than Cole?", "response": "no"}
+{"instruction": "Oli is taller than Janet. Janet is taller than Liam. Is Oli taller than Liam?", "response": "yes"}
+{"instruction": "Liam is taller than Janet. Janet is taller than Oli. Is Oli taller than Liam?", "response": "no"}

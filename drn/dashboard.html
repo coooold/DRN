@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DRN · 训练观测</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#152840;font:15px/1.55 system-ui;font-variant-numeric:tabular-nums}main{max-width:1150px;margin:auto;padding:32px 4%}header,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #d6dee7;padding-bottom:16px}b{font-size:17px}small,footer{color:#54677e}h1{font-size:30px;margin:0}section,article{margin-top:18px;border:1px solid #dfe4ed;background:white;border-radius:16px;padding:22px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}strong{font-size:30px;display:block}progress{width:100%;accent-color:#008775;height:16px;margin:12px 0}button{border:1px solid #cbd5e1;border-radius:8px;padding:7px 12px;background:white;cursor:pointer;color:inherit}button[aria-pressed=true]{background:#193955;color:white}#state{background:#def4ed;color:#076754;border-radius:24px;padding:5px 13px}svg{display:block;width:100%;height:310px}#legend{display:flex;gap:20px;flex-wrap:wrap;font-size:14px}table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap}th,td{padding:11px;border-bottom:1px solid #edf0f4}th{font-size:13px;color:#52647a}th:first-child,td:first-child{text-align:left}footer{padding:16px 0;font-size:13px}@media(max-width:640px){.grid{grid-template-columns:1fr;gap:0}article{display:flex;justify-content:space-between;align-items:center;padding:12px;margin-top:9px}strong{font-size:21px}section{padding:14px}main{padding-top:16px}}
+</style><main>
+<header><b>DRN　/　训练观测</b><small id="clock">连接中…</small><button id="refresh">立即刷新</button></header>
+<section><div class="line"><h1 id="stage">基础课 · 规模实验</h1><span id="state" role="status">读取中</span></div>
+<progress id="bar" max="10" value="0"></progress><div class="line"><span id="total"></span><small id="age"></small><small id="speed"></small></div></section>
+<div class="grid" id="metrics"></div>
+<section><div class="line"><b>阶段趋势</b><nav><button aria-pressed="true">综合</button><button aria-pressed="false">补全</button><button aria-pressed="false">迁移</button><button aria-pressed="false">对照</button><button aria-pressed="false">巩固</button></nav></div>
+<svg id="plot" role="img" aria-label="已提交阶段实测曲线"></svg><div id="legend"></div></section>
+<section style="overflow:auto"><b>逐轮实测 · Clear</b><table><thead><tr><th>阶段</th><th>综合</th><th>复习题</th><th>未见题</th><th>未见成对</th><th>新词</th><th>稳定粒子</th><th>持续群集中度</th></tr></thead><tbody id="detail"></tbody></table></section>
+<footer>每 30 秒同步 · 课程从阶段 104 开始，续训曲线从本次首个实测阶段开始。进度含批内已训练但未提交的示范，曲线只用已提交权重。720 题 = 300 复习对照 + 420 未见题；两次固定乱序取均值。未见成对要求同词首两题都对；新词合并复述和补全。对照页三条线均为乱序 90277，负荷调节消融仅在基线和末轮做只读测验，中间轮空缺不计零分。稳定粒子不是正确率。横轴为阶段。</footer></main>
+<script>
+const $=x=>document.getElementById(x), fmt=n=>n.toLocaleString('zh-CN'),pct=x=>x==null?'—':x.toFixed(2)+'%', colors=['#1261bb','#008372','#ad5b09','#8756c2'];
+let mode=0,rows=[],busy=false;
+const seriesKeys=[['overall','review','held'],['review_completion','new_wording','new_clue','new_material'],['pairs','repeat_material','color_binding','place_binding'],['clean','noise','ablate'],['stable']];
+const seriesNames=[['综合','复习题','未见题'],['练过的题','新问法','新线索','新词补全'],['未见成对','新词复述','颜色新组合','位置新组合'],['无噪声','4% 噪声','关闭负荷调节'],['稳定粒子（万）']];
+function draw(){
+ if(!rows.length)return;
+ const w=$('plot').clientWidth,l=52,dx=(w-l-13)/Math.max(1,rows.length-1),x=i=>l+i*dx;
+ const names=seriesNames[mode],series=rows.map(r=>seriesKeys[mode].map(k=>k==='stable'?r[k]/1e4:r[k]));
+ const max=Math.max(5,Math.ceil(Math.max(1,...series.flat().filter(Number.isFinite))/5)*5),y=v=>268-240*v/max;
+ let t='';
+ for(let i=0;i<=5;i++){let v=max*i/5;t+='<path stroke="#e2e8ef" d="M'+l+' '+y(v)+'H'+(w-10)+'"/><text x="41" y="'+(y(v)+4)+'" text-anchor="end">'+v+(mode===4?'':'%')+'</text>'}
+ rows.forEach((r,i)=>{if(dx>=32||!(i%2))t+='<text x="'+x(i)+'" y="292" text-anchor="middle">'+r.s+'</text>'});
+ names.forEach((name,j)=>{series.forEach((a,i)=>{let v=a[j];if(v==null)return;
+ if(i&&series[i-1][j]!=null&&rows[i].s===rows[i-1].s+1)t+='<path stroke="'+colors[j]+'" stroke-width="2.5" d="M'+x(i-1)+' '+y(series[i-1][j])+'L'+x(i)+' '+y(v)+'"/>';
+ t+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="4.5" fill="'+colors[j]+'"><title>'+rows[i].s+' · '+name+' '+v.toFixed(2)+(mode===4?'':'%')+'</title></circle>'})});
+ $('plot').innerHTML='<g fill="#64748b" font-size="12">'+t+'</g>';
+ $('legend').innerHTML=names.map((n,i)=>'<span style="color:'+colors[i]+'">● '+n+'</span>').join('')
+}
+function render(d){
+ rows=d.rows||[];
+ $('state').textContent=d.state;
+ if(!d.total)return;
+ $('stage').textContent='Clear · 已提交阶段 '+d.stage+' · 第 '+d.round+' / 4 轮';
+ $('bar').max=d.total;$('bar').value=d.committed+d.count;
+ $('total').textContent='已提交 '+fmt(d.committed)+' / '+fmt(d.total)+' 次';
+ $('age').textContent=d.count?'本轮内存进度 '+fmt(d.count)+' / '+fmt(d.batch):'';
+ $('speed').textContent=d.speed?d.speed.toFixed(1)+' 次/秒':'';
+ const r=rows.at(-1);
+ if(!r)return;
+ $('metrics').innerHTML=['综合','复习题','未见题'].map((s,i)=>{
+ const k=seriesKeys[0][i],change=r[k]-rows[0][k];
+ return '<article>'+s+'正确率<strong>'+pct(r[k])+'</strong><small>阶段 '+r.s+' · 较阶段 '+rows[0].s+' '+(change>0?'+':'')+change.toFixed(2)+' 个百分点</small></article>'}).join('');
+ $('detail').innerHTML=rows.slice().reverse().map(a=>'<tr>'+[a.s,...[a.overall,a.review,a.held,a.pairs,a.novel].map(pct),fmt(a.stable),pct(a.peak)].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');draw()
+}
+async function update(){if(busy)return;busy=true;try{let r=await fetch('/api',{cache:'no-store',signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error();render(await r.json());$('clock').textContent='同步于 '+new Date().toLocaleTimeString()+' · 30 秒刷新'}catch{$('state').textContent='同步失败 · 等待重试'}finally{busy=false}}
+const tabs=document.querySelectorAll('nav button');tabs.forEach((b,i)=>b.onclick=()=>{mode=i;tabs.forEach((c,j)=>c.setAttribute('aria-pressed',j===mode));draw()});
+$('refresh').onclick=update;window.onresize=draw;update();setInterval(update,30000)
+</script></html>

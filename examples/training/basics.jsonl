@@ -1,0 +1,1296 @@
+{"instruction": "Please repeat this word: ca", "response": "ca"}
+{"instruction": "Please repeat this word: do", "response": "do"}
+{"instruction": "Please repeat this word: su", "response": "su"}
+{"instruction": "Please repeat this word: pe", "response": "pe"}
+{"instruction": "Please repeat this word: fo", "response": "fo"}
+{"instruction": "Please repeat this word: re", "response": "re"}
+{"instruction": "Please repeat this word: ma", "response": "ma"}
+{"instruction": "Please repeat this word: cu", "response": "cu"}
+{"instruction": "Please repeat this word: be", "response": "be"}
+{"instruction": "Please repeat this word: ha", "response": "ha"}
+{"instruction": "Please repeat this word: pi", "response": "pi"}
+{"instruction": "Please repeat this word: bo", "response": "bo"}
+{"instruction": "Please repeat this word: fi", "response": "fi"}
+{"instruction": "Please repeat this word: he", "response": "he"}
+{"instruction": "Please repeat this word: li", "response": "li"}
+{"instruction": "Please repeat this word: ja", "response": "ja"}
+{"instruction": "Please repeat this word: ne", "response": "ne"}
+{"instruction": "Please repeat this word: ow", "response": "ow"}
+{"instruction": "Please repeat this word: ra", "response": "ra"}
+{"instruction": "Please repeat this word: bu", "response": "bu"}
+{"instruction": "Please repeat this word: ke", "response": "ke"}
+{"instruction": "Please repeat this word: to", "response": "to"}
+{"instruction": "Please repeat this word: va", "response": "va"}
+{"instruction": "Please repeat this word: po", "response": "po"}
+{"instruction": "Please repeat this word: pla", "response": "pla"}
+{"instruction": "Please repeat this word: gri", "response": "gri"}
+{"instruction": "Please repeat this word: win", "response": "win"}
+{"instruction": "Please repeat this word: bee", "response": "bee"}
+{"instruction": "Please complete this word: ca", "response": "cat"}
+{"instruction": "Please complete this word: do", "response": "dog"}
+{"instruction": "Please complete this word: su", "response": "sun"}
+{"instruction": "Please complete this word: pe", "response": "pen"}
+{"instruction": "Please complete this word: fo", "response": "fox"}
+{"instruction": "Please complete this word: re", "response": "red"}
+{"instruction": "Please complete this word: ma", "response": "map"}
+{"instruction": "Please complete this word: cu", "response": "cup"}
+{"instruction": "Please complete this word: be", "response": "bed"}
+{"instruction": "Please complete this word: ha", "response": "hat"}
+{"instruction": "Please complete this word: pi", "response": "pig"}
+{"instruction": "Please complete this word: bo", "response": "box"}
+{"instruction": "Please complete this word: fi", "response": "fig"}
+{"instruction": "Please complete this word: he", "response": "hen"}
+{"instruction": "Please complete this word: li", "response": "lip"}
+{"instruction": "Please complete this word: ja", "response": "jar"}
+{"instruction": "Please complete this word: ne", "response": "net"}
+{"instruction": "Please complete this word: ow", "response": "owl"}
+{"instruction": "Please complete this word: ra", "response": "rat"}
+{"instruction": "Please complete this word: bu", "response": "bus"}
+{"instruction": "Please complete this word: ke", "response": "key"}
+{"instruction": "Please complete this word: to", "response": "toy"}
+{"instruction": "Please complete this word: va", "response": "van"}
+{"instruction": "Please complete this word: po", "response": "pot"}
+{"instruction": "Please complete this word: pla", "response": "planet"}
+{"instruction": "Please complete this word: gri", "response": "grizzly"}
+{"instruction": "Please complete this word: win", "response": "winter"}
+{"instruction": "Please complete this word: bee", "response": "beetle"}
+{"instruction": "What color is a ripe banana?", "response": "yellow"}
+{"instruction": "What color is grass?", "response": "green"}
+{"instruction": "What color is snow?", "response": "white"}
+{"instruction": "What color is coal?", "response": "black"}
+{"instruction": "Where does a fish live?", "response": "water"}
+{"instruction": "Where does a bird lay eggs?", "response": "nest"}
+{"instruction": "Which animal says meow?", "response": "cat"}
+{"instruction": "Which animal says woof?", "response": "dog"}
+{"instruction": "What is the opposite of night?", "response": "day"}
+{"instruction": "What is the opposite of hot?", "response": "cold"}
+{"instruction": "What is the opposite of up?", "response": "down"}
+{"instruction": "What is the opposite of left?", "response": "right"}
+{"instruction": "Repeat: ca", "response": "ca"}
+{"instruction": "Repeat: do", "response": "do"}
+{"instruction": "Repeat: su", "response": "su"}
+{"instruction": "Repeat: pe", "response": "pe"}
+{"instruction": "Repeat: fo", "response": "fo"}
+{"instruction": "Repeat: re", "response": "re"}
+{"instruction": "Repeat: ma", "response": "ma"}
+{"instruction": "Repeat: cu", "response": "cu"}
+{"instruction": "Repeat: be", "response": "be"}
+{"instruction": "Repeat: ha", "response": "ha"}
+{"instruction": "Repeat: pi", "response": "pi"}
+{"instruction": "Repeat: bo", "response": "bo"}
+{"instruction": "Repeat: fi", "response": "fi"}
+{"instruction": "Repeat: he", "response": "he"}
+{"instruction": "Repeat: li", "response": "li"}
+{"instruction": "Repeat: ja", "response": "ja"}
+{"instruction": "Repeat: ne", "response": "ne"}
+{"instruction": "Repeat: ow", "response": "ow"}
+{"instruction": "Repeat: ra", "response": "ra"}
+{"instruction": "Repeat: bu", "response": "bu"}
+{"instruction": "Repeat: ke", "response": "ke"}
+{"instruction": "Repeat: to", "response": "to"}
+{"instruction": "Repeat: va", "response": "va"}
+{"instruction": "Repeat: po", "response": "po"}
+{"instruction": "Repeat: pla", "response": "pla"}
+{"instruction": "Repeat: gri", "response": "gri"}
+{"instruction": "Repeat: win", "response": "win"}
+{"instruction": "Repeat: bee", "response": "bee"}
+{"instruction": "Complete: ca", "response": "cat"}
+{"instruction": "Complete: do", "response": "dog"}
+{"instruction": "Complete: su", "response": "sun"}
+{"instruction": "Complete: pe", "response": "pen"}
+{"instruction": "Complete: fo", "response": "fox"}
+{"instruction": "Complete: re", "response": "red"}
+{"instruction": "Complete: ma", "response": "map"}
+{"instruction": "Complete: cu", "response": "cup"}
+{"instruction": "Complete: be", "response": "bed"}
+{"instruction": "Complete: ha", "response": "hat"}
+{"instruction": "Complete: pi", "response": "pig"}
+{"instruction": "Complete: bo", "response": "box"}
+{"instruction": "Complete: fi", "response": "fig"}
+{"instruction": "Complete: he", "response": "hen"}
+{"instruction": "Complete: li", "response": "lip"}
+{"instruction": "Complete: ja", "response": "jar"}
+{"instruction": "Complete: ne", "response": "net"}
+{"instruction": "Complete: ow", "response": "owl"}
+{"instruction": "Complete: ra", "response": "rat"}
+{"instruction": "Complete: bu", "response": "bus"}
+{"instruction": "Complete: ke", "response": "key"}
+{"instruction": "Complete: to", "response": "toy"}
+{"instruction": "Complete: va", "response": "van"}
+{"instruction": "Complete: po", "response": "pot"}
+{"instruction": "Complete: pla", "response": "planet"}
+{"instruction": "Complete: gri", "response": "grizzly"}
+{"instruction": "Complete: win", "response": "winter"}
+{"instruction": "Complete: bee", "response": "beetle"}
+{"instruction": "Please answer: What color is a ripe banana?", "response": "yellow"}
+{"instruction": "Please answer: What color is grass?", "response": "green"}
+{"instruction": "Please answer: What color is snow?", "response": "white"}
+{"instruction": "Please answer: What color is coal?", "response": "black"}
+{"instruction": "Please answer: Where does a fish live?", "response": "water"}
+{"instruction": "Please answer: Where does a bird lay eggs?", "response": "nest"}
+{"instruction": "Please answer: Which animal says meow?", "response": "cat"}
+{"instruction": "Please answer: Which animal says woof?", "response": "dog"}
+{"instruction": "Please answer: What is the opposite of night?", "response": "day"}
+{"instruction": "Please answer: What is the opposite of hot?", "response": "cold"}
+{"instruction": "Please answer: What is the opposite of up?", "response": "down"}
+{"instruction": "Please answer: What is the opposite of left?", "response": "right"}
+{"instruction": "Please repeat: ca", "response": "ca"}
+{"instruction": "Please repeat: do", "response": "do"}
+{"instruction": "Please repeat: su", "response": "su"}
+{"instruction": "Please repeat: pe", "response": "pe"}
+{"instruction": "Please repeat: fo", "response": "fo"}
+{"instruction": "Please repeat: re", "response": "re"}
+{"instruction": "Please repeat: ma", "response": "ma"}
+{"instruction": "Please repeat: cu", "response": "cu"}
+{"instruction": "Please repeat: be", "response": "be"}
+{"instruction": "Please repeat: ha", "response": "ha"}
+{"instruction": "Please repeat: pi", "response": "pi"}
+{"instruction": "Please repeat: bo", "response": "bo"}
+{"instruction": "Please repeat: fi", "response": "fi"}
+{"instruction": "Please repeat: he", "response": "he"}
+{"instruction": "Please repeat: li", "response": "li"}
+{"instruction": "Please repeat: ja", "response": "ja"}
+{"instruction": "Please repeat: ne", "response": "ne"}
+{"instruction": "Please repeat: ow", "response": "ow"}
+{"instruction": "Please repeat: ra", "response": "ra"}
+{"instruction": "Please repeat: bu", "response": "bu"}
+{"instruction": "Please repeat: ke", "response": "ke"}
+{"instruction": "Please repeat: to", "response": "to"}
+{"instruction": "Please repeat: va", "response": "va"}
+{"instruction": "Please repeat: po", "response": "po"}
+{"instruction": "Please repeat: pla", "response": "pla"}
+{"instruction": "Please repeat: gri", "response": "gri"}
+{"instruction": "Please repeat: win", "response": "win"}
+{"instruction": "Please repeat: bee", "response": "bee"}
+{"instruction": "Please complete: ca", "response": "cat"}
+{"instruction": "Please complete: do", "response": "dog"}
+{"instruction": "Please complete: su", "response": "sun"}
+{"instruction": "Please complete: pe", "response": "pen"}
+{"instruction": "Please complete: fo", "response": "fox"}
+{"instruction": "Please complete: re", "response": "red"}
+{"instruction": "Please complete: ma", "response": "map"}
+{"instruction": "Please complete: cu", "response": "cup"}
+{"instruction": "Please complete: be", "response": "bed"}
+{"instruction": "Please complete: ha", "response": "hat"}
+{"instruction": "Please complete: pi", "response": "pig"}
+{"instruction": "Please complete: bo", "response": "box"}
+{"instruction": "Please complete: fi", "response": "fig"}
+{"instruction": "Please complete: he", "response": "hen"}
+{"instruction": "Please complete: li", "response": "lip"}
+{"instruction": "Please complete: ja", "response": "jar"}
+{"instruction": "Please complete: ne", "response": "net"}
+{"instruction": "Please complete: ow", "response": "owl"}
+{"instruction": "Please complete: ra", "response": "rat"}
+{"instruction": "Please complete: bu", "response": "bus"}
+{"instruction": "Please complete: ke", "response": "key"}
+{"instruction": "Please complete: to", "response": "toy"}
+{"instruction": "Please complete: va", "response": "van"}
+{"instruction": "Please complete: po", "response": "pot"}
+{"instruction": "Please complete: pla", "response": "planet"}
+{"instruction": "Please complete: gri", "response": "grizzly"}
+{"instruction": "Please complete: win", "response": "winter"}
+{"instruction": "Please complete: bee", "response": "beetle"}
+{"instruction": "Tell me: What color is a ripe banana?", "response": "yellow"}
+{"instruction": "Tell me: What color is grass?", "response": "green"}
+{"instruction": "Tell me: What color is snow?", "response": "white"}
+{"instruction": "Tell me: What color is coal?", "response": "black"}
+{"instruction": "Tell me: Where does a fish live?", "response": "water"}
+{"instruction": "Tell me: Where does a bird lay eggs?", "response": "nest"}
+{"instruction": "Tell me: Which animal says meow?", "response": "cat"}
+{"instruction": "Tell me: Which animal says woof?", "response": "dog"}
+{"instruction": "Tell me: What is the opposite of night?", "response": "day"}
+{"instruction": "Tell me: What is the opposite of hot?", "response": "cold"}
+{"instruction": "Tell me: What is the opposite of up?", "response": "down"}
+{"instruction": "Tell me: What is the opposite of left?", "response": "right"}
+{"instruction": "Please repeat this word: ba", "response": "ba"}
+{"instruction": "Please repeat this word: co", "response": "co"}
+{"instruction": "Please repeat this word: el", "response": "el"}
+{"instruction": "Please repeat this word: gu", "response": "gu"}
+{"instruction": "Please repeat this word: lo", "response": "lo"}
+{"instruction": "Please repeat this word: in", "response": "in"}
+{"instruction": "Please repeat this word: nu", "response": "nu"}
+{"instruction": "Please repeat this word: dr", "response": "dr"}
+{"instruction": "Please repeat this word: se", "response": "se"}
+{"instruction": "Please repeat this word: pu", "response": "pu"}
+{"instruction": "Please repeat this word: ya", "response": "ya"}
+{"instruction": "Please repeat this word: zo", "response": "zo"}
+{"instruction": "Please complete this word: ba", "response": "bat"}
+{"instruction": "Please complete this word: co", "response": "cow"}
+{"instruction": "Please complete this word: el", "response": "elf"}
+{"instruction": "Please complete this word: gu", "response": "gum"}
+{"instruction": "Please complete this word: lo", "response": "log"}
+{"instruction": "Please complete this word: in", "response": "ink"}
+{"instruction": "Please complete this word: nu", "response": "nut"}
+{"instruction": "Please complete this word: dr", "response": "dry"}
+{"instruction": "Please complete this word: se", "response": "sea"}
+{"instruction": "Please complete this word: pu", "response": "pup"}
+{"instruction": "Please complete this word: ya", "response": "yam"}
+{"instruction": "Please complete this word: zo", "response": "zoo"}
+{"instruction": "Repeat: ba", "response": "ba"}
+{"instruction": "Repeat: co", "response": "co"}
+{"instruction": "Repeat: el", "response": "el"}
+{"instruction": "Repeat: gu", "response": "gu"}
+{"instruction": "Repeat: lo", "response": "lo"}
+{"instruction": "Repeat: in", "response": "in"}
+{"instruction": "Repeat: nu", "response": "nu"}
+{"instruction": "Repeat: dr", "response": "dr"}
+{"instruction": "Repeat: se", "response": "se"}
+{"instruction": "Repeat: pu", "response": "pu"}
+{"instruction": "Repeat: ya", "response": "ya"}
+{"instruction": "Repeat: zo", "response": "zo"}
+{"instruction": "Complete: ba", "response": "bat"}
+{"instruction": "Complete: co", "response": "cow"}
+{"instruction": "Complete: el", "response": "elf"}
+{"instruction": "Complete: gu", "response": "gum"}
+{"instruction": "Complete: lo", "response": "log"}
+{"instruction": "Complete: in", "response": "ink"}
+{"instruction": "Complete: nu", "response": "nut"}
+{"instruction": "Complete: dr", "response": "dry"}
+{"instruction": "Complete: se", "response": "sea"}
+{"instruction": "Complete: pu", "response": "pup"}
+{"instruction": "Complete: ya", "response": "yam"}
+{"instruction": "Complete: zo", "response": "zoo"}
+{"instruction": "Please repeat: ba", "response": "ba"}
+{"instruction": "Please repeat: co", "response": "co"}
+{"instruction": "Please repeat: el", "response": "el"}
+{"instruction": "Please repeat: gu", "response": "gu"}
+{"instruction": "Please repeat: lo", "response": "lo"}
+{"instruction": "Please repeat: in", "response": "in"}
+{"instruction": "Please repeat: nu", "response": "nu"}
+{"instruction": "Please repeat: dr", "response": "dr"}
+{"instruction": "Please repeat: se", "response": "se"}
+{"instruction": "Please repeat: pu", "response": "pu"}
+{"instruction": "Please repeat: ya", "response": "ya"}
+{"instruction": "Please repeat: zo", "response": "zo"}
+{"instruction": "Please complete: ba", "response": "bat"}
+{"instruction": "Please complete: co", "response": "cow"}
+{"instruction": "Please complete: el", "response": "elf"}
+{"instruction": "Please complete: gu", "response": "gum"}
+{"instruction": "Please complete: lo", "response": "log"}
+{"instruction": "Please complete: in", "response": "ink"}
+{"instruction": "Please complete: nu", "response": "nut"}
+{"instruction": "Please complete: dr", "response": "dry"}
+{"instruction": "Please complete: se", "response": "sea"}
+{"instruction": "Please complete: pu", "response": "pup"}
+{"instruction": "Please complete: ya", "response": "yam"}
+{"instruction": "Please complete: zo", "response": "zoo"}
+{"instruction": "Repeat this: ca", "response": "ca"}
+{"instruction": "Repeat this: do", "response": "do"}
+{"instruction": "Repeat this: su", "response": "su"}
+{"instruction": "Repeat this: pe", "response": "pe"}
+{"instruction": "Repeat this: fo", "response": "fo"}
+{"instruction": "Repeat this: re", "response": "re"}
+{"instruction": "Repeat this: ma", "response": "ma"}
+{"instruction": "Repeat this: cu", "response": "cu"}
+{"instruction": "Repeat this: be", "response": "be"}
+{"instruction": "Repeat this: ha", "response": "ha"}
+{"instruction": "Repeat this: pi", "response": "pi"}
+{"instruction": "Repeat this: bo", "response": "bo"}
+{"instruction": "Repeat this: fi", "response": "fi"}
+{"instruction": "Repeat this: he", "response": "he"}
+{"instruction": "Repeat this: li", "response": "li"}
+{"instruction": "Repeat this: ja", "response": "ja"}
+{"instruction": "Repeat this: ne", "response": "ne"}
+{"instruction": "Repeat this: ow", "response": "ow"}
+{"instruction": "Repeat this: ra", "response": "ra"}
+{"instruction": "Repeat this: bu", "response": "bu"}
+{"instruction": "Repeat this: ke", "response": "ke"}
+{"instruction": "Repeat this: to", "response": "to"}
+{"instruction": "Repeat this: va", "response": "va"}
+{"instruction": "Repeat this: po", "response": "po"}
+{"instruction": "Repeat this: pla", "response": "pla"}
+{"instruction": "Repeat this: gri", "response": "gri"}
+{"instruction": "Repeat this: win", "response": "win"}
+{"instruction": "Repeat this: bee", "response": "bee"}
+{"instruction": "Repeat this: ba", "response": "ba"}
+{"instruction": "Repeat this: co", "response": "co"}
+{"instruction": "Repeat this: el", "response": "el"}
+{"instruction": "Repeat this: gu", "response": "gu"}
+{"instruction": "Repeat this: lo", "response": "lo"}
+{"instruction": "Repeat this: in", "response": "in"}
+{"instruction": "Repeat this: nu", "response": "nu"}
+{"instruction": "Repeat this: dr", "response": "dr"}
+{"instruction": "Repeat this: se", "response": "se"}
+{"instruction": "Repeat this: pu", "response": "pu"}
+{"instruction": "Repeat this: ya", "response": "ya"}
+{"instruction": "Repeat this: zo", "response": "zo"}
+{"instruction": "Complete this: ca", "response": "cat"}
+{"instruction": "Complete this: do", "response": "dog"}
+{"instruction": "Complete this: su", "response": "sun"}
+{"instruction": "Complete this: pe", "response": "pen"}
+{"instruction": "Complete this: fo", "response": "fox"}
+{"instruction": "Complete this: re", "response": "red"}
+{"instruction": "Complete this: ma", "response": "map"}
+{"instruction": "Complete this: cu", "response": "cup"}
+{"instruction": "Complete this: be", "response": "bed"}
+{"instruction": "Complete this: ha", "response": "hat"}
+{"instruction": "Complete this: pi", "response": "pig"}
+{"instruction": "Complete this: bo", "response": "box"}
+{"instruction": "Complete this: fi", "response": "fig"}
+{"instruction": "Complete this: he", "response": "hen"}
+{"instruction": "Complete this: li", "response": "lip"}
+{"instruction": "Complete this: ja", "response": "jar"}
+{"instruction": "Complete this: ne", "response": "net"}
+{"instruction": "Complete this: ow", "response": "owl"}
+{"instruction": "Complete this: ra", "response": "rat"}
+{"instruction": "Complete this: bu", "response": "bus"}
+{"instruction": "Complete this: ke", "response": "key"}
+{"instruction": "Complete this: to", "response": "toy"}
+{"instruction": "Complete this: va", "response": "van"}
+{"instruction": "Complete this: po", "response": "pot"}
+{"instruction": "Complete this: pla", "response": "planet"}
+{"instruction": "Complete this: gri", "response": "grizzly"}
+{"instruction": "Complete this: win", "response": "winter"}
+{"instruction": "Complete this: bee", "response": "beetle"}
+{"instruction": "Complete this: ba", "response": "bat"}
+{"instruction": "Complete this: co", "response": "cow"}
+{"instruction": "Complete this: el", "response": "elf"}
+{"instruction": "Complete this: gu", "response": "gum"}
+{"instruction": "Complete this: lo", "response": "log"}
+{"instruction": "Complete this: in", "response": "ink"}
+{"instruction": "Complete this: nu", "response": "nut"}
+{"instruction": "Complete this: dr", "response": "dry"}
+{"instruction": "Complete this: se", "response": "sea"}
+{"instruction": "Complete this: pu", "response": "pup"}
+{"instruction": "Complete this: ya", "response": "yam"}
+{"instruction": "Complete this: zo", "response": "zoo"}
+{"instruction": "Here is a question: What color is a ripe banana?", "response": "yellow"}
+{"instruction": "Here is a question: What color is grass?", "response": "green"}
+{"instruction": "Here is a question: What color is snow?", "response": "white"}
+{"instruction": "Here is a question: What color is coal?", "response": "black"}
+{"instruction": "Here is a question: Where does a fish live?", "response": "water"}
+{"instruction": "Here is a question: Where does a bird lay eggs?", "response": "nest"}
+{"instruction": "Here is a question: Which animal says meow?", "response": "cat"}
+{"instruction": "Here is a question: Which animal says woof?", "response": "dog"}
+{"instruction": "Here is a question: What is the opposite of night?", "response": "day"}
+{"instruction": "Here is a question: What is the opposite of hot?", "response": "cold"}
+{"instruction": "Here is a question: What is the opposite of up?", "response": "down"}
+{"instruction": "Here is a question: What is the opposite of left?", "response": "right"}
+{"instruction": "Repeat for me: su", "response": "su"}
+{"instruction": "Complete for me: su", "response": "sun"}
+{"instruction": "Say it again: su", "response": "su"}
+{"instruction": "Finish the word: su", "response": "sun"}
+{"instruction": "Repeat for me: pe", "response": "pe"}
+{"instruction": "Complete for me: pe", "response": "pen"}
+{"instruction": "Say it again: pe", "response": "pe"}
+{"instruction": "Finish the word: pe", "response": "pen"}
+{"instruction": "Repeat for me: fo", "response": "fo"}
+{"instruction": "Complete for me: fo", "response": "fox"}
+{"instruction": "Say it again: fo", "response": "fo"}
+{"instruction": "Finish the word: fo", "response": "fox"}
+{"instruction": "Repeat for me: re", "response": "re"}
+{"instruction": "Complete for me: re", "response": "red"}
+{"instruction": "Say it again: re", "response": "re"}
+{"instruction": "Finish the word: re", "response": "red"}
+{"instruction": "Repeat for me: ma", "response": "ma"}
+{"instruction": "Complete for me: ma", "response": "map"}
+{"instruction": "Say it again: ma", "response": "ma"}
+{"instruction": "Finish the word: ma", "response": "map"}
+{"instruction": "Repeat for me: cu", "response": "cu"}
+{"instruction": "Complete for me: cu", "response": "cup"}
+{"instruction": "Say it again: cu", "response": "cu"}
+{"instruction": "Finish the word: cu", "response": "cup"}
+{"instruction": "Repeat for me: be", "response": "be"}
+{"instruction": "Complete for me: be", "response": "bed"}
+{"instruction": "Say it again: be", "response": "be"}
+{"instruction": "Finish the word: be", "response": "bed"}
+{"instruction": "Repeat for me: bo", "response": "bo"}
+{"instruction": "Complete for me: bo", "response": "box"}
+{"instruction": "Say it again: bo", "response": "bo"}
+{"instruction": "Finish the word: bo", "response": "box"}
+{"instruction": "Repeat for me: he", "response": "he"}
+{"instruction": "Complete for me: he", "response": "hen"}
+{"instruction": "Say it again: he", "response": "he"}
+{"instruction": "Finish the word: he", "response": "hen"}
+{"instruction": "Repeat for me: li", "response": "li"}
+{"instruction": "Complete for me: li", "response": "lip"}
+{"instruction": "Say it again: li", "response": "li"}
+{"instruction": "Finish the word: li", "response": "lip"}
+{"instruction": "Repeat for me: ja", "response": "ja"}
+{"instruction": "Complete for me: ja", "response": "jar"}
+{"instruction": "Say it again: ja", "response": "ja"}
+{"instruction": "Finish the word: ja", "response": "jar"}
+{"instruction": "Repeat for me: ne", "response": "ne"}
+{"instruction": "Complete for me: ne", "response": "net"}
+{"instruction": "Say it again: ne", "response": "ne"}
+{"instruction": "Finish the word: ne", "response": "net"}
+{"instruction": "Repeat for me: ra", "response": "ra"}
+{"instruction": "Complete for me: ra", "response": "rat"}
+{"instruction": "Say it again: ra", "response": "ra"}
+{"instruction": "Finish the word: ra", "response": "rat"}
+{"instruction": "Repeat for me: bu", "response": "bu"}
+{"instruction": "Complete for me: bu", "response": "bus"}
+{"instruction": "Say it again: bu", "response": "bu"}
+{"instruction": "Finish the word: bu", "response": "bus"}
+{"instruction": "Repeat for me: ke", "response": "ke"}
+{"instruction": "Complete for me: ke", "response": "key"}
+{"instruction": "Say it again: ke", "response": "ke"}
+{"instruction": "Finish the word: ke", "response": "key"}
+{"instruction": "Repeat for me: to", "response": "to"}
+{"instruction": "Complete for me: to", "response": "toy"}
+{"instruction": "Say it again: to", "response": "to"}
+{"instruction": "Finish the word: to", "response": "toy"}
+{"instruction": "Repeat for me: va", "response": "va"}
+{"instruction": "Complete for me: va", "response": "van"}
+{"instruction": "Say it again: va", "response": "va"}
+{"instruction": "Finish the word: va", "response": "van"}
+{"instruction": "Repeat for me: po", "response": "po"}
+{"instruction": "Complete for me: po", "response": "pot"}
+{"instruction": "Say it again: po", "response": "po"}
+{"instruction": "Finish the word: po", "response": "pot"}
+{"instruction": "Repeat for me: pla", "response": "pla"}
+{"instruction": "Complete for me: pla", "response": "planet"}
+{"instruction": "Say it again: pla", "response": "pla"}
+{"instruction": "Finish the word: pla", "response": "planet"}
+{"instruction": "Repeat for me: gri", "response": "gri"}
+{"instruction": "Complete for me: gri", "response": "grizzly"}
+{"instruction": "Say it again: gri", "response": "gri"}
+{"instruction": "Finish the word: gri", "response": "grizzly"}
+{"instruction": "Repeat for me: bee", "response": "bee"}
+{"instruction": "Complete for me: bee", "response": "beetle"}
+{"instruction": "Say it again: bee", "response": "bee"}
+{"instruction": "Finish the word: bee", "response": "beetle"}
+{"instruction": "Repeat for me: ba", "response": "ba"}
+{"instruction": "Complete for me: ba", "response": "bat"}
+{"instruction": "Say it again: ba", "response": "ba"}
+{"instruction": "Finish the word: ba", "response": "bat"}
+{"instruction": "Repeat for me: co", "response": "co"}
+{"instruction": "Complete for me: co", "response": "cow"}
+{"instruction": "Say it again: co", "response": "co"}
+{"instruction": "Finish the word: co", "response": "cow"}
+{"instruction": "Repeat for me: el", "response": "el"}
+{"instruction": "Complete for me: el", "response": "elf"}
+{"instruction": "Say it again: el", "response": "el"}
+{"instruction": "Finish the word: el", "response": "elf"}
+{"instruction": "Repeat for me: gu", "response": "gu"}
+{"instruction": "Complete for me: gu", "response": "gum"}
+{"instruction": "Say it again: gu", "response": "gu"}
+{"instruction": "Finish the word: gu", "response": "gum"}
+{"instruction": "Repeat for me: lo", "response": "lo"}
+{"instruction": "Complete for me: lo", "response": "log"}
+{"instruction": "Say it again: lo", "response": "lo"}
+{"instruction": "Finish the word: lo", "response": "log"}
+{"instruction": "Repeat for me: dr", "response": "dr"}
+{"instruction": "Complete for me: dr", "response": "dry"}
+{"instruction": "Say it again: dr", "response": "dr"}
+{"instruction": "Finish the word: dr", "response": "dry"}
+{"instruction": "Repeat for me: pu", "response": "pu"}
+{"instruction": "Complete for me: pu", "response": "pup"}
+{"instruction": "Say it again: pu", "response": "pu"}
+{"instruction": "Finish the word: pu", "response": "pup"}
+{"instruction": "Repeat for me: ya", "response": "ya"}
+{"instruction": "Complete for me: ya", "response": "yam"}
+{"instruction": "Say it again: ya", "response": "ya"}
+{"instruction": "Finish the word: ya", "response": "yam"}
+{"instruction": "Repeat for me: zo", "response": "zo"}
+{"instruction": "Complete for me: zo", "response": "zoo"}
+{"instruction": "Say it again: zo", "response": "zo"}
+{"instruction": "Finish the word: zo", "response": "zoo"}
+{"instruction": "Repeat: ac", "response": "ac"}
+{"instruction": "Complete: ac", "response": "ace"}
+{"instruction": "Please repeat: ac", "response": "ac"}
+{"instruction": "Please complete: ac", "response": "ace"}
+{"instruction": "Repeat this: ac", "response": "ac"}
+{"instruction": "Complete this: ac", "response": "ace"}
+{"instruction": "Repeat for me: ac", "response": "ac"}
+{"instruction": "Complete for me: ac", "response": "ace"}
+{"instruction": "Repeat: ag", "response": "ag"}
+{"instruction": "Complete: ag", "response": "age"}
+{"instruction": "Please repeat: ag", "response": "ag"}
+{"instruction": "Please complete: ag", "response": "age"}
+{"instruction": "Repeat this: ag", "response": "ag"}
+{"instruction": "Complete this: ag", "response": "age"}
+{"instruction": "Repeat for me: ag", "response": "ag"}
+{"instruction": "Complete for me: ag", "response": "age"}
+{"instruction": "Repeat: ai", "response": "ai"}
+{"instruction": "Complete: ai", "response": "air"}
+{"instruction": "Please repeat: ai", "response": "ai"}
+{"instruction": "Please complete: ai", "response": "air"}
+{"instruction": "Repeat this: ai", "response": "ai"}
+{"instruction": "Complete this: ai", "response": "air"}
+{"instruction": "Repeat for me: ai", "response": "ai"}
+{"instruction": "Complete for me: ai", "response": "air"}
+{"instruction": "Repeat: ar", "response": "ar"}
+{"instruction": "Complete: ar", "response": "arm"}
+{"instruction": "Please repeat: ar", "response": "ar"}
+{"instruction": "Please complete: ar", "response": "arm"}
+{"instruction": "Repeat this: ar", "response": "ar"}
+{"instruction": "Complete this: ar", "response": "arm"}
+{"instruction": "Repeat for me: ar", "response": "ar"}
+{"instruction": "Complete for me: ar", "response": "arm"}
+{"instruction": "Repeat: as", "response": "as"}
+{"instruction": "Complete: as", "response": "ash"}
+{"instruction": "Please repeat: as", "response": "as"}
+{"instruction": "Please complete: as", "response": "ash"}
+{"instruction": "Repeat this: as", "response": "as"}
+{"instruction": "Complete this: as", "response": "ash"}
+{"instruction": "Repeat for me: as", "response": "as"}
+{"instruction": "Complete for me: as", "response": "ash"}
+{"instruction": "Repeat: di", "response": "di"}
+{"instruction": "Complete: di", "response": "dim"}
+{"instruction": "Please repeat: di", "response": "di"}
+{"instruction": "Please complete: di", "response": "dim"}
+{"instruction": "Repeat this: di", "response": "di"}
+{"instruction": "Complete this: di", "response": "dim"}
+{"instruction": "Repeat for me: di", "response": "di"}
+{"instruction": "Complete for me: di", "response": "dim"}
+{"instruction": "Repeat: du", "response": "du"}
+{"instruction": "Complete: du", "response": "dug"}
+{"instruction": "Please repeat: du", "response": "du"}
+{"instruction": "Please complete: du", "response": "dug"}
+{"instruction": "Repeat this: du", "response": "du"}
+{"instruction": "Complete this: du", "response": "dug"}
+{"instruction": "Repeat for me: du", "response": "du"}
+{"instruction": "Complete for me: du", "response": "dug"}
+{"instruction": "Repeat: ea", "response": "ea"}
+{"instruction": "Complete: ea", "response": "ear"}
+{"instruction": "Please repeat: ea", "response": "ea"}
+{"instruction": "Please complete: ea", "response": "ear"}
+{"instruction": "Repeat this: ea", "response": "ea"}
+{"instruction": "Complete this: ea", "response": "ear"}
+{"instruction": "Repeat for me: ea", "response": "ea"}
+{"instruction": "Complete for me: ea", "response": "ear"}
+{"instruction": "Repeat: en", "response": "en"}
+{"instruction": "Complete: en", "response": "end"}
+{"instruction": "Please repeat: en", "response": "en"}
+{"instruction": "Please complete: en", "response": "end"}
+{"instruction": "Repeat this: en", "response": "en"}
+{"instruction": "Complete this: en", "response": "end"}
+{"instruction": "Repeat for me: en", "response": "en"}
+{"instruction": "Complete for me: en", "response": "end"}
+{"instruction": "Repeat: ey", "response": "ey"}
+{"instruction": "Complete: ey", "response": "eye"}
+{"instruction": "Please repeat: ey", "response": "ey"}
+{"instruction": "Please complete: ey", "response": "eye"}
+{"instruction": "Repeat this: ey", "response": "ey"}
+{"instruction": "Complete this: ey", "response": "eye"}
+{"instruction": "Repeat for me: ey", "response": "ey"}
+{"instruction": "Complete for me: ey", "response": "eye"}
+{"instruction": "Repeat: fl", "response": "fl"}
+{"instruction": "Complete: fl", "response": "fly"}
+{"instruction": "Please repeat: fl", "response": "fl"}
+{"instruction": "Please complete: fl", "response": "fly"}
+{"instruction": "Repeat this: fl", "response": "fl"}
+{"instruction": "Complete this: fl", "response": "fly"}
+{"instruction": "Repeat for me: fl", "response": "fl"}
+{"instruction": "Complete for me: fl", "response": "fly"}
+{"instruction": "Repeat: fu", "response": "fu"}
+{"instruction": "Complete: fu", "response": "fun"}
+{"instruction": "Please repeat: fu", "response": "fu"}
+{"instruction": "Please complete: fu", "response": "fun"}
+{"instruction": "Repeat this: fu", "response": "fu"}
+{"instruction": "Complete this: fu", "response": "fun"}
+{"instruction": "Repeat for me: fu", "response": "fu"}
+{"instruction": "Complete for me: fu", "response": "fun"}
+{"instruction": "Repeat: ga", "response": "ga"}
+{"instruction": "Complete: ga", "response": "gap"}
+{"instruction": "Please repeat: ga", "response": "ga"}
+{"instruction": "Please complete: ga", "response": "gap"}
+{"instruction": "Repeat this: ga", "response": "ga"}
+{"instruction": "Complete this: ga", "response": "gap"}
+{"instruction": "Repeat for me: ga", "response": "ga"}
+{"instruction": "Complete for me: ga", "response": "gap"}
+{"instruction": "Repeat: ge", "response": "ge"}
+{"instruction": "Complete: ge", "response": "gem"}
+{"instruction": "Please repeat: ge", "response": "ge"}
+{"instruction": "Please complete: ge", "response": "gem"}
+{"instruction": "Repeat this: ge", "response": "ge"}
+{"instruction": "Complete this: ge", "response": "gem"}
+{"instruction": "Repeat for me: ge", "response": "ge"}
+{"instruction": "Complete for me: ge", "response": "gem"}
+{"instruction": "Repeat: hi", "response": "hi"}
+{"instruction": "Complete: hi", "response": "hit"}
+{"instruction": "Please repeat: hi", "response": "hi"}
+{"instruction": "Please complete: hi", "response": "hit"}
+{"instruction": "Repeat this: hi", "response": "hi"}
+{"instruction": "Complete this: hi", "response": "hit"}
+{"instruction": "Repeat for me: hi", "response": "hi"}
+{"instruction": "Complete for me: hi", "response": "hit"}
+{"instruction": "Repeat: hu", "response": "hu"}
+{"instruction": "Complete: hu", "response": "hug"}
+{"instruction": "Please repeat: hu", "response": "hu"}
+{"instruction": "Please complete: hu", "response": "hug"}
+{"instruction": "Repeat this: hu", "response": "hu"}
+{"instruction": "Complete this: hu", "response": "hug"}
+{"instruction": "Repeat for me: hu", "response": "hu"}
+{"instruction": "Complete for me: hu", "response": "hug"}
+{"instruction": "Repeat: jo", "response": "jo"}
+{"instruction": "Complete: jo", "response": "job"}
+{"instruction": "Please repeat: jo", "response": "jo"}
+{"instruction": "Please complete: jo", "response": "job"}
+{"instruction": "Repeat this: jo", "response": "jo"}
+{"instruction": "Complete this: jo", "response": "job"}
+{"instruction": "Repeat for me: jo", "response": "jo"}
+{"instruction": "Complete for me: jo", "response": "job"}
+{"instruction": "Repeat: la", "response": "la"}
+{"instruction": "Complete: la", "response": "lab"}
+{"instruction": "Please repeat: la", "response": "la"}
+{"instruction": "Please complete: la", "response": "lab"}
+{"instruction": "Repeat this: la", "response": "la"}
+{"instruction": "Complete this: la", "response": "lab"}
+{"instruction": "Repeat for me: la", "response": "la"}
+{"instruction": "Complete for me: la", "response": "lab"}
+{"instruction": "Repeat: mi", "response": "mi"}
+{"instruction": "Complete: mi", "response": "mix"}
+{"instruction": "Please repeat: mi", "response": "mi"}
+{"instruction": "Please complete: mi", "response": "mix"}
+{"instruction": "Repeat this: mi", "response": "mi"}
+{"instruction": "Complete this: mi", "response": "mix"}
+{"instruction": "Repeat for me: mi", "response": "mi"}
+{"instruction": "Complete for me: mi", "response": "mix"}
+{"instruction": "Repeat: mo", "response": "mo"}
+{"instruction": "Complete: mo", "response": "mop"}
+{"instruction": "Please repeat: mo", "response": "mo"}
+{"instruction": "Please complete: mo", "response": "mop"}
+{"instruction": "Repeat this: mo", "response": "mo"}
+{"instruction": "Complete this: mo", "response": "mop"}
+{"instruction": "Repeat for me: mo", "response": "mo"}
+{"instruction": "Complete for me: mo", "response": "mop"}
+{"instruction": "Repeat: oa", "response": "oa"}
+{"instruction": "Complete: oa", "response": "oak"}
+{"instruction": "Please repeat: oa", "response": "oa"}
+{"instruction": "Please complete: oa", "response": "oak"}
+{"instruction": "Repeat this: oa", "response": "oa"}
+{"instruction": "Complete this: oa", "response": "oak"}
+{"instruction": "Repeat for me: oa", "response": "oa"}
+{"instruction": "Complete for me: oa", "response": "oak"}
+{"instruction": "Repeat: sa", "response": "sa"}
+{"instruction": "Complete: sa", "response": "sad"}
+{"instruction": "Please repeat: sa", "response": "sa"}
+{"instruction": "Please complete: sa", "response": "sad"}
+{"instruction": "Repeat this: sa", "response": "sa"}
+{"instruction": "Complete this: sa", "response": "sad"}
+{"instruction": "Repeat for me: sa", "response": "sa"}
+{"instruction": "Complete for me: sa", "response": "sad"}
+{"instruction": "Repeat: ti", "response": "ti"}
+{"instruction": "Complete: ti", "response": "tie"}
+{"instruction": "Please repeat: ti", "response": "ti"}
+{"instruction": "Please complete: ti", "response": "tie"}
+{"instruction": "Repeat this: ti", "response": "ti"}
+{"instruction": "Complete this: ti", "response": "tie"}
+{"instruction": "Repeat for me: ti", "response": "ti"}
+{"instruction": "Complete for me: ti", "response": "tie"}
+{"instruction": "Repeat: ve", "response": "ve"}
+{"instruction": "Complete: ve", "response": "vet"}
+{"instruction": "Please repeat: ve", "response": "ve"}
+{"instruction": "Please complete: ve", "response": "vet"}
+{"instruction": "Repeat this: ve", "response": "ve"}
+{"instruction": "Complete this: ve", "response": "vet"}
+{"instruction": "Repeat for me: ve", "response": "ve"}
+{"instruction": "Complete for me: ve", "response": "vet"}
+{"instruction": "Could you tell me? What color is a ripe banana?", "response": "yellow"}
+{"instruction": "Answer this question: What color is a ripe banana?", "response": "yellow"}
+{"instruction": "Could you tell me? What color is grass?", "response": "green"}
+{"instruction": "Answer this question: What color is grass?", "response": "green"}
+{"instruction": "Could you tell me? What color is coal?", "response": "black"}
+{"instruction": "Answer this question: What color is coal?", "response": "black"}
+{"instruction": "Could you tell me? Where does a fish live?", "response": "water"}
+{"instruction": "Answer this question: Where does a fish live?", "response": "water"}
+{"instruction": "Could you tell me? Where does a bird lay eggs?", "response": "nest"}
+{"instruction": "Answer this question: Where does a bird lay eggs?", "response": "nest"}
+{"instruction": "Could you tell me? Which animal says woof?", "response": "dog"}
+{"instruction": "Answer this question: Which animal says woof?", "response": "dog"}
+{"instruction": "Could you tell me? What is the opposite of hot?", "response": "cold"}
+{"instruction": "Answer this question: What is the opposite of hot?", "response": "cold"}
+{"instruction": "Could you tell me? What is the opposite of up?", "response": "down"}
+{"instruction": "Answer this question: What is the opposite of up?", "response": "down"}
+{"instruction": "Could you tell me? What is the opposite of left?", "response": "right"}
+{"instruction": "Answer this question: What is the opposite of left?", "response": "right"}
+{"instruction": "Repeat for me: ca", "response": "ca"}
+{"instruction": "Complete for me: ca", "response": "cat"}
+{"instruction": "Say it again: ca", "response": "ca"}
+{"instruction": "Finish the word: ca", "response": "cat"}
+{"instruction": "Repeat for me: do", "response": "do"}
+{"instruction": "Complete for me: do", "response": "dog"}
+{"instruction": "Say it again: do", "response": "do"}
+{"instruction": "Finish the word: do", "response": "dog"}
+{"instruction": "Repeat for me: ha", "response": "ha"}
+{"instruction": "Complete for me: ha", "response": "hat"}
+{"instruction": "Say it again: ha", "response": "ha"}
+{"instruction": "Finish the word: ha", "response": "hat"}
+{"instruction": "Repeat for me: pi", "response": "pi"}
+{"instruction": "Complete for me: pi", "response": "pig"}
+{"instruction": "Say it again: pi", "response": "pi"}
+{"instruction": "Finish the word: pi", "response": "pig"}
+{"instruction": "Repeat for me: fi", "response": "fi"}
+{"instruction": "Complete for me: fi", "response": "fig"}
+{"instruction": "Say it again: fi", "response": "fi"}
+{"instruction": "Finish the word: fi", "response": "fig"}
+{"instruction": "Repeat for me: ow", "response": "ow"}
+{"instruction": "Complete for me: ow", "response": "owl"}
+{"instruction": "Say it again: ow", "response": "ow"}
+{"instruction": "Finish the word: ow", "response": "owl"}
+{"instruction": "Repeat for me: win", "response": "win"}
+{"instruction": "Complete for me: win", "response": "winter"}
+{"instruction": "Say it again: win", "response": "win"}
+{"instruction": "Finish the word: win", "response": "winter"}
+{"instruction": "Repeat for me: in", "response": "in"}
+{"instruction": "Complete for me: in", "response": "ink"}
+{"instruction": "Say it again: in", "response": "in"}
+{"instruction": "Finish the word: in", "response": "ink"}
+{"instruction": "Repeat for me: nu", "response": "nu"}
+{"instruction": "Complete for me: nu", "response": "nut"}
+{"instruction": "Say it again: nu", "response": "nu"}
+{"instruction": "Finish the word: nu", "response": "nut"}
+{"instruction": "Repeat for me: se", "response": "se"}
+{"instruction": "Complete for me: se", "response": "sea"}
+{"instruction": "Say it again: se", "response": "se"}
+{"instruction": "Finish the word: se", "response": "sea"}
+{"instruction": "Could you tell me? What color is snow?", "response": "white"}
+{"instruction": "Answer this question: What color is snow?", "response": "white"}
+{"instruction": "Could you tell me? Which animal says meow?", "response": "cat"}
+{"instruction": "Answer this question: Which animal says meow?", "response": "cat"}
+{"instruction": "Could you tell me? What is the opposite of night?", "response": "day"}
+{"instruction": "Answer this question: What is the opposite of night?", "response": "day"}
+{"instruction": "How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "Please answer: How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "Tell me: How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "Here is a question: How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "Could you tell me? How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "Answer this question: How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "How many days are in a week?", "response": "seven"}
+{"instruction": "Please answer: How many days are in a week?", "response": "seven"}
+{"instruction": "Tell me: How many days are in a week?", "response": "seven"}
+{"instruction": "Here is a question: How many days are in a week?", "response": "seven"}
+{"instruction": "Could you tell me? How many days are in a week?", "response": "seven"}
+{"instruction": "Answer this question: How many days are in a week?", "response": "seven"}
+{"instruction": "Which animal says oink?", "response": "pig"}
+{"instruction": "Please answer: Which animal says oink?", "response": "pig"}
+{"instruction": "Tell me: Which animal says oink?", "response": "pig"}
+{"instruction": "Here is a question: Which animal says oink?", "response": "pig"}
+{"instruction": "Could you tell me? Which animal says oink?", "response": "pig"}
+{"instruction": "Answer this question: Which animal says oink?", "response": "pig"}
+{"instruction": "Which animal says quack?", "response": "duck"}
+{"instruction": "Please answer: Which animal says quack?", "response": "duck"}
+{"instruction": "Tell me: Which animal says quack?", "response": "duck"}
+{"instruction": "Here is a question: Which animal says quack?", "response": "duck"}
+{"instruction": "Could you tell me? Which animal says quack?", "response": "duck"}
+{"instruction": "Answer this question: Which animal says quack?", "response": "duck"}
+{"instruction": "What is the opposite of tall?", "response": "short"}
+{"instruction": "Please answer: What is the opposite of tall?", "response": "short"}
+{"instruction": "Tell me: What is the opposite of tall?", "response": "short"}
+{"instruction": "Here is a question: What is the opposite of tall?", "response": "short"}
+{"instruction": "Could you tell me? What is the opposite of tall?", "response": "short"}
+{"instruction": "Answer this question: What is the opposite of tall?", "response": "short"}
+{"instruction": "What is the opposite of slow?", "response": "fast"}
+{"instruction": "Please answer: What is the opposite of slow?", "response": "fast"}
+{"instruction": "Tell me: What is the opposite of slow?", "response": "fast"}
+{"instruction": "Here is a question: What is the opposite of slow?", "response": "fast"}
+{"instruction": "Could you tell me? What is the opposite of slow?", "response": "fast"}
+{"instruction": "Answer this question: What is the opposite of slow?", "response": "fast"}
+{"instruction": "What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "Please answer: What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "Tell me: What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "Here is a question: What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "Could you tell me? What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "Answer this question: What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "What color is a ripe tomato?", "response": "red"}
+{"instruction": "Please answer: What color is a ripe tomato?", "response": "red"}
+{"instruction": "Tell me: What color is a ripe tomato?", "response": "red"}
+{"instruction": "Here is a question: What color is a ripe tomato?", "response": "red"}
+{"instruction": "Could you tell me? What color is a ripe tomato?", "response": "red"}
+{"instruction": "Answer this question: What color is a ripe tomato?", "response": "red"}
+{"instruction": "Please repeat: bc", "response": "bc"}
+{"instruction": "Repeat these letters: bc", "response": "bc"}
+{"instruction": "Please repeat: cd", "response": "cd"}
+{"instruction": "Repeat these letters: cd", "response": "cd"}
+{"instruction": "Please repeat: df", "response": "df"}
+{"instruction": "Repeat these letters: df", "response": "df"}
+{"instruction": "Please repeat: fg", "response": "fg"}
+{"instruction": "Repeat these letters: fg", "response": "fg"}
+{"instruction": "Please repeat: gj", "response": "gj"}
+{"instruction": "Repeat these letters: gj", "response": "gj"}
+{"instruction": "Please repeat: hk", "response": "hk"}
+{"instruction": "Repeat these letters: hk", "response": "hk"}
+{"instruction": "Please repeat: ks", "response": "ks"}
+{"instruction": "Repeat these letters: ks", "response": "ks"}
+{"instruction": "Please repeat: lm", "response": "lm"}
+{"instruction": "Repeat these letters: lm", "response": "lm"}
+{"instruction": "Please repeat: mt", "response": "mt"}
+{"instruction": "Repeat these letters: mt", "response": "mt"}
+{"instruction": "Please repeat: np", "response": "np"}
+{"instruction": "Repeat these letters: np", "response": "np"}
+{"instruction": "Please repeat: pv", "response": "pv"}
+{"instruction": "Repeat these letters: pv", "response": "pv"}
+{"instruction": "Please repeat: rb", "response": "rb"}
+{"instruction": "Repeat these letters: rb", "response": "rb"}
+{"instruction": "Please repeat: bf", "response": "bf"}
+{"instruction": "Repeat these letters: bf", "response": "bf"}
+{"instruction": "Please repeat: cg", "response": "cg"}
+{"instruction": "Repeat these letters: cg", "response": "cg"}
+{"instruction": "Please repeat: dj", "response": "dj"}
+{"instruction": "Repeat these letters: dj", "response": "dj"}
+{"instruction": "Please repeat: fk", "response": "fk"}
+{"instruction": "Repeat these letters: fk", "response": "fk"}
+{"instruction": "Please repeat: gs", "response": "gs"}
+{"instruction": "Repeat these letters: gs", "response": "gs"}
+{"instruction": "Please repeat: hm", "response": "hm"}
+{"instruction": "Repeat these letters: hm", "response": "hm"}
+{"instruction": "Please repeat: kt", "response": "kt"}
+{"instruction": "Repeat these letters: kt", "response": "kt"}
+{"instruction": "Please repeat: lp", "response": "lp"}
+{"instruction": "Repeat these letters: lp", "response": "lp"}
+{"instruction": "Please repeat: mv", "response": "mv"}
+{"instruction": "Repeat these letters: mv", "response": "mv"}
+{"instruction": "Please repeat: nb", "response": "nb"}
+{"instruction": "Repeat these letters: nb", "response": "nb"}
+{"instruction": "Please repeat: pc", "response": "pc"}
+{"instruction": "Repeat these letters: pc", "response": "pc"}
+{"instruction": "Please repeat: rd", "response": "rd"}
+{"instruction": "Repeat these letters: rd", "response": "rd"}
+{"instruction": "Please repeat: bg", "response": "bg"}
+{"instruction": "Repeat these letters: bg", "response": "bg"}
+{"instruction": "Please repeat: cj", "response": "cj"}
+{"instruction": "Repeat these letters: cj", "response": "cj"}
+{"instruction": "Please repeat: dk", "response": "dk"}
+{"instruction": "Repeat these letters: dk", "response": "dk"}
+{"instruction": "Please repeat: fs", "response": "fs"}
+{"instruction": "Repeat these letters: fs", "response": "fs"}
+{"instruction": "Please repeat: gm", "response": "gm"}
+{"instruction": "Repeat these letters: gm", "response": "gm"}
+{"instruction": "Please repeat: ht", "response": "ht"}
+{"instruction": "Repeat these letters: ht", "response": "ht"}
+{"instruction": "Please repeat: kp", "response": "kp"}
+{"instruction": "Repeat these letters: kp", "response": "kp"}
+{"instruction": "Please repeat: lv", "response": "lv"}
+{"instruction": "Repeat these letters: lv", "response": "lv"}
+{"instruction": "Please repeat: mb", "response": "mb"}
+{"instruction": "Repeat these letters: mb", "response": "mb"}
+{"instruction": "Please repeat: nc", "response": "nc"}
+{"instruction": "Repeat these letters: nc", "response": "nc"}
+{"instruction": "Please repeat: pd", "response": "pd"}
+{"instruction": "Repeat these letters: pd", "response": "pd"}
+{"instruction": "Please repeat: rf", "response": "rf"}
+{"instruction": "Repeat these letters: rf", "response": "rf"}
+{"instruction": "Please repeat: bj", "response": "bj"}
+{"instruction": "Repeat these letters: bj", "response": "bj"}
+{"instruction": "Please repeat: ck", "response": "ck"}
+{"instruction": "Repeat these letters: ck", "response": "ck"}
+{"instruction": "Please repeat: ds", "response": "ds"}
+{"instruction": "Repeat these letters: ds", "response": "ds"}
+{"instruction": "Please repeat: fm", "response": "fm"}
+{"instruction": "Repeat these letters: fm", "response": "fm"}
+{"instruction": "Please repeat: gt", "response": "gt"}
+{"instruction": "Repeat these letters: gt", "response": "gt"}
+{"instruction": "Please repeat: hp", "response": "hp"}
+{"instruction": "Repeat these letters: hp", "response": "hp"}
+{"instruction": "Please repeat: kv", "response": "kv"}
+{"instruction": "Repeat these letters: kv", "response": "kv"}
+{"instruction": "Please repeat: lb", "response": "lb"}
+{"instruction": "Repeat these letters: lb", "response": "lb"}
+{"instruction": "Please repeat: mc", "response": "mc"}
+{"instruction": "Repeat these letters: mc", "response": "mc"}
+{"instruction": "Please repeat: nd", "response": "nd"}
+{"instruction": "Repeat these letters: nd", "response": "nd"}
+{"instruction": "Please repeat: pf", "response": "pf"}
+{"instruction": "Repeat these letters: pf", "response": "pf"}
+{"instruction": "Please repeat: rg", "response": "rg"}
+{"instruction": "Repeat these letters: rg", "response": "rg"}
+{"instruction": "Please repeat: bk", "response": "bk"}
+{"instruction": "Repeat these letters: bk", "response": "bk"}
+{"instruction": "Please repeat: cs", "response": "cs"}
+{"instruction": "Repeat these letters: cs", "response": "cs"}
+{"instruction": "Please repeat: dm", "response": "dm"}
+{"instruction": "Repeat these letters: dm", "response": "dm"}
+{"instruction": "Please repeat: ft", "response": "ft"}
+{"instruction": "Repeat these letters: ft", "response": "ft"}
+{"instruction": "Please repeat: gp", "response": "gp"}
+{"instruction": "Repeat these letters: gp", "response": "gp"}
+{"instruction": "Please repeat: hv", "response": "hv"}
+{"instruction": "Repeat these letters: hv", "response": "hv"}
+{"instruction": "Please repeat: kb", "response": "kb"}
+{"instruction": "Repeat these letters: kb", "response": "kb"}
+{"instruction": "Please repeat: lc", "response": "lc"}
+{"instruction": "Repeat these letters: lc", "response": "lc"}
+{"instruction": "Please repeat: md", "response": "md"}
+{"instruction": "Repeat these letters: md", "response": "md"}
+{"instruction": "Please repeat: nf", "response": "nf"}
+{"instruction": "Repeat these letters: nf", "response": "nf"}
+{"instruction": "Please repeat: pg", "response": "pg"}
+{"instruction": "Repeat these letters: pg", "response": "pg"}
+{"instruction": "Please repeat: rj", "response": "rj"}
+{"instruction": "Repeat these letters: rj", "response": "rj"}
+{"instruction": "Please repeat: bm", "response": "bm"}
+{"instruction": "Repeat these letters: bm", "response": "bm"}
+{"instruction": "Please repeat: ct", "response": "ct"}
+{"instruction": "Repeat these letters: ct", "response": "ct"}
+{"instruction": "Please repeat: dp", "response": "dp"}
+{"instruction": "Repeat these letters: dp", "response": "dp"}
+{"instruction": "Please repeat: fv", "response": "fv"}
+{"instruction": "Repeat these letters: fv", "response": "fv"}
+{"instruction": "Please repeat: gb", "response": "gb"}
+{"instruction": "Repeat these letters: gb", "response": "gb"}
+{"instruction": "Please repeat: hc", "response": "hc"}
+{"instruction": "Repeat these letters: hc", "response": "hc"}
+{"instruction": "Please repeat: kd", "response": "kd"}
+{"instruction": "Repeat these letters: kd", "response": "kd"}
+{"instruction": "Please repeat: lf", "response": "lf"}
+{"instruction": "Repeat these letters: lf", "response": "lf"}
+{"instruction": "Please repeat: mg", "response": "mg"}
+{"instruction": "Repeat these letters: mg", "response": "mg"}
+{"instruction": "Please repeat: nj", "response": "nj"}
+{"instruction": "Repeat these letters: nj", "response": "nj"}
+{"instruction": "Please repeat: pk", "response": "pk"}
+{"instruction": "Repeat these letters: pk", "response": "pk"}
+{"instruction": "Please repeat: rs", "response": "rs"}
+{"instruction": "Repeat these letters: rs", "response": "rs"}
+{"instruction": "Please repeat: bt", "response": "bt"}
+{"instruction": "Repeat these letters: bt", "response": "bt"}
+{"instruction": "Please repeat: cp", "response": "cp"}
+{"instruction": "Repeat these letters: cp", "response": "cp"}
+{"instruction": "Please repeat: dv", "response": "dv"}
+{"instruction": "Repeat these letters: dv", "response": "dv"}
+{"instruction": "Please repeat: fb", "response": "fb"}
+{"instruction": "Repeat these letters: fb", "response": "fb"}
+{"instruction": "Please repeat: gc", "response": "gc"}
+{"instruction": "Repeat these letters: gc", "response": "gc"}
+{"instruction": "Please repeat: hd", "response": "hd"}
+{"instruction": "Repeat these letters: hd", "response": "hd"}
+{"instruction": "Please repeat: kf", "response": "kf"}
+{"instruction": "Repeat these letters: kf", "response": "kf"}
+{"instruction": "Please repeat: lg", "response": "lg"}
+{"instruction": "Repeat these letters: lg", "response": "lg"}
+{"instruction": "Please repeat: mj", "response": "mj"}
+{"instruction": "Repeat these letters: mj", "response": "mj"}
+{"instruction": "Please repeat: nk", "response": "nk"}
+{"instruction": "Repeat these letters: nk", "response": "nk"}
+{"instruction": "Please repeat: ps", "response": "ps"}
+{"instruction": "Repeat these letters: ps", "response": "ps"}
+{"instruction": "Please repeat: rm", "response": "rm"}
+{"instruction": "Repeat these letters: rm", "response": "rm"}
+{"instruction": "Please repeat: bp", "response": "bp"}
+{"instruction": "Repeat these letters: bp", "response": "bp"}
+{"instruction": "Please repeat: cv", "response": "cv"}
+{"instruction": "Repeat these letters: cv", "response": "cv"}
+{"instruction": "Please repeat: db", "response": "db"}
+{"instruction": "Repeat these letters: db", "response": "db"}
+{"instruction": "Please repeat: fc", "response": "fc"}
+{"instruction": "Repeat these letters: fc", "response": "fc"}
+{"instruction": "Please repeat: gd", "response": "gd"}
+{"instruction": "Repeat these letters: gd", "response": "gd"}
+{"instruction": "Please repeat: hf", "response": "hf"}
+{"instruction": "Repeat these letters: hf", "response": "hf"}
+{"instruction": "Please repeat: kg", "response": "kg"}
+{"instruction": "Repeat these letters: kg", "response": "kg"}
+{"instruction": "Please repeat: lj", "response": "lj"}
+{"instruction": "Repeat these letters: lj", "response": "lj"}
+{"instruction": "Please repeat: mk", "response": "mk"}
+{"instruction": "Repeat these letters: mk", "response": "mk"}
+{"instruction": "Please repeat: ns", "response": "ns"}
+{"instruction": "Repeat these letters: ns", "response": "ns"}
+{"instruction": "Please repeat: pm", "response": "pm"}
+{"instruction": "Repeat these letters: pm", "response": "pm"}
+{"instruction": "Please repeat: rt", "response": "rt"}
+{"instruction": "Repeat these letters: rt", "response": "rt"}
+{"instruction": "Please repeat: bv", "response": "bv"}
+{"instruction": "Repeat these letters: bv", "response": "bv"}
+{"instruction": "Please repeat: cb", "response": "cb"}
+{"instruction": "Repeat these letters: cb", "response": "cb"}
+{"instruction": "Please repeat: dc", "response": "dc"}
+{"instruction": "Repeat these letters: dc", "response": "dc"}
+{"instruction": "Please repeat: fd", "response": "fd"}
+{"instruction": "Repeat these letters: fd", "response": "fd"}
+{"instruction": "Please repeat: gf", "response": "gf"}
+{"instruction": "Repeat these letters: gf", "response": "gf"}
+{"instruction": "Please repeat: hg", "response": "hg"}
+{"instruction": "Repeat these letters: hg", "response": "hg"}
+{"instruction": "Please repeat: kj", "response": "kj"}
+{"instruction": "Repeat these letters: kj", "response": "kj"}
+{"instruction": "Please repeat: lk", "response": "lk"}
+{"instruction": "Repeat these letters: lk", "response": "lk"}
+{"instruction": "Please repeat: ms", "response": "ms"}
+{"instruction": "Repeat these letters: ms", "response": "ms"}
+{"instruction": "Please repeat: nm", "response": "nm"}
+{"instruction": "Repeat these letters: nm", "response": "nm"}
+{"instruction": "Please repeat: pt", "response": "pt"}
+{"instruction": "Repeat these letters: pt", "response": "pt"}
+{"instruction": "Please repeat: rp", "response": "rp"}
+{"instruction": "Repeat these letters: rp", "response": "rp"}
+{"instruction": "Please repeat this word: on", "response": "on"}
+{"instruction": "Repeat: on", "response": "on"}
+{"instruction": "Please repeat: on", "response": "on"}
+{"instruction": "Please repeat this word: me", "response": "me"}
+{"instruction": "Repeat: me", "response": "me"}
+{"instruction": "Please repeat: me", "response": "me"}
+{"instruction": "Please repeat this word: ou", "response": "ou"}
+{"instruction": "Repeat: ou", "response": "ou"}
+{"instruction": "Please repeat: ou", "response": "ou"}
+{"instruction": "Please repeat this word: no", "response": "no"}
+{"instruction": "Repeat: no", "response": "no"}
+{"instruction": "Please repeat: no", "response": "no"}
+{"instruction": "Please repeat this word: th", "response": "th"}
+{"instruction": "Repeat: th", "response": "th"}
+{"instruction": "Please repeat: th", "response": "th"}
+{"instruction": "Please repeat this word: of", "response": "of"}
+{"instruction": "Repeat: of", "response": "of"}
+{"instruction": "Please repeat: of", "response": "of"}
+{"instruction": "Please repeat this word: ol", "response": "ol"}
+{"instruction": "Repeat: ol", "response": "ol"}
+{"instruction": "Please repeat: ol", "response": "ol"}
+{"instruction": "Please repeat this word: hy", "response": "hy"}
+{"instruction": "Repeat: hy", "response": "hy"}
+{"instruction": "Please repeat: hy", "response": "hy"}
+{"instruction": "Please repeat this word: ev", "response": "ev"}
+{"instruction": "Repeat: ev", "response": "ev"}
+{"instruction": "Please repeat: ev", "response": "ev"}
+{"instruction": "Please repeat this word: ep", "response": "ep"}
+{"instruction": "Repeat: ep", "response": "ep"}
+{"instruction": "Please repeat: ep", "response": "ep"}
+{"instruction": "Please repeat this word: st", "response": "st"}
+{"instruction": "Repeat: st", "response": "st"}
+{"instruction": "Please repeat: st", "response": "st"}
+{"instruction": "Please repeat this word: wo", "response": "wo"}
+{"instruction": "Repeat: wo", "response": "wo"}
+{"instruction": "Please repeat: wo", "response": "wo"}
+{"instruction": "Please repeat this word: or", "response": "or"}
+{"instruction": "Repeat: or", "response": "or"}
+{"instruction": "Please repeat: or", "response": "or"}
+{"instruction": "Please repeat this word: lu", "response": "lu"}
+{"instruction": "Repeat: lu", "response": "lu"}
+{"instruction": "Please repeat: lu", "response": "lu"}
+{"instruction": "Please repeat this word: so", "response": "so"}
+{"instruction": "Repeat: so", "response": "so"}
+{"instruction": "Please repeat: so", "response": "so"}
+{"instruction": "Please repeat this word: sn", "response": "sn"}
+{"instruction": "Repeat: sn", "response": "sn"}
+{"instruction": "Please repeat: sn", "response": "sn"}
+{"instruction": "Please repeat this word: fr", "response": "fr"}
+{"instruction": "Repeat: fr", "response": "fr"}
+{"instruction": "Please repeat: fr", "response": "fr"}
+{"instruction": "Please repeat this word: cl", "response": "cl"}
+{"instruction": "Repeat: cl", "response": "cl"}
+{"instruction": "Please repeat: cl", "response": "cl"}
+{"instruction": "Please repeat this word: gi", "response": "gi"}
+{"instruction": "Repeat: gi", "response": "gi"}
+{"instruction": "Please repeat: gi", "response": "gi"}
+{"instruction": "Please repeat this word: go", "response": "go"}
+{"instruction": "Repeat: go", "response": "go"}
+{"instruction": "Please repeat: go", "response": "go"}
+{"instruction": "Please repeat this word: al", "response": "al"}
+{"instruction": "Repeat: al", "response": "al"}
+{"instruction": "Please repeat: al", "response": "al"}
+{"instruction": "Please repeat this word: ty", "response": "ty"}
+{"instruction": "Repeat: ty", "response": "ty"}
+{"instruction": "Please repeat: ty", "response": "ty"}
+{"instruction": "Please repeat this word: sw", "response": "sw"}
+{"instruction": "Repeat: sw", "response": "sw"}
+{"instruction": "Please repeat: sw", "response": "sw"}
+{"instruction": "Please repeat this word: ni", "response": "ni"}
+{"instruction": "Repeat: ni", "response": "ni"}
+{"instruction": "Please repeat: ni", "response": "ni"}
+{"instruction": "Please complete this word: ax", "response": "axe"}
+{"instruction": "Complete: ax", "response": "axe"}
+{"instruction": "Please complete: ax", "response": "axe"}
+{"instruction": "Please complete this word: sh", "response": "she"}
+{"instruction": "Complete: sh", "response": "she"}
+{"instruction": "Please complete: sh", "response": "she"}
+{"instruction": "Please complete this word: fe", "response": "few"}
+{"instruction": "Complete: fe", "response": "few"}
+{"instruction": "Please complete: fe", "response": "few"}
+{"instruction": "Please complete this word: il", "response": "ill"}
+{"instruction": "Complete: il", "response": "ill"}
+{"instruction": "Please complete: il", "response": "ill"}
+{"instruction": "Please complete this word: tw", "response": "two"}
+{"instruction": "Complete: tw", "response": "two"}
+{"instruction": "Please complete: tw", "response": "two"}
+{"instruction": "Please complete this word: it", "response": "its"}
+{"instruction": "Complete: it", "response": "its"}
+{"instruction": "Please complete: it", "response": "its"}
+{"instruction": "Please complete this word: wa", "response": "was"}
+{"instruction": "Complete: wa", "response": "was"}
+{"instruction": "Please complete: wa", "response": "was"}
+{"instruction": "Please complete this word: bl", "response": "blue"}
+{"instruction": "Complete: bl", "response": "blue"}
+{"instruction": "Please complete: bl", "response": "blue"}
+{"instruction": "Please complete this word: op", "response": "open"}
+{"instruction": "Complete: op", "response": "open"}
+{"instruction": "Please complete: op", "response": "open"}
+{"instruction": "Please complete this word: br", "response": "bred"}
+{"instruction": "Complete: br", "response": "bred"}
+{"instruction": "Please complete: br", "response": "bred"}
+{"instruction": "Please complete this word: ce", "response": "cell"}
+{"instruction": "Complete: ce", "response": "cell"}
+{"instruction": "Please complete: ce", "response": "cell"}
+{"instruction": "Please complete this word: ov", "response": "over"}
+{"instruction": "Complete: ov", "response": "over"}
+{"instruction": "Please complete: ov", "response": "over"}
+{"instruction": "Please complete this word: ak", "response": "akin"}
+{"instruction": "Complete: ak", "response": "akin"}
+{"instruction": "Please complete: ak", "response": "akin"}
+{"instruction": "Please complete this word: ab", "response": "able"}
+{"instruction": "Complete: ab", "response": "able"}
+{"instruction": "Please complete: ab", "response": "able"}
+{"instruction": "Please complete this word: ro", "response": "role"}
+{"instruction": "Complete: ro", "response": "role"}
+{"instruction": "Please complete: ro", "response": "role"}
+{"instruction": "Please complete this word: ex", "response": "exit"}
+{"instruction": "Complete: ex", "response": "exit"}
+{"instruction": "Please complete: ex", "response": "exit"}
+{"instruction": "Please complete this word: ed", "response": "edge"}
+{"instruction": "Complete: ed", "response": "edge"}
+{"instruction": "Please complete: ed", "response": "edge"}
+{"instruction": "Please complete this word: ir", "response": "iron"}
+{"instruction": "Complete: ir", "response": "iron"}
+{"instruction": "Please complete: ir", "response": "iron"}
+{"instruction": "Please complete this word: ch", "response": "chef"}
+{"instruction": "Complete: ch", "response": "chef"}
+{"instruction": "Please complete: ch", "response": "chef"}
+{"instruction": "Please complete this word: at", "response": "atop"}
+{"instruction": "Complete: at", "response": "atop"}
+{"instruction": "Please complete: at", "response": "atop"}
+{"instruction": "Please complete this word: kn", "response": "know"}
+{"instruction": "Complete: kn", "response": "know"}
+{"instruction": "Please complete: kn", "response": "know"}
+{"instruction": "Please complete this word: us", "response": "used"}
+{"instruction": "Complete: us", "response": "used"}
+{"instruction": "Please complete: us", "response": "used"}
+{"instruction": "Please complete this word: cr", "response": "crew"}
+{"instruction": "Complete: cr", "response": "crew"}
+{"instruction": "Please complete: cr", "response": "crew"}
+{"instruction": "Please complete this word: ju", "response": "just"}
+{"instruction": "Complete: ju", "response": "just"}
+{"instruction": "Please complete: ju", "response": "just"}
+{"instruction": "Please complete this word: on", "response": "one"}
+{"instruction": "Complete: on", "response": "one"}
+{"instruction": "Please complete: on", "response": "one"}
+{"instruction": "Please complete this word: me", "response": "men"}
+{"instruction": "Complete: me", "response": "men"}
+{"instruction": "Please complete: me", "response": "men"}
+{"instruction": "Please complete this word: ou", "response": "out"}
+{"instruction": "Complete: ou", "response": "out"}
+{"instruction": "Please complete: ou", "response": "out"}
+{"instruction": "Please complete this word: no", "response": "not"}
+{"instruction": "Complete: no", "response": "not"}
+{"instruction": "Please complete: no", "response": "not"}
+{"instruction": "Please complete this word: th", "response": "the"}
+{"instruction": "Complete: th", "response": "the"}
+{"instruction": "Please complete: th", "response": "the"}
+{"instruction": "Please complete this word: of", "response": "off"}
+{"instruction": "Complete: of", "response": "off"}
+{"instruction": "Please complete: of", "response": "off"}
+{"instruction": "Please complete this word: ol", "response": "old"}
+{"instruction": "Complete: ol", "response": "old"}
+{"instruction": "Please complete: ol", "response": "old"}
+{"instruction": "Please complete this word: hy", "response": "hymn"}
+{"instruction": "Complete: hy", "response": "hymn"}
+{"instruction": "Please complete: hy", "response": "hymn"}
+{"instruction": "Please complete this word: ev", "response": "even"}
+{"instruction": "Complete: ev", "response": "even"}
+{"instruction": "Please complete: ev", "response": "even"}
+{"instruction": "Please complete this word: ep", "response": "epic"}
+{"instruction": "Complete: ep", "response": "epic"}
+{"instruction": "Please complete: ep", "response": "epic"}
+{"instruction": "Please complete this word: st", "response": "star"}
+{"instruction": "Complete: st", "response": "star"}
+{"instruction": "Please complete: st", "response": "star"}
+{"instruction": "Please complete this word: wo", "response": "work"}
+{"instruction": "Complete: wo", "response": "work"}
+{"instruction": "Please complete: wo", "response": "work"}
+{"instruction": "Please complete this word: or", "response": "oral"}
+{"instruction": "Complete: or", "response": "oral"}
+{"instruction": "Please complete: or", "response": "oral"}
+{"instruction": "Please complete this word: lu", "response": "luck"}
+{"instruction": "Complete: lu", "response": "luck"}
+{"instruction": "Please complete: lu", "response": "luck"}
+{"instruction": "Please complete this word: so", "response": "song"}
+{"instruction": "Complete: so", "response": "song"}
+{"instruction": "Please complete: so", "response": "song"}
+{"instruction": "Please complete this word: sn", "response": "snow"}
+{"instruction": "Complete: sn", "response": "snow"}
+{"instruction": "Please complete: sn", "response": "snow"}
+{"instruction": "Please complete this word: fr", "response": "from"}
+{"instruction": "Complete: fr", "response": "from"}
+{"instruction": "Please complete: fr", "response": "from"}
+{"instruction": "Please complete this word: cl", "response": "club"}
+{"instruction": "Complete: cl", "response": "club"}
+{"instruction": "Please complete: cl", "response": "club"}
+{"instruction": "Please complete this word: gi", "response": "give"}
+{"instruction": "Complete: gi", "response": "give"}
+{"instruction": "Please complete: gi", "response": "give"}
+{"instruction": "Please complete this word: go", "response": "good"}
+{"instruction": "Complete: go", "response": "good"}
+{"instruction": "Please complete: go", "response": "good"}
+{"instruction": "Please complete this word: al", "response": "also"}
+{"instruction": "Complete: al", "response": "also"}
+{"instruction": "Please complete: al", "response": "also"}
+{"instruction": "Please complete this word: ty", "response": "type"}
+{"instruction": "Complete: ty", "response": "type"}
+{"instruction": "Please complete: ty", "response": "type"}
+{"instruction": "Please complete this word: sw", "response": "swap"}
+{"instruction": "Complete: sw", "response": "swap"}
+{"instruction": "Please complete: sw", "response": "swap"}
+{"instruction": "Please complete this word: ni", "response": "nine"}
+{"instruction": "Complete: ni", "response": "nine"}
+{"instruction": "Please complete: ni", "response": "nine"}
+{"instruction": "Please repeat this word: ax", "response": "ax"}
+{"instruction": "Repeat: ax", "response": "ax"}
+{"instruction": "Please repeat: ax", "response": "ax"}
+{"instruction": "Please repeat this word: sh", "response": "sh"}
+{"instruction": "Repeat: sh", "response": "sh"}
+{"instruction": "Please repeat: sh", "response": "sh"}
+{"instruction": "Please repeat this word: fe", "response": "fe"}
+{"instruction": "Repeat: fe", "response": "fe"}
+{"instruction": "Please repeat: fe", "response": "fe"}
+{"instruction": "Please repeat this word: il", "response": "il"}
+{"instruction": "Repeat: il", "response": "il"}
+{"instruction": "Please repeat: il", "response": "il"}
+{"instruction": "Please repeat this word: tw", "response": "tw"}
+{"instruction": "Repeat: tw", "response": "tw"}
+{"instruction": "Please repeat: tw", "response": "tw"}
+{"instruction": "Please repeat this word: it", "response": "it"}
+{"instruction": "Repeat: it", "response": "it"}
+{"instruction": "Please repeat: it", "response": "it"}
+{"instruction": "Please repeat this word: wa", "response": "wa"}
+{"instruction": "Repeat: wa", "response": "wa"}
+{"instruction": "Please repeat: wa", "response": "wa"}
+{"instruction": "Please repeat this word: bl", "response": "bl"}
+{"instruction": "Repeat: bl", "response": "bl"}
+{"instruction": "Please repeat: bl", "response": "bl"}
+{"instruction": "Please repeat this word: op", "response": "op"}
+{"instruction": "Repeat: op", "response": "op"}
+{"instruction": "Please repeat: op", "response": "op"}
+{"instruction": "Please repeat this word: br", "response": "br"}
+{"instruction": "Repeat: br", "response": "br"}
+{"instruction": "Please repeat: br", "response": "br"}
+{"instruction": "Please repeat this word: ce", "response": "ce"}
+{"instruction": "Repeat: ce", "response": "ce"}
+{"instruction": "Please repeat: ce", "response": "ce"}
+{"instruction": "Please repeat this word: ov", "response": "ov"}
+{"instruction": "Repeat: ov", "response": "ov"}
+{"instruction": "Please repeat: ov", "response": "ov"}
+{"instruction": "Please repeat this word: ak", "response": "ak"}
+{"instruction": "Repeat: ak", "response": "ak"}
+{"instruction": "Please repeat: ak", "response": "ak"}
+{"instruction": "Please repeat this word: ab", "response": "ab"}
+{"instruction": "Repeat: ab", "response": "ab"}
+{"instruction": "Please repeat: ab", "response": "ab"}
+{"instruction": "Please repeat this word: ro", "response": "ro"}
+{"instruction": "Repeat: ro", "response": "ro"}
+{"instruction": "Please repeat: ro", "response": "ro"}
+{"instruction": "Please repeat this word: ex", "response": "ex"}
+{"instruction": "Repeat: ex", "response": "ex"}
+{"instruction": "Please repeat: ex", "response": "ex"}
+{"instruction": "Please repeat this word: ed", "response": "ed"}
+{"instruction": "Repeat: ed", "response": "ed"}
+{"instruction": "Please repeat: ed", "response": "ed"}
+{"instruction": "Please repeat this word: ir", "response": "ir"}
+{"instruction": "Repeat: ir", "response": "ir"}
+{"instruction": "Please repeat: ir", "response": "ir"}
+{"instruction": "Please repeat this word: ch", "response": "ch"}
+{"instruction": "Repeat: ch", "response": "ch"}
+{"instruction": "Please repeat: ch", "response": "ch"}
+{"instruction": "Please repeat this word: at", "response": "at"}
+{"instruction": "Repeat: at", "response": "at"}
+{"instruction": "Please repeat: at", "response": "at"}
+{"instruction": "Please repeat this word: kn", "response": "kn"}
+{"instruction": "Repeat: kn", "response": "kn"}
+{"instruction": "Please repeat: kn", "response": "kn"}
+{"instruction": "Please repeat this word: us", "response": "us"}
+{"instruction": "Repeat: us", "response": "us"}
+{"instruction": "Please repeat: us", "response": "us"}
+{"instruction": "Please repeat this word: cr", "response": "cr"}
+{"instruction": "Repeat: cr", "response": "cr"}
+{"instruction": "Please repeat: cr", "response": "cr"}
+{"instruction": "Please repeat this word: ju", "response": "ju"}
+{"instruction": "Repeat: ju", "response": "ju"}
+{"instruction": "Please repeat: ju", "response": "ju"}

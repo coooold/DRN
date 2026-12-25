@@ -1,0 +1,410 @@
+{"instruction": "Kindly repeat it now: sakolk", "response": "sakolk"}
+{"instruction": "Kindly repeat it now: rudorp", "response": "rudorp"}
+{"instruction": "Kindly repeat it now: patask", "response": "patask"}
+{"instruction": "Kindly repeat it now: farulk", "response": "farulk"}
+{"instruction": "Kindly repeat it now: gutenp", "response": "gutenp"}
+{"instruction": "Kindly repeat it now: gonint", "response": "gonint"}
+{"instruction": "Kindly repeat it now: deverk", "response": "deverk"}
+{"instruction": "Kindly repeat it now: remert", "response": "remert"}
+{"instruction": "Kindly repeat it now: segilk", "response": "segilk"}
+{"instruction": "Kindly repeat it now: gebirk", "response": "gebirk"}
+{"instruction": "Kindly repeat it now: vosulk", "response": "vosulk"}
+{"instruction": "Kindly repeat it now: manasp", "response": "manasp"}
+{"instruction": "Kindly repeat it now: bugank", "response": "bugank"}
+{"instruction": "Kindly repeat it now: dunelt", "response": "dunelt"}
+{"instruction": "Kindly repeat it now: dedurp", "response": "dedurp"}
+{"instruction": "Kindly repeat it now: rifisk", "response": "rifisk"}
+{"instruction": "Kindly repeat it now: sulilp", "response": "sulilp"}
+{"instruction": "Kindly repeat it now: pelelp", "response": "pelelp"}
+{"instruction": "Kindly repeat it now: gutesp", "response": "gutesp"}
+{"instruction": "Kindly repeat it now: vagast", "response": "vagast"}
+{"instruction": "Kindly repeat it now: rusasp", "response": "rusasp"}
+{"instruction": "Kindly repeat it now: betelk", "response": "betelk"}
+{"instruction": "Kindly repeat it now: fuvirt", "response": "fuvirt"}
+{"instruction": "Kindly repeat it now: sumask", "response": "sumask"}
+{"instruction": "Duplicate: sakolk", "response": "sakolk"}
+{"instruction": "Duplicate: rudorp", "response": "rudorp"}
+{"instruction": "Duplicate: patask", "response": "patask"}
+{"instruction": "Duplicate: farulk", "response": "farulk"}
+{"instruction": "Duplicate: gutenp", "response": "gutenp"}
+{"instruction": "Duplicate: gonint", "response": "gonint"}
+{"instruction": "Duplicate: deverk", "response": "deverk"}
+{"instruction": "Duplicate: remert", "response": "remert"}
+{"instruction": "Duplicate: segilk", "response": "segilk"}
+{"instruction": "Duplicate: gebirk", "response": "gebirk"}
+{"instruction": "Duplicate: vosulk", "response": "vosulk"}
+{"instruction": "Duplicate: manasp", "response": "manasp"}
+{"instruction": "Duplicate: bugank", "response": "bugank"}
+{"instruction": "Duplicate: dunelt", "response": "dunelt"}
+{"instruction": "Duplicate: dedurp", "response": "dedurp"}
+{"instruction": "Duplicate: rifisk", "response": "rifisk"}
+{"instruction": "Duplicate: sulilp", "response": "sulilp"}
+{"instruction": "Duplicate: pelelp", "response": "pelelp"}
+{"instruction": "Duplicate: gutesp", "response": "gutesp"}
+{"instruction": "Duplicate: vagast", "response": "vagast"}
+{"instruction": "Duplicate: rusasp", "response": "rusasp"}
+{"instruction": "Duplicate: betelk", "response": "betelk"}
+{"instruction": "Duplicate: fuvirt", "response": "fuvirt"}
+{"instruction": "Duplicate: sumask", "response": "sumask"}
+{"instruction": "Give its past form: exclaim", "response": "exclaimed"}
+{"instruction": "Give its progressive form: exclaim", "response": "exclaiming"}
+{"instruction": "Give its third person singular form: exclaim", "response": "exclaims"}
+{"instruction": "Give its past form: disarm", "response": "disarmed"}
+{"instruction": "Give its progressive form: disarm", "response": "disarming"}
+{"instruction": "Give its third person singular form: disarm", "response": "disarms"}
+{"instruction": "Give its past form: greet", "response": "greeted"}
+{"instruction": "Give its progressive form: greet", "response": "greeting"}
+{"instruction": "Give its third person singular form: greet", "response": "greets"}
+{"instruction": "Give its past form: develop", "response": "developed"}
+{"instruction": "Give its progressive form: develop", "response": "developing"}
+{"instruction": "Give its third person singular form: develop", "response": "develops"}
+{"instruction": "Give its past form: melt", "response": "melted"}
+{"instruction": "Give its progressive form: melt", "response": "melting"}
+{"instruction": "Give its third person singular form: melt", "response": "melts"}
+{"instruction": "Give its past form: walk", "response": "walked"}
+{"instruction": "Give its progressive form: walk", "response": "walking"}
+{"instruction": "Give its third person singular form: walk", "response": "walks"}
+{"instruction": "Give its past form: moor", "response": "moored"}
+{"instruction": "Give its progressive form: moor", "response": "mooring"}
+{"instruction": "Give its third person singular form: moor", "response": "moors"}
+{"instruction": "Give its past form: thrill", "response": "thrilled"}
+{"instruction": "Give its progressive form: thrill", "response": "thrilling"}
+{"instruction": "Give its third person singular form: thrill", "response": "thrills"}
+{"instruction": "Give its past form: port", "response": "ported"}
+{"instruction": "Give its progressive form: port", "response": "porting"}
+{"instruction": "Give its third person singular form: port", "response": "ports"}
+{"instruction": "Give its past form: detect", "response": "detected"}
+{"instruction": "Give its progressive form: detect", "response": "detecting"}
+{"instruction": "Give its third person singular form: detect", "response": "detects"}
+{"instruction": "Give its past form: listen", "response": "listened"}
+{"instruction": "Give its progressive form: listen", "response": "listening"}
+{"instruction": "Give its third person singular form: listen", "response": "listens"}
+{"instruction": "Give its past form: defect", "response": "defected"}
+{"instruction": "Give its progressive form: defect", "response": "defecting"}
+{"instruction": "Give its third person singular form: defect", "response": "defects"}
+{"instruction": "Give its past form: worsen", "response": "worsened"}
+{"instruction": "Give its progressive form: worsen", "response": "worsening"}
+{"instruction": "Give its third person singular form: worsen", "response": "worsens"}
+{"instruction": "Give its past form: reason", "response": "reasoned"}
+{"instruction": "Give its progressive form: reason", "response": "reasoning"}
+{"instruction": "Give its third person singular form: reason", "response": "reasons"}
+{"instruction": "Give its past form: bond", "response": "bonded"}
+{"instruction": "Give its progressive form: bond", "response": "bonding"}
+{"instruction": "Give its third person singular form: bond", "response": "bonds"}
+{"instruction": "Give its past form: export", "response": "exported"}
+{"instruction": "Give its progressive form: export", "response": "exporting"}
+{"instruction": "Give its third person singular form: export", "response": "exports"}
+{"instruction": "Give its past form: roost", "response": "roosted"}
+{"instruction": "Give its progressive form: roost", "response": "roosting"}
+{"instruction": "Give its third person singular form: roost", "response": "roosts"}
+{"instruction": "Give its past form: weigh", "response": "weighed"}
+{"instruction": "Give its progressive form: weigh", "response": "weighing"}
+{"instruction": "Give its third person singular form: weigh", "response": "weighs"}
+{"instruction": "Give its past form: connect", "response": "connected"}
+{"instruction": "Give its progressive form: connect", "response": "connecting"}
+{"instruction": "Give its third person singular form: connect", "response": "connects"}
+{"instruction": "Give its past form: book", "response": "booked"}
+{"instruction": "Give its progressive form: book", "response": "booking"}
+{"instruction": "Give its third person singular form: book", "response": "books"}
+{"instruction": "Give its past form: favour", "response": "favoured"}
+{"instruction": "Give its progressive form: favour", "response": "favouring"}
+{"instruction": "Give its third person singular form: favour", "response": "favours"}
+{"instruction": "Give its past form: mask", "response": "masked"}
+{"instruction": "Give its progressive form: mask", "response": "masking"}
+{"instruction": "Give its third person singular form: mask", "response": "masks"}
+{"instruction": "Give its past form: sustain", "response": "sustained"}
+{"instruction": "Give its progressive form: sustain", "response": "sustaining"}
+{"instruction": "Give its third person singular form: sustain", "response": "sustains"}
+{"instruction": "Give its past form: redden", "response": "reddened"}
+{"instruction": "Give its progressive form: redden", "response": "reddening"}
+{"instruction": "Give its third person singular form: redden", "response": "reddens"}
+{"instruction": "Give its past form: sakolk", "response": "sakolked"}
+{"instruction": "Give its progressive form: sakolk", "response": "sakolking"}
+{"instruction": "Give its third person singular form: sakolk", "response": "sakolks"}
+{"instruction": "Give its past form: rudorp", "response": "rudorped"}
+{"instruction": "Give its progressive form: rudorp", "response": "rudorping"}
+{"instruction": "Give its third person singular form: rudorp", "response": "rudorps"}
+{"instruction": "Give its past form: patask", "response": "patasked"}
+{"instruction": "Give its progressive form: patask", "response": "patasking"}
+{"instruction": "Give its third person singular form: patask", "response": "patasks"}
+{"instruction": "Give its past form: farulk", "response": "farulked"}
+{"instruction": "Give its progressive form: farulk", "response": "farulking"}
+{"instruction": "Give its third person singular form: farulk", "response": "farulks"}
+{"instruction": "Give its past form: gutenp", "response": "gutenped"}
+{"instruction": "Give its progressive form: gutenp", "response": "gutenping"}
+{"instruction": "Give its third person singular form: gutenp", "response": "gutenps"}
+{"instruction": "Give its past form: gonint", "response": "goninted"}
+{"instruction": "Give its progressive form: gonint", "response": "goninting"}
+{"instruction": "Give its third person singular form: gonint", "response": "gonints"}
+{"instruction": "Give its past form: deverk", "response": "deverked"}
+{"instruction": "Give its progressive form: deverk", "response": "deverking"}
+{"instruction": "Give its third person singular form: deverk", "response": "deverks"}
+{"instruction": "Give its past form: remert", "response": "remerted"}
+{"instruction": "Give its progressive form: remert", "response": "remerting"}
+{"instruction": "Give its third person singular form: remert", "response": "remerts"}
+{"instruction": "Give its past form: segilk", "response": "segilked"}
+{"instruction": "Give its progressive form: segilk", "response": "segilking"}
+{"instruction": "Give its third person singular form: segilk", "response": "segilks"}
+{"instruction": "Give its past form: gebirk", "response": "gebirked"}
+{"instruction": "Give its progressive form: gebirk", "response": "gebirking"}
+{"instruction": "Give its third person singular form: gebirk", "response": "gebirks"}
+{"instruction": "Give its past form: vosulk", "response": "vosulked"}
+{"instruction": "Give its progressive form: vosulk", "response": "vosulking"}
+{"instruction": "Give its third person singular form: vosulk", "response": "vosulks"}
+{"instruction": "Give its past form: manasp", "response": "manasped"}
+{"instruction": "Give its progressive form: manasp", "response": "manasping"}
+{"instruction": "Give its third person singular form: manasp", "response": "manasps"}
+{"instruction": "Give its past form: bugank", "response": "buganked"}
+{"instruction": "Give its progressive form: bugank", "response": "buganking"}
+{"instruction": "Give its third person singular form: bugank", "response": "buganks"}
+{"instruction": "Give its past form: dunelt", "response": "dunelted"}
+{"instruction": "Give its progressive form: dunelt", "response": "dunelting"}
+{"instruction": "Give its third person singular form: dunelt", "response": "dunelts"}
+{"instruction": "Give its past form: dedurp", "response": "dedurped"}
+{"instruction": "Give its progressive form: dedurp", "response": "dedurping"}
+{"instruction": "Give its third person singular form: dedurp", "response": "dedurps"}
+{"instruction": "Give its past form: rifisk", "response": "rifisked"}
+{"instruction": "Give its progressive form: rifisk", "response": "rifisking"}
+{"instruction": "Give its third person singular form: rifisk", "response": "rifisks"}
+{"instruction": "Give its past form: sulilp", "response": "sulilped"}
+{"instruction": "Give its progressive form: sulilp", "response": "sulilping"}
+{"instruction": "Give its third person singular form: sulilp", "response": "sulilps"}
+{"instruction": "Give its past form: pelelp", "response": "pelelped"}
+{"instruction": "Give its progressive form: pelelp", "response": "pelelping"}
+{"instruction": "Give its third person singular form: pelelp", "response": "pelelps"}
+{"instruction": "Give its past form: gutesp", "response": "gutesped"}
+{"instruction": "Give its progressive form: gutesp", "response": "gutesping"}
+{"instruction": "Give its third person singular form: gutesp", "response": "gutesps"}
+{"instruction": "Give its past form: vagast", "response": "vagasted"}
+{"instruction": "Give its progressive form: vagast", "response": "vagasting"}
+{"instruction": "Give its third person singular form: vagast", "response": "vagasts"}
+{"instruction": "Give its past form: rusasp", "response": "rusasped"}
+{"instruction": "Give its progressive form: rusasp", "response": "rusasping"}
+{"instruction": "Give its third person singular form: rusasp", "response": "rusasps"}
+{"instruction": "Give its past form: betelk", "response": "betelked"}
+{"instruction": "Give its progressive form: betelk", "response": "betelking"}
+{"instruction": "Give its third person singular form: betelk", "response": "betelks"}
+{"instruction": "Give its past form: fuvirt", "response": "fuvirted"}
+{"instruction": "Give its progressive form: fuvirt", "response": "fuvirting"}
+{"instruction": "Give its third person singular form: fuvirt", "response": "fuvirts"}
+{"instruction": "Give its past form: sumask", "response": "sumasked"}
+{"instruction": "Give its progressive form: sumask", "response": "sumasking"}
+{"instruction": "Give its third person singular form: sumask", "response": "sumasks"}
+{"instruction": "Can you name the first molarp or mutank?", "response": "molarp"}
+{"instruction": "Can you name the last molarp or mutank?", "response": "mutank"}
+{"instruction": "Can you name the first mutank or molarp?", "response": "mutank"}
+{"instruction": "Can you name the last mutank or molarp?", "response": "molarp"}
+{"instruction": "Can you name the first tokinp or filirt?", "response": "tokinp"}
+{"instruction": "Can you name the last tokinp or filirt?", "response": "filirt"}
+{"instruction": "Can you name the first filirt or tokinp?", "response": "filirt"}
+{"instruction": "Can you name the last filirt or tokinp?", "response": "tokinp"}
+{"instruction": "Can you name the first fivenk or gafanp?", "response": "fivenk"}
+{"instruction": "Can you name the last fivenk or gafanp?", "response": "gafanp"}
+{"instruction": "Can you name the first gafanp or fivenk?", "response": "gafanp"}
+{"instruction": "Can you name the last gafanp or fivenk?", "response": "fivenk"}
+{"instruction": "Can you name the first bapost or mafenp?", "response": "bapost"}
+{"instruction": "Can you name the last bapost or mafenp?", "response": "mafenp"}
+{"instruction": "Can you name the first mafenp or bapost?", "response": "mafenp"}
+{"instruction": "Can you name the last mafenp or bapost?", "response": "bapost"}
+{"instruction": "Can you name the first virunp or pikelt?", "response": "virunp"}
+{"instruction": "Can you name the last virunp or pikelt?", "response": "pikelt"}
+{"instruction": "Can you name the first pikelt or virunp?", "response": "pikelt"}
+{"instruction": "Can you name the last pikelt or virunp?", "response": "virunp"}
+{"instruction": "Can you name the first nadisp or mosort?", "response": "nadisp"}
+{"instruction": "Can you name the last nadisp or mosort?", "response": "mosort"}
+{"instruction": "Can you name the first mosort or nadisp?", "response": "mosort"}
+{"instruction": "Can you name the last mosort or nadisp?", "response": "nadisp"}
+{"instruction": "Can you name the first rumisk or morort?", "response": "rumisk"}
+{"instruction": "Can you name the last rumisk or morort?", "response": "morort"}
+{"instruction": "Can you name the first morort or rumisk?", "response": "morort"}
+{"instruction": "Can you name the last morort or rumisk?", "response": "rumisk"}
+{"instruction": "Can you name the first bifert or katalt?", "response": "bifert"}
+{"instruction": "Can you name the last bifert or katalt?", "response": "katalt"}
+{"instruction": "Can you name the first katalt or bifert?", "response": "katalt"}
+{"instruction": "Can you name the last katalt or bifert?", "response": "bifert"}
+{"instruction": "Can you name the first vagosk or nobusk?", "response": "vagosk"}
+{"instruction": "Can you name the last vagosk or nobusk?", "response": "nobusk"}
+{"instruction": "Can you name the first nobusk or vagosk?", "response": "nobusk"}
+{"instruction": "Can you name the last nobusk or vagosk?", "response": "vagosk"}
+{"instruction": "Can you name the first tefork or pofilp?", "response": "tefork"}
+{"instruction": "Can you name the last tefork or pofilp?", "response": "pofilp"}
+{"instruction": "Can you name the first pofilp or tefork?", "response": "pofilp"}
+{"instruction": "Can you name the last pofilp or tefork?", "response": "tefork"}
+{"instruction": "Can you name the first nubelt or taresp?", "response": "nubelt"}
+{"instruction": "Can you name the last nubelt or taresp?", "response": "taresp"}
+{"instruction": "Can you name the first taresp or nubelt?", "response": "taresp"}
+{"instruction": "Can you name the last taresp or nubelt?", "response": "nubelt"}
+{"instruction": "Can you name the first vulusp or kalunt?", "response": "vulusp"}
+{"instruction": "Can you name the last vulusp or kalunt?", "response": "kalunt"}
+{"instruction": "Can you name the first kalunt or vulusp?", "response": "kalunt"}
+{"instruction": "Can you name the last kalunt or vulusp?", "response": "vulusp"}
+{"instruction": "Can you name the first bufilt or lomink?", "response": "bufilt"}
+{"instruction": "Can you name the last bufilt or lomink?", "response": "lomink"}
+{"instruction": "Can you name the first lomink or bufilt?", "response": "lomink"}
+{"instruction": "Can you name the last lomink or bufilt?", "response": "bufilt"}
+{"instruction": "Can you name the first besurp or tolust?", "response": "besurp"}
+{"instruction": "Can you name the last besurp or tolust?", "response": "tolust"}
+{"instruction": "Can you name the first tolust or besurp?", "response": "tolust"}
+{"instruction": "Can you name the last tolust or besurp?", "response": "besurp"}
+{"instruction": "Can you name the first bogesp or mirisk?", "response": "bogesp"}
+{"instruction": "Can you name the last bogesp or mirisk?", "response": "mirisk"}
+{"instruction": "Can you name the first mirisk or bogesp?", "response": "mirisk"}
+{"instruction": "Can you name the last mirisk or bogesp?", "response": "bogesp"}
+{"instruction": "Can you name the first nisink or vogesp?", "response": "nisink"}
+{"instruction": "Can you name the last nisink or vogesp?", "response": "vogesp"}
+{"instruction": "Can you name the first vogesp or nisink?", "response": "vogesp"}
+{"instruction": "Can you name the last vogesp or nisink?", "response": "nisink"}
+{"instruction": "Can you name the first ruberk or bemolk?", "response": "ruberk"}
+{"instruction": "Can you name the last ruberk or bemolk?", "response": "bemolk"}
+{"instruction": "Can you name the first bemolk or ruberk?", "response": "bemolk"}
+{"instruction": "Can you name the last bemolk or ruberk?", "response": "ruberk"}
+{"instruction": "Can you name the first kupenp or gupilp?", "response": "kupenp"}
+{"instruction": "Can you name the last kupenp or gupilp?", "response": "gupilp"}
+{"instruction": "Can you name the first gupilp or kupenp?", "response": "gupilp"}
+{"instruction": "Can you name the last gupilp or kupenp?", "response": "kupenp"}
+{"instruction": "Can you name the first puvank or rubink?", "response": "puvank"}
+{"instruction": "Can you name the last puvank or rubink?", "response": "rubink"}
+{"instruction": "Can you name the first rubink or puvank?", "response": "rubink"}
+{"instruction": "Can you name the last rubink or puvank?", "response": "puvank"}
+{"instruction": "Can you name the first konirp or rakilp?", "response": "konirp"}
+{"instruction": "Can you name the last konirp or rakilp?", "response": "rakilp"}
+{"instruction": "Can you name the first rakilp or konirp?", "response": "rakilp"}
+{"instruction": "Can you name the last rakilp or konirp?", "response": "konirp"}
+{"instruction": "Can you name the first velisp or suposk?", "response": "velisp"}
+{"instruction": "Can you name the last velisp or suposk?", "response": "suposk"}
+{"instruction": "Can you name the first suposk or velisp?", "response": "suposk"}
+{"instruction": "Can you name the last suposk or velisp?", "response": "velisp"}
+{"instruction": "Can you name the first kusant or nikasp?", "response": "kusant"}
+{"instruction": "Can you name the last kusant or nikasp?", "response": "nikasp"}
+{"instruction": "Can you name the first nikasp or kusant?", "response": "nikasp"}
+{"instruction": "Can you name the last nikasp or kusant?", "response": "kusant"}
+{"instruction": "Can you name the first revelk or nubosk?", "response": "revelk"}
+{"instruction": "Can you name the last revelk or nubosk?", "response": "nubosk"}
+{"instruction": "Can you name the first nubosk or revelk?", "response": "nubosk"}
+{"instruction": "Can you name the last nubosk or revelk?", "response": "revelk"}
+{"instruction": "Can you name the first fusurk or sumesk?", "response": "fusurk"}
+{"instruction": "Can you name the last fusurk or sumesk?", "response": "sumesk"}
+{"instruction": "Can you name the first sumesk or fusurk?", "response": "sumesk"}
+{"instruction": "Can you name the last sumesk or fusurk?", "response": "fusurk"}
+{"instruction": "Please identify dax molarp or mutank?", "response": "molarp"}
+{"instruction": "Please identify dax tokinp or filirt?", "response": "tokinp"}
+{"instruction": "Please identify dax fivenk or gafanp?", "response": "fivenk"}
+{"instruction": "Please identify dax bapost or mafenp?", "response": "bapost"}
+{"instruction": "Please identify dax virunp or pikelt?", "response": "virunp"}
+{"instruction": "Please identify dax nadisp or mosort?", "response": "nadisp"}
+{"instruction": "Please identify dax rumisk or morort?", "response": "rumisk"}
+{"instruction": "Please identify dax bifert or katalt?", "response": "bifert"}
+{"instruction": "Please identify dax vagosk or nobusk?", "response": "vagosk"}
+{"instruction": "Please identify dax tefork or pofilp?", "response": "tefork"}
+{"instruction": "Please identify dax nubelt or taresp?", "response": "nubelt"}
+{"instruction": "Please identify dax vulusp or kalunt?", "response": "vulusp"}
+{"instruction": "Please identify dax bufilt or lomink?", "response": "bufilt"}
+{"instruction": "Please identify dax besurp or tolust?", "response": "besurp"}
+{"instruction": "Please identify dax bogesp or mirisk?", "response": "bogesp"}
+{"instruction": "Please identify dax nisink or vogesp?", "response": "nisink"}
+{"instruction": "Please identify dax ruberk or bemolk?", "response": "ruberk"}
+{"instruction": "Please identify dax kupenp or gupilp?", "response": "kupenp"}
+{"instruction": "Please identify dax puvank or rubink?", "response": "puvank"}
+{"instruction": "Please identify dax konirp or rakilp?", "response": "konirp"}
+{"instruction": "Please identify dax velisp or suposk?", "response": "velisp"}
+{"instruction": "Please identify dax kusant or nikasp?", "response": "kusant"}
+{"instruction": "Please identify dax revelk or nubosk?", "response": "revelk"}
+{"instruction": "Please identify dax fusurk or sumesk?", "response": "fusurk"}
+{"instruction": "Which comes first molarp sakolk or mutank?", "response": "molarp"}
+{"instruction": "Which comes first tokinp rudorp or filirt?", "response": "tokinp"}
+{"instruction": "Which comes first fivenk patask or gafanp?", "response": "fivenk"}
+{"instruction": "Which comes first bapost farulk or mafenp?", "response": "bapost"}
+{"instruction": "Which comes first virunp gutenp or pikelt?", "response": "virunp"}
+{"instruction": "Which comes first nadisp gonint or mosort?", "response": "nadisp"}
+{"instruction": "Which comes first rumisk deverk or morort?", "response": "rumisk"}
+{"instruction": "Which comes first bifert remert or katalt?", "response": "bifert"}
+{"instruction": "Which comes first vagosk segilk or nobusk?", "response": "vagosk"}
+{"instruction": "Which comes first tefork gebirk or pofilp?", "response": "tefork"}
+{"instruction": "Which comes first nubelt vosulk or taresp?", "response": "nubelt"}
+{"instruction": "Which comes first vulusp manasp or kalunt?", "response": "vulusp"}
+{"instruction": "Which comes first bufilt bugank or lomink?", "response": "bufilt"}
+{"instruction": "Which comes first besurp dunelt or tolust?", "response": "besurp"}
+{"instruction": "Which comes first bogesp dedurp or mirisk?", "response": "bogesp"}
+{"instruction": "Which comes first nisink rifisk or vogesp?", "response": "nisink"}
+{"instruction": "Which comes first ruberk sulilp or bemolk?", "response": "ruberk"}
+{"instruction": "Which comes first kupenp pelelp or gupilp?", "response": "kupenp"}
+{"instruction": "Which comes first puvank gutesp or rubink?", "response": "puvank"}
+{"instruction": "Which comes first konirp vagast or rakilp?", "response": "konirp"}
+{"instruction": "Which comes first velisp rusasp or suposk?", "response": "velisp"}
+{"instruction": "Which comes first kusant betelk or nikasp?", "response": "kusant"}
+{"instruction": "Which comes first revelk fuvirt or nubosk?", "response": "revelk"}
+{"instruction": "Which comes first fusurk sumask or sumesk?", "response": "fusurk"}
+{"instruction": "Which comes earliest molarp or mutank?", "response": "molarp"}
+{"instruction": "Which comes earliest tokinp or filirt?", "response": "tokinp"}
+{"instruction": "Which comes earliest fivenk or gafanp?", "response": "fivenk"}
+{"instruction": "Which comes earliest bapost or mafenp?", "response": "bapost"}
+{"instruction": "Which comes earliest virunp or pikelt?", "response": "virunp"}
+{"instruction": "Which comes earliest nadisp or mosort?", "response": "nadisp"}
+{"instruction": "Which comes earliest rumisk or morort?", "response": "rumisk"}
+{"instruction": "Which comes earliest bifert or katalt?", "response": "bifert"}
+{"instruction": "Which comes earliest vagosk or nobusk?", "response": "vagosk"}
+{"instruction": "Which comes earliest tefork or pofilp?", "response": "tefork"}
+{"instruction": "Which comes earliest nubelt or taresp?", "response": "nubelt"}
+{"instruction": "Which comes earliest vulusp or kalunt?", "response": "vulusp"}
+{"instruction": "Which comes earliest bufilt or lomink?", "response": "bufilt"}
+{"instruction": "Which comes earliest besurp or tolust?", "response": "besurp"}
+{"instruction": "Which comes earliest bogesp or mirisk?", "response": "bogesp"}
+{"instruction": "Which comes earliest nisink or vogesp?", "response": "nisink"}
+{"instruction": "Which comes earliest ruberk or bemolk?", "response": "ruberk"}
+{"instruction": "Which comes earliest kupenp or gupilp?", "response": "kupenp"}
+{"instruction": "Which comes earliest puvank or rubink?", "response": "puvank"}
+{"instruction": "Which comes earliest konirp or rakilp?", "response": "konirp"}
+{"instruction": "Which comes earliest velisp or suposk?", "response": "velisp"}
+{"instruction": "Which comes earliest kusant or nikasp?", "response": "kusant"}
+{"instruction": "Which comes earliest revelk or nubosk?", "response": "revelk"}
+{"instruction": "Which comes earliest fusurk or sumesk?", "response": "fusurk"}
+{"instruction": "Kindly complete this now: hear", "response": "hearing"}
+{"instruction": "Kindly complete this now: affa", "response": "affairs"}
+{"instruction": "Kindly complete this now: este", "response": "esteria"}
+{"instruction": "Kindly complete this now: anal", "response": "analyst"}
+{"instruction": "Kindly complete this now: malo", "response": "malouda"}
+{"instruction": "Kindly complete this now: sobo", "response": "soboul"}
+{"instruction": "Kindly complete this now: bipe", "response": "bipedal"}
+{"instruction": "Kindly complete this now: fein", "response": "feinted"}
+{"instruction": "Kindly complete this now: bubb", "response": "bubble"}
+{"instruction": "Kindly complete this now: kapa", "response": "kapasi"}
+{"instruction": "Kindly complete this now: chif", "response": "chiffre"}
+{"instruction": "Kindly complete this now: nyit", "response": "nyitra"}
+{"instruction": "Kindly complete this now: beng", "response": "bengale"}
+{"instruction": "Kindly complete this now: airs", "response": "airside"}
+{"instruction": "Kindly complete this now: tens", "response": "tension"}
+{"instruction": "Kindly complete this now: lept", "response": "lepton"}
+{"instruction": "Kindly complete this now: brun", "response": "brunch"}
+{"instruction": "Kindly complete this now: spro", "response": "sprouts"}
+{"instruction": "Kindly complete this now: alve", "response": "alveoli"}
+{"instruction": "Kindly complete this now: chor", "response": "chores"}
+{"instruction": "Kindly complete this now: haga", "response": "haganah"}
+{"instruction": "Kindly complete this now: sadi", "response": "sadism"}
+{"instruction": "Kindly complete this now: sema", "response": "semarne"}
+{"instruction": "Kindly complete this now: guff", "response": "guffey"}
+{"instruction": "What color is a ripe banana please?", "response": "yellow"}
+{"instruction": "What color is grass please?", "response": "green"}
+{"instruction": "What color is snow please?", "response": "white"}
+{"instruction": "What color is coal please?", "response": "black"}
+{"instruction": "Where does a fish live please?", "response": "water"}
+{"instruction": "Where does a bird lay eggs please?", "response": "nest"}
+{"instruction": "Which animal says meow please?", "response": "cat"}
+{"instruction": "Which animal says woof please?", "response": "dog"}
+{"instruction": "What is the opposite of night please?", "response": "day"}
+{"instruction": "What is the opposite of hot please?", "response": "cold"}
+{"instruction": "What is the opposite of up please?", "response": "down"}
+{"instruction": "What is the opposite of left please?", "response": "right"}
+{"instruction": "What hue is grass?", "response": "green"}
+{"instruction": "What hue is snow?", "response": "white"}
+{"instruction": "Which animal makes a meow sound?", "response": "cat"}
+{"instruction": "Which animal makes a woof sound?", "response": "dog"}
+{"instruction": "What is the reverse of hot?", "response": "cold"}
+{"instruction": "What is the reverse of up?", "response": "down"}
+{"instruction": "Which animal says oink?", "response": "pig"}
+{"instruction": "What is the opposite of north?", "response": "south"}
+{"instruction": "What is the opposite of yes?", "response": "no"}
+{"instruction": "What is the opposite of big?", "response": "small"}
+{"instruction": "What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "How many days are in a week?", "response": "seven"}
+{"instruction": "How many sides does a triangle have?", "response": "three"}
+{"instruction": "What animal spins a web?", "response": "spider"}

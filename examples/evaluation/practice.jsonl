@@ -1,0 +1,160 @@
+{"instruction": "Please repeat this word: ac", "response": "ac"}
+{"instruction": "Please repeat this word: ag", "response": "ag"}
+{"instruction": "Please repeat this word: ai", "response": "ai"}
+{"instruction": "Please repeat this word: ar", "response": "ar"}
+{"instruction": "Please repeat this word: as", "response": "as"}
+{"instruction": "Please repeat this word: di", "response": "di"}
+{"instruction": "Please repeat this word: du", "response": "du"}
+{"instruction": "Please repeat this word: ea", "response": "ea"}
+{"instruction": "Please repeat this word: en", "response": "en"}
+{"instruction": "Please repeat this word: ey", "response": "ey"}
+{"instruction": "Please repeat this word: fl", "response": "fl"}
+{"instruction": "Please repeat this word: fu", "response": "fu"}
+{"instruction": "Please repeat this word: ga", "response": "ga"}
+{"instruction": "Please repeat this word: ge", "response": "ge"}
+{"instruction": "Please repeat this word: hi", "response": "hi"}
+{"instruction": "Please repeat this word: hu", "response": "hu"}
+{"instruction": "Please repeat this word: jo", "response": "jo"}
+{"instruction": "Please repeat this word: la", "response": "la"}
+{"instruction": "Please repeat this word: mi", "response": "mi"}
+{"instruction": "Please repeat this word: mo", "response": "mo"}
+{"instruction": "Please repeat this word: oa", "response": "oa"}
+{"instruction": "Please repeat this word: sa", "response": "sa"}
+{"instruction": "Please repeat this word: ti", "response": "ti"}
+{"instruction": "Please repeat this word: ve", "response": "ve"}
+{"instruction": "Please complete this word: ac", "response": "ace"}
+{"instruction": "Please complete this word: ag", "response": "age"}
+{"instruction": "Please complete this word: ai", "response": "air"}
+{"instruction": "Please complete this word: ar", "response": "arm"}
+{"instruction": "Please complete this word: as", "response": "ash"}
+{"instruction": "Please complete this word: di", "response": "dim"}
+{"instruction": "Please complete this word: du", "response": "dug"}
+{"instruction": "Please complete this word: ea", "response": "ear"}
+{"instruction": "Please complete this word: en", "response": "end"}
+{"instruction": "Please complete this word: ey", "response": "eye"}
+{"instruction": "Please complete this word: fl", "response": "fly"}
+{"instruction": "Please complete this word: fu", "response": "fun"}
+{"instruction": "Please complete this word: ga", "response": "gap"}
+{"instruction": "Please complete this word: ge", "response": "gem"}
+{"instruction": "Please complete this word: hi", "response": "hit"}
+{"instruction": "Please complete this word: hu", "response": "hug"}
+{"instruction": "Please complete this word: jo", "response": "job"}
+{"instruction": "Please complete this word: la", "response": "lab"}
+{"instruction": "Please complete this word: mi", "response": "mix"}
+{"instruction": "Please complete this word: mo", "response": "mop"}
+{"instruction": "Please complete this word: oa", "response": "oak"}
+{"instruction": "Please complete this word: sa", "response": "sad"}
+{"instruction": "Please complete this word: ti", "response": "tie"}
+{"instruction": "Please complete this word: ve", "response": "vet"}
+{"instruction": "Say it again: ac", "response": "ac"}
+{"instruction": "Say it again: ag", "response": "ag"}
+{"instruction": "Say it again: ai", "response": "ai"}
+{"instruction": "Say it again: ar", "response": "ar"}
+{"instruction": "Say it again: as", "response": "as"}
+{"instruction": "Say it again: di", "response": "di"}
+{"instruction": "Say it again: du", "response": "du"}
+{"instruction": "Say it again: ea", "response": "ea"}
+{"instruction": "Say it again: en", "response": "en"}
+{"instruction": "Say it again: ey", "response": "ey"}
+{"instruction": "Say it again: fl", "response": "fl"}
+{"instruction": "Say it again: fu", "response": "fu"}
+{"instruction": "Say it again: ga", "response": "ga"}
+{"instruction": "Say it again: ge", "response": "ge"}
+{"instruction": "Say it again: hi", "response": "hi"}
+{"instruction": "Say it again: hu", "response": "hu"}
+{"instruction": "Say it again: jo", "response": "jo"}
+{"instruction": "Say it again: la", "response": "la"}
+{"instruction": "Say it again: mi", "response": "mi"}
+{"instruction": "Say it again: mo", "response": "mo"}
+{"instruction": "Say it again: oa", "response": "oa"}
+{"instruction": "Say it again: sa", "response": "sa"}
+{"instruction": "Say it again: ti", "response": "ti"}
+{"instruction": "Say it again: ve", "response": "ve"}
+{"instruction": "Finish the word: ac", "response": "ace"}
+{"instruction": "Finish the word: ag", "response": "age"}
+{"instruction": "Finish the word: ai", "response": "air"}
+{"instruction": "Finish the word: ar", "response": "arm"}
+{"instruction": "Finish the word: as", "response": "ash"}
+{"instruction": "Finish the word: di", "response": "dim"}
+{"instruction": "Finish the word: du", "response": "dug"}
+{"instruction": "Finish the word: ea", "response": "ear"}
+{"instruction": "Finish the word: en", "response": "end"}
+{"instruction": "Finish the word: ey", "response": "eye"}
+{"instruction": "Finish the word: fl", "response": "fly"}
+{"instruction": "Finish the word: fu", "response": "fun"}
+{"instruction": "Finish the word: ga", "response": "gap"}
+{"instruction": "Finish the word: ge", "response": "gem"}
+{"instruction": "Finish the word: hi", "response": "hit"}
+{"instruction": "Finish the word: hu", "response": "hug"}
+{"instruction": "Finish the word: jo", "response": "job"}
+{"instruction": "Finish the word: la", "response": "lab"}
+{"instruction": "Finish the word: mi", "response": "mix"}
+{"instruction": "Finish the word: mo", "response": "mop"}
+{"instruction": "Finish the word: oa", "response": "oak"}
+{"instruction": "Finish the word: sa", "response": "sad"}
+{"instruction": "Finish the word: ti", "response": "tie"}
+{"instruction": "Finish the word: ve", "response": "vet"}
+{"instruction": "Repeat: ac", "response": "ac"}
+{"instruction": "Repeat: ag", "response": "ag"}
+{"instruction": "Repeat: ai", "response": "ai"}
+{"instruction": "Repeat: ar", "response": "ar"}
+{"instruction": "Repeat: as", "response": "as"}
+{"instruction": "Repeat: di", "response": "di"}
+{"instruction": "Repeat: du", "response": "du"}
+{"instruction": "Repeat: ea", "response": "ea"}
+{"instruction": "Repeat: en", "response": "en"}
+{"instruction": "Repeat: ey", "response": "ey"}
+{"instruction": "Repeat: fl", "response": "fl"}
+{"instruction": "Repeat: fu", "response": "fu"}
+{"instruction": "Repeat: ga", "response": "ga"}
+{"instruction": "Repeat: ge", "response": "ge"}
+{"instruction": "Repeat: hi", "response": "hi"}
+{"instruction": "Repeat: hu", "response": "hu"}
+{"instruction": "Repeat: jo", "response": "jo"}
+{"instruction": "Repeat: la", "response": "la"}
+{"instruction": "Repeat: mi", "response": "mi"}
+{"instruction": "Repeat: mo", "response": "mo"}
+{"instruction": "Repeat: oa", "response": "oa"}
+{"instruction": "Repeat: sa", "response": "sa"}
+{"instruction": "Repeat: ti", "response": "ti"}
+{"instruction": "Repeat: ve", "response": "ve"}
+{"instruction": "Complete: ac", "response": "ace"}
+{"instruction": "Complete: ag", "response": "age"}
+{"instruction": "Complete: ai", "response": "air"}
+{"instruction": "Complete: ar", "response": "arm"}
+{"instruction": "Complete: as", "response": "ash"}
+{"instruction": "Complete: di", "response": "dim"}
+{"instruction": "Complete: du", "response": "dug"}
+{"instruction": "Complete: ea", "response": "ear"}
+{"instruction": "Complete: en", "response": "end"}
+{"instruction": "Complete: ey", "response": "eye"}
+{"instruction": "Complete: fl", "response": "fly"}
+{"instruction": "Complete: fu", "response": "fun"}
+{"instruction": "Complete: ga", "response": "gap"}
+{"instruction": "Complete: ge", "response": "gem"}
+{"instruction": "Complete: hi", "response": "hit"}
+{"instruction": "Complete: hu", "response": "hug"}
+{"instruction": "Complete: jo", "response": "job"}
+{"instruction": "Complete: la", "response": "lab"}
+{"instruction": "Complete: mi", "response": "mix"}
+{"instruction": "Complete: mo", "response": "mop"}
+{"instruction": "Complete: oa", "response": "oak"}
+{"instruction": "Complete: sa", "response": "sad"}
+{"instruction": "Complete: ti", "response": "tie"}
+{"instruction": "Complete: ve", "response": "vet"}
+{"instruction": "How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "How many days are in a week?", "response": "seven"}
+{"instruction": "Which animal says oink?", "response": "pig"}
+{"instruction": "Which animal says quack?", "response": "duck"}
+{"instruction": "What is the opposite of tall?", "response": "short"}
+{"instruction": "What is the opposite of slow?", "response": "fast"}
+{"instruction": "What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "What color is a ripe tomato?", "response": "red"}
+{"instruction": "Can you answer this? How many wheels does a bicycle have?", "response": "two"}
+{"instruction": "Can you answer this? How many days are in a week?", "response": "seven"}
+{"instruction": "Can you answer this? Which animal says oink?", "response": "pig"}
+{"instruction": "Can you answer this? Which animal says quack?", "response": "duck"}
+{"instruction": "Can you answer this? What is the opposite of tall?", "response": "short"}
+{"instruction": "Can you answer this? What is the opposite of slow?", "response": "fast"}
+{"instruction": "Can you answer this? What color is a clear daytime sky?", "response": "blue"}
+{"instruction": "Can you answer this? What color is a ripe tomato?", "response": "red"}

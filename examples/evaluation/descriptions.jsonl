@@ -1,0 +1,256 @@
+{"instruction": "What color is the flag in Lima if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Lima if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Lima if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Lima if it is white?", "response": "white"}
+{"instruction": "What color is the flag in York if it is red?", "response": "red"}
+{"instruction": "What color is the flag in York if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in York if it is green?", "response": "green"}
+{"instruction": "What color is the flag in York if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Rome if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Rome if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Rome if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Rome if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Oslo if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Oslo if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Oslo if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Oslo if it is white?", "response": "white"}
+{"instruction": "The flag in Lima is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Lima is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Lima is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Lima is white. What color is it?", "response": "white"}
+{"instruction": "The flag in York is red. What color is it?", "response": "red"}
+{"instruction": "The flag in York is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in York is green. What color is it?", "response": "green"}
+{"instruction": "The flag in York is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Rome is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Rome is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Rome is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Rome is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Oslo is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Oslo is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Oslo is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Oslo is white. What color is it?", "response": "white"}
+{"instruction": "What color is the flag in Paris if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Paris if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Paris if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Paris if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Boston if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Boston if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Boston if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Boston if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Tokyo if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Tokyo if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Tokyo if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Tokyo if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Hanoi if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Hanoi if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Hanoi if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Hanoi if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Perth if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Perth if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Perth if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Perth if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Milan if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Milan if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Milan if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Milan if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Delhi if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Delhi if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Delhi if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Delhi if it is white?", "response": "white"}
+{"instruction": "What color is the flag in Cairo if it is red?", "response": "red"}
+{"instruction": "What color is the flag in Cairo if it is blue?", "response": "blue"}
+{"instruction": "What color is the flag in Cairo if it is green?", "response": "green"}
+{"instruction": "What color is the flag in Cairo if it is white?", "response": "white"}
+{"instruction": "The flag in Paris is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Paris is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Paris is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Paris is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Boston is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Boston is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Boston is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Boston is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Tokyo is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Tokyo is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Tokyo is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Tokyo is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Hanoi is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Hanoi is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Hanoi is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Hanoi is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Perth is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Perth is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Perth is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Perth is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Milan is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Milan is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Milan is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Milan is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Delhi is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Delhi is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Delhi is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Delhi is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Cairo is red. What color is it?", "response": "red"}
+{"instruction": "The flag in Cairo is blue. What color is it?", "response": "blue"}
+{"instruction": "The flag in Cairo is green. What color is it?", "response": "green"}
+{"instruction": "The flag in Cairo is white. What color is it?", "response": "white"}
+{"instruction": "In Paris a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Paris a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Paris a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Paris a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Boston a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Boston a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Boston a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Boston a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Tokyo a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Tokyo a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Tokyo a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Tokyo a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Hanoi a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Hanoi a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Hanoi a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Hanoi a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Perth a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Perth a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Perth a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Perth a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Milan a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Milan a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Milan a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Milan a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Delhi a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Delhi a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Delhi a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Delhi a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "In Cairo a flag is red. Tell me its color.", "response": "red"}
+{"instruction": "In Cairo a flag is blue. Tell me its color.", "response": "blue"}
+{"instruction": "In Cairo a flag is green. Tell me its color.", "response": "green"}
+{"instruction": "In Cairo a flag is white. Tell me its color.", "response": "white"}
+{"instruction": "The train in Paris is red. What color is it?", "response": "red"}
+{"instruction": "The train in Paris is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Paris is green. What color is it?", "response": "green"}
+{"instruction": "The train in Paris is white. What color is it?", "response": "white"}
+{"instruction": "The train in Boston is red. What color is it?", "response": "red"}
+{"instruction": "The train in Boston is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Boston is green. What color is it?", "response": "green"}
+{"instruction": "The train in Boston is white. What color is it?", "response": "white"}
+{"instruction": "The train in Tokyo is red. What color is it?", "response": "red"}
+{"instruction": "The train in Tokyo is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Tokyo is green. What color is it?", "response": "green"}
+{"instruction": "The train in Tokyo is white. What color is it?", "response": "white"}
+{"instruction": "The train in Hanoi is red. What color is it?", "response": "red"}
+{"instruction": "The train in Hanoi is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Hanoi is green. What color is it?", "response": "green"}
+{"instruction": "The train in Hanoi is white. What color is it?", "response": "white"}
+{"instruction": "The train in Perth is red. What color is it?", "response": "red"}
+{"instruction": "The train in Perth is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Perth is green. What color is it?", "response": "green"}
+{"instruction": "The train in Perth is white. What color is it?", "response": "white"}
+{"instruction": "The train in Milan is red. What color is it?", "response": "red"}
+{"instruction": "The train in Milan is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Milan is green. What color is it?", "response": "green"}
+{"instruction": "The train in Milan is white. What color is it?", "response": "white"}
+{"instruction": "The train in Delhi is red. What color is it?", "response": "red"}
+{"instruction": "The train in Delhi is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Delhi is green. What color is it?", "response": "green"}
+{"instruction": "The train in Delhi is white. What color is it?", "response": "white"}
+{"instruction": "The train in Cairo is red. What color is it?", "response": "red"}
+{"instruction": "The train in Cairo is blue. What color is it?", "response": "blue"}
+{"instruction": "The train in Cairo is green. What color is it?", "response": "green"}
+{"instruction": "The train in Cairo is white. What color is it?", "response": "white"}
+{"instruction": "The flag in Paris is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Paris is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Paris is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Paris is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Boston is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Boston is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Boston is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Boston is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Tokyo is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Tokyo is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Tokyo is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Tokyo is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Hanoi is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Hanoi is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Hanoi is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Hanoi is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Perth is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Perth is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Perth is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Perth is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Milan is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Milan is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Milan is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Milan is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Delhi is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Delhi is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Delhi is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Delhi is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Cairo is red. It waves in the wind. What color is it?", "response": "red"}
+{"instruction": "The flag in Cairo is blue. It waves in the wind. What color is it?", "response": "blue"}
+{"instruction": "The flag in Cairo is green. It waves in the wind. What color is it?", "response": "green"}
+{"instruction": "The flag in Cairo is white. It waves in the wind. What color is it?", "response": "white"}
+{"instruction": "The flag in Paris is red. Is the flag in Paris red?", "response": "yes"}
+{"instruction": "The flag in Paris is blue. Is the flag in Paris red?", "response": "no"}
+{"instruction": "The flag in Paris is blue. Is the flag in Paris blue?", "response": "yes"}
+{"instruction": "The flag in Paris is green. Is the flag in Paris blue?", "response": "no"}
+{"instruction": "The flag in Paris is green. Is the flag in Paris green?", "response": "yes"}
+{"instruction": "The flag in Paris is white. Is the flag in Paris green?", "response": "no"}
+{"instruction": "The flag in Paris is white. Is the flag in Paris white?", "response": "yes"}
+{"instruction": "The flag in Paris is red. Is the flag in Paris white?", "response": "no"}
+{"instruction": "The flag in Boston is red. Is the flag in Boston red?", "response": "yes"}
+{"instruction": "The flag in Boston is blue. Is the flag in Boston red?", "response": "no"}
+{"instruction": "The flag in Boston is blue. Is the flag in Boston blue?", "response": "yes"}
+{"instruction": "The flag in Boston is green. Is the flag in Boston blue?", "response": "no"}
+{"instruction": "The flag in Boston is green. Is the flag in Boston green?", "response": "yes"}
+{"instruction": "The flag in Boston is white. Is the flag in Boston green?", "response": "no"}
+{"instruction": "The flag in Boston is white. Is the flag in Boston white?", "response": "yes"}
+{"instruction": "The flag in Boston is red. Is the flag in Boston white?", "response": "no"}
+{"instruction": "The flag in Tokyo is red. Is the flag in Tokyo red?", "response": "yes"}
+{"instruction": "The flag in Tokyo is blue. Is the flag in Tokyo red?", "response": "no"}
+{"instruction": "The flag in Tokyo is blue. Is the flag in Tokyo blue?", "response": "yes"}
+{"instruction": "The flag in Tokyo is green. Is the flag in Tokyo blue?", "response": "no"}
+{"instruction": "The flag in Tokyo is green. Is the flag in Tokyo green?", "response": "yes"}
+{"instruction": "The flag in Tokyo is white. Is the flag in Tokyo green?", "response": "no"}
+{"instruction": "The flag in Tokyo is white. Is the flag in Tokyo white?", "response": "yes"}
+{"instruction": "The flag in Tokyo is red. Is the flag in Tokyo white?", "response": "no"}
+{"instruction": "The flag in Hanoi is red. Is the flag in Hanoi red?", "response": "yes"}
+{"instruction": "The flag in Hanoi is blue. Is the flag in Hanoi red?", "response": "no"}
+{"instruction": "The flag in Hanoi is blue. Is the flag in Hanoi blue?", "response": "yes"}
+{"instruction": "The flag in Hanoi is green. Is the flag in Hanoi blue?", "response": "no"}
+{"instruction": "The flag in Hanoi is green. Is the flag in Hanoi green?", "response": "yes"}
+{"instruction": "The flag in Hanoi is white. Is the flag in Hanoi green?", "response": "no"}
+{"instruction": "The flag in Hanoi is white. Is the flag in Hanoi white?", "response": "yes"}
+{"instruction": "The flag in Hanoi is red. Is the flag in Hanoi white?", "response": "no"}
+{"instruction": "The flag in Perth is red. Is the flag in Perth red?", "response": "yes"}
+{"instruction": "The flag in Perth is blue. Is the flag in Perth red?", "response": "no"}
+{"instruction": "The flag in Perth is blue. Is the flag in Perth blue?", "response": "yes"}
+{"instruction": "The flag in Perth is green. Is the flag in Perth blue?", "response": "no"}
+{"instruction": "The flag in Perth is green. Is the flag in Perth green?", "response": "yes"}
+{"instruction": "The flag in Perth is white. Is the flag in Perth green?", "response": "no"}
+{"instruction": "The flag in Perth is white. Is the flag in Perth white?", "response": "yes"}
+{"instruction": "The flag in Perth is red. Is the flag in Perth white?", "response": "no"}
+{"instruction": "The flag in Milan is red. Is the flag in Milan red?", "response": "yes"}
+{"instruction": "The flag in Milan is blue. Is the flag in Milan red?", "response": "no"}
+{"instruction": "The flag in Milan is blue. Is the flag in Milan blue?", "response": "yes"}
+{"instruction": "The flag in Milan is green. Is the flag in Milan blue?", "response": "no"}
+{"instruction": "The flag in Milan is green. Is the flag in Milan green?", "response": "yes"}
+{"instruction": "The flag in Milan is white. Is the flag in Milan green?", "response": "no"}
+{"instruction": "The flag in Milan is white. Is the flag in Milan white?", "response": "yes"}
+{"instruction": "The flag in Milan is red. Is the flag in Milan white?", "response": "no"}
+{"instruction": "The flag in Delhi is red. Is the flag in Delhi red?", "response": "yes"}
+{"instruction": "The flag in Delhi is blue. Is the flag in Delhi red?", "response": "no"}
+{"instruction": "The flag in Delhi is blue. Is the flag in Delhi blue?", "response": "yes"}
+{"instruction": "The flag in Delhi is green. Is the flag in Delhi blue?", "response": "no"}
+{"instruction": "The flag in Delhi is green. Is the flag in Delhi green?", "response": "yes"}
+{"instruction": "The flag in Delhi is white. Is the flag in Delhi green?", "response": "no"}
+{"instruction": "The flag in Delhi is white. Is the flag in Delhi white?", "response": "yes"}
+{"instruction": "The flag in Delhi is red. Is the flag in Delhi white?", "response": "no"}
+{"instruction": "The flag in Cairo is red. Is the flag in Cairo red?", "response": "yes"}
+{"instruction": "The flag in Cairo is blue. Is the flag in Cairo red?", "response": "no"}
+{"instruction": "The flag in Cairo is blue. Is the flag in Cairo blue?", "response": "yes"}
+{"instruction": "The flag in Cairo is green. Is the flag in Cairo blue?", "response": "no"}
+{"instruction": "The flag in Cairo is green. Is the flag in Cairo green?", "response": "yes"}
+{"instruction": "The flag in Cairo is white. Is the flag in Cairo green?", "response": "no"}
+{"instruction": "The flag in Cairo is white. Is the flag in Cairo white?", "response": "yes"}
+{"instruction": "The flag in Cairo is red. Is the flag in Cairo white?", "response": "no"}

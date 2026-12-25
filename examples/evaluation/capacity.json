@@ -1,0 +1,13 @@
+{
+  "groups": {
+    "repeat": {
+      "size": 36
+    },
+    "word": {
+      "size": 48
+    },
+    "long": {
+      "size": 36
+    }
+  }
+}

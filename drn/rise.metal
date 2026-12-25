@@ -1,0 +1,20 @@
+// Mixed precision compact_rise, full width supplied by atlas.
+#define MAIN_RISE 1
+#define COMPACT_LAYER 1
+#define PREDICTIVE_WRITE 1
+#define BOTH_PERIPHERIES 1
+#define LOCAL_DECOR 1
+#define RADIAL_RELEASE 1
+#define SHARED_GAIN 1
+#define LINEAR_DRIVE 1
+#define PREDICT_LEAK_ONLY 1
+#define CUT_OLD 1
+#define DIRECT_LOCAL 1
+#define INSTANT_GAIN 1
+#define SPLIT_PAIR 1
+#define LOCAL_CURRENTS 1
+#define MOTOR_STEP 1
+#define PAIR_INVARIANTS 1
+#define MOTOR_COUNTERTURN 1
+#define MATCHED_TURN 1
+#define RISING_LEAK 1

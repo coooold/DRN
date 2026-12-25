@@ -1,0 +1,272 @@
+{"instruction": "The fox faces north. Which way does it face?", "response": "north"}
+{"instruction": "The fox faces south. Which way does it face?", "response": "south"}
+{"instruction": "The fox faces east. Which way does it face?", "response": "east"}
+{"instruction": "The fox faces west. Which way does it face?", "response": "west"}
+{"instruction": "The owl faces north. Which way does it face?", "response": "north"}
+{"instruction": "The owl faces south. Which way does it face?", "response": "south"}
+{"instruction": "The owl faces east. Which way does it face?", "response": "east"}
+{"instruction": "The owl faces west. Which way does it face?", "response": "west"}
+{"instruction": "The cat faces north. Which way does it face?", "response": "north"}
+{"instruction": "The cat faces south. Which way does it face?", "response": "south"}
+{"instruction": "The cat faces east. Which way does it face?", "response": "east"}
+{"instruction": "The cat faces west. Which way does it face?", "response": "west"}
+{"instruction": "The dog faces north. Which way does it face?", "response": "north"}
+{"instruction": "The dog faces south. Which way does it face?", "response": "south"}
+{"instruction": "The dog faces east. Which way does it face?", "response": "east"}
+{"instruction": "The dog faces west. Which way does it face?", "response": "west"}
+{"instruction": "The pig faces north. Which way does it face?", "response": "north"}
+{"instruction": "The pig faces south. Which way does it face?", "response": "south"}
+{"instruction": "The pig faces east. Which way does it face?", "response": "east"}
+{"instruction": "The pig faces west. Which way does it face?", "response": "west"}
+{"instruction": "The cow faces north. Which way does it face?", "response": "north"}
+{"instruction": "The cow faces south. Which way does it face?", "response": "south"}
+{"instruction": "The cow faces east. Which way does it face?", "response": "east"}
+{"instruction": "The cow faces west. Which way does it face?", "response": "west"}
+{"instruction": "The yak faces north. Which way does it face?", "response": "north"}
+{"instruction": "The yak faces south. Which way does it face?", "response": "south"}
+{"instruction": "The yak faces east. Which way does it face?", "response": "east"}
+{"instruction": "The yak faces west. Which way does it face?", "response": "west"}
+{"instruction": "The lion faces north. Which way does it face?", "response": "north"}
+{"instruction": "The lion faces south. Which way does it face?", "response": "south"}
+{"instruction": "The lion faces east. Which way does it face?", "response": "east"}
+{"instruction": "The lion faces west. Which way does it face?", "response": "west"}
+{"instruction": "The rook faces north. Which way does it face?", "response": "north"}
+{"instruction": "The rook faces south. Which way does it face?", "response": "south"}
+{"instruction": "The rook faces east. Which way does it face?", "response": "east"}
+{"instruction": "The rook faces west. Which way does it face?", "response": "west"}
+{"instruction": "The shark faces north. Which way does it face?", "response": "north"}
+{"instruction": "The shark faces south. Which way does it face?", "response": "south"}
+{"instruction": "The shark faces east. Which way does it face?", "response": "east"}
+{"instruction": "The shark faces west. Which way does it face?", "response": "west"}
+{"instruction": "The mouse faces north. Which way does it face?", "response": "north"}
+{"instruction": "The mouse faces south. Which way does it face?", "response": "south"}
+{"instruction": "The mouse faces east. Which way does it face?", "response": "east"}
+{"instruction": "The mouse faces west. Which way does it face?", "response": "west"}
+{"instruction": "The tiger faces north. Which way does it face?", "response": "north"}
+{"instruction": "The tiger faces south. Which way does it face?", "response": "south"}
+{"instruction": "The tiger faces east. Which way does it face?", "response": "east"}
+{"instruction": "The tiger faces west. Which way does it face?", "response": "west"}
+{"instruction": "The moose faces north. Which way does it face?", "response": "north"}
+{"instruction": "The moose faces south. Which way does it face?", "response": "south"}
+{"instruction": "The moose faces east. Which way does it face?", "response": "east"}
+{"instruction": "The moose faces west. Which way does it face?", "response": "west"}
+{"instruction": "The carp faces north. Which way does it face?", "response": "north"}
+{"instruction": "The carp faces south. Which way does it face?", "response": "south"}
+{"instruction": "The carp faces east. Which way does it face?", "response": "east"}
+{"instruction": "The carp faces west. Which way does it face?", "response": "west"}
+{"instruction": "The raven faces north. Which way does it face?", "response": "north"}
+{"instruction": "The raven faces south. Which way does it face?", "response": "south"}
+{"instruction": "The raven faces east. Which way does it face?", "response": "east"}
+{"instruction": "The raven faces west. Which way does it face?", "response": "west"}
+{"instruction": "The bull faces north. Which way does it face?", "response": "north"}
+{"instruction": "The bull faces south. Which way does it face?", "response": "south"}
+{"instruction": "The bull faces east. Which way does it face?", "response": "east"}
+{"instruction": "The bull faces west. Which way does it face?", "response": "west"}
+{"instruction": "The fox faces north. The owl faces south. Which way does the fox face?", "response": "north"}
+{"instruction": "The fox faces north. The owl faces south. Which way does the owl face?", "response": "south"}
+{"instruction": "The fox faces north. The owl faces east. Which way does the fox face?", "response": "north"}
+{"instruction": "The fox faces north. The owl faces east. Which way does the owl face?", "response": "east"}
+{"instruction": "The fox faces north. The owl faces west. Which way does the fox face?", "response": "north"}
+{"instruction": "The fox faces north. The owl faces west. Which way does the owl face?", "response": "west"}
+{"instruction": "The fox faces south. The owl faces north. Which way does the fox face?", "response": "south"}
+{"instruction": "The fox faces south. The owl faces north. Which way does the owl face?", "response": "north"}
+{"instruction": "The fox faces south. The owl faces east. Which way does the fox face?", "response": "south"}
+{"instruction": "The fox faces south. The owl faces east. Which way does the owl face?", "response": "east"}
+{"instruction": "The fox faces south. The owl faces west. Which way does the fox face?", "response": "south"}
+{"instruction": "The fox faces south. The owl faces west. Which way does the owl face?", "response": "west"}
+{"instruction": "The fox faces east. The owl faces north. Which way does the fox face?", "response": "east"}
+{"instruction": "The fox faces east. The owl faces north. Which way does the owl face?", "response": "north"}
+{"instruction": "The fox faces east. The owl faces south. Which way does the fox face?", "response": "east"}
+{"instruction": "The fox faces east. The owl faces south. Which way does the owl face?", "response": "south"}
+{"instruction": "The fox faces east. The owl faces west. Which way does the fox face?", "response": "east"}
+{"instruction": "The fox faces east. The owl faces west. Which way does the owl face?", "response": "west"}
+{"instruction": "The fox faces west. The owl faces north. Which way does the fox face?", "response": "west"}
+{"instruction": "The fox faces west. The owl faces north. Which way does the owl face?", "response": "north"}
+{"instruction": "The fox faces west. The owl faces south. Which way does the fox face?", "response": "west"}
+{"instruction": "The fox faces west. The owl faces south. Which way does the owl face?", "response": "south"}
+{"instruction": "The fox faces west. The owl faces east. Which way does the fox face?", "response": "west"}
+{"instruction": "The fox faces west. The owl faces east. Which way does the owl face?", "response": "east"}
+{"instruction": "The cat faces north. The dog faces south. Which way does the cat face?", "response": "north"}
+{"instruction": "The cat faces north. The dog faces south. Which way does the dog face?", "response": "south"}
+{"instruction": "The cat faces north. The dog faces east. Which way does the cat face?", "response": "north"}
+{"instruction": "The cat faces north. The dog faces east. Which way does the dog face?", "response": "east"}
+{"instruction": "The cat faces north. The dog faces west. Which way does the cat face?", "response": "north"}
+{"instruction": "The cat faces north. The dog faces west. Which way does the dog face?", "response": "west"}
+{"instruction": "The cat faces south. The dog faces north. Which way does the cat face?", "response": "south"}
+{"instruction": "The cat faces south. The dog faces north. Which way does the dog face?", "response": "north"}
+{"instruction": "The cat faces south. The dog faces east. Which way does the cat face?", "response": "south"}
+{"instruction": "The cat faces south. The dog faces east. Which way does the dog face?", "response": "east"}
+{"instruction": "The cat faces south. The dog faces west. Which way does the cat face?", "response": "south"}
+{"instruction": "The cat faces south. The dog faces west. Which way does the dog face?", "response": "west"}
+{"instruction": "The cat faces east. The dog faces north. Which way does the cat face?", "response": "east"}
+{"instruction": "The cat faces east. The dog faces north. Which way does the dog face?", "response": "north"}
+{"instruction": "The cat faces east. The dog faces south. Which way does the cat face?", "response": "east"}
+{"instruction": "The cat faces east. The dog faces south. Which way does the dog face?", "response": "south"}
+{"instruction": "The cat faces east. The dog faces west. Which way does the cat face?", "response": "east"}
+{"instruction": "The cat faces east. The dog faces west. Which way does the dog face?", "response": "west"}
+{"instruction": "The cat faces west. The dog faces north. Which way does the cat face?", "response": "west"}
+{"instruction": "The cat faces west. The dog faces north. Which way does the dog face?", "response": "north"}
+{"instruction": "The cat faces west. The dog faces south. Which way does the cat face?", "response": "west"}
+{"instruction": "The cat faces west. The dog faces south. Which way does the dog face?", "response": "south"}
+{"instruction": "The cat faces west. The dog faces east. Which way does the cat face?", "response": "west"}
+{"instruction": "The cat faces west. The dog faces east. Which way does the dog face?", "response": "east"}
+{"instruction": "The rook faces north. The shark faces south. Which way does the rook face?", "response": "north"}
+{"instruction": "The rook faces north. The shark faces south. Which way does the shark face?", "response": "south"}
+{"instruction": "The rook faces north. The shark faces east. Which way does the rook face?", "response": "north"}
+{"instruction": "The rook faces north. The shark faces east. Which way does the shark face?", "response": "east"}
+{"instruction": "The rook faces north. The shark faces west. Which way does the rook face?", "response": "north"}
+{"instruction": "The rook faces north. The shark faces west. Which way does the shark face?", "response": "west"}
+{"instruction": "The rook faces south. The shark faces north. Which way does the rook face?", "response": "south"}
+{"instruction": "The rook faces south. The shark faces north. Which way does the shark face?", "response": "north"}
+{"instruction": "The rook faces south. The shark faces east. Which way does the rook face?", "response": "south"}
+{"instruction": "The rook faces south. The shark faces east. Which way does the shark face?", "response": "east"}
+{"instruction": "The rook faces south. The shark faces west. Which way does the rook face?", "response": "south"}
+{"instruction": "The rook faces south. The shark faces west. Which way does the shark face?", "response": "west"}
+{"instruction": "The rook faces east. The shark faces north. Which way does the rook face?", "response": "east"}
+{"instruction": "The rook faces east. The shark faces north. Which way does the shark face?", "response": "north"}
+{"instruction": "The rook faces east. The shark faces south. Which way does the rook face?", "response": "east"}
+{"instruction": "The rook faces east. The shark faces south. Which way does the shark face?", "response": "south"}
+{"instruction": "The rook faces east. The shark faces west. Which way does the rook face?", "response": "east"}
+{"instruction": "The rook faces east. The shark faces west. Which way does the shark face?", "response": "west"}
+{"instruction": "The rook faces west. The shark faces north. Which way does the rook face?", "response": "west"}
+{"instruction": "The rook faces west. The shark faces north. Which way does the shark face?", "response": "north"}
+{"instruction": "The rook faces west. The shark faces south. Which way does the rook face?", "response": "west"}
+{"instruction": "The rook faces west. The shark faces south. Which way does the shark face?", "response": "south"}
+{"instruction": "The rook faces west. The shark faces east. Which way does the rook face?", "response": "west"}
+{"instruction": "The rook faces west. The shark faces east. Which way does the shark face?", "response": "east"}
+{"instruction": "The mouse faces north. The tiger faces south. Which way does the mouse face?", "response": "north"}
+{"instruction": "The mouse faces north. The tiger faces south. Which way does the tiger face?", "response": "south"}
+{"instruction": "The mouse faces north. The tiger faces east. Which way does the mouse face?", "response": "north"}
+{"instruction": "The mouse faces north. The tiger faces east. Which way does the tiger face?", "response": "east"}
+{"instruction": "The mouse faces north. The tiger faces west. Which way does the mouse face?", "response": "north"}
+{"instruction": "The mouse faces north. The tiger faces west. Which way does the tiger face?", "response": "west"}
+{"instruction": "The mouse faces south. The tiger faces north. Which way does the mouse face?", "response": "south"}
+{"instruction": "The mouse faces south. The tiger faces north. Which way does the tiger face?", "response": "north"}
+{"instruction": "The mouse faces south. The tiger faces east. Which way does the mouse face?", "response": "south"}
+{"instruction": "The mouse faces south. The tiger faces east. Which way does the tiger face?", "response": "east"}
+{"instruction": "The mouse faces south. The tiger faces west. Which way does the mouse face?", "response": "south"}
+{"instruction": "The mouse faces south. The tiger faces west. Which way does the tiger face?", "response": "west"}
+{"instruction": "The mouse faces east. The tiger faces north. Which way does the mouse face?", "response": "east"}
+{"instruction": "The mouse faces east. The tiger faces north. Which way does the tiger face?", "response": "north"}
+{"instruction": "The mouse faces east. The tiger faces south. Which way does the mouse face?", "response": "east"}
+{"instruction": "The mouse faces east. The tiger faces south. Which way does the tiger face?", "response": "south"}
+{"instruction": "The mouse faces east. The tiger faces west. Which way does the mouse face?", "response": "east"}
+{"instruction": "The mouse faces east. The tiger faces west. Which way does the tiger face?", "response": "west"}
+{"instruction": "The mouse faces west. The tiger faces north. Which way does the mouse face?", "response": "west"}
+{"instruction": "The mouse faces west. The tiger faces north. Which way does the tiger face?", "response": "north"}
+{"instruction": "The mouse faces west. The tiger faces south. Which way does the mouse face?", "response": "west"}
+{"instruction": "The mouse faces west. The tiger faces south. Which way does the tiger face?", "response": "south"}
+{"instruction": "The mouse faces west. The tiger faces east. Which way does the mouse face?", "response": "west"}
+{"instruction": "The mouse faces west. The tiger faces east. Which way does the tiger face?", "response": "east"}
+{"instruction": "The moose faces north. The carp faces south. Which way does the moose face?", "response": "north"}
+{"instruction": "The moose faces north. The carp faces south. Which way does the carp face?", "response": "south"}
+{"instruction": "The moose faces north. The carp faces east. Which way does the moose face?", "response": "north"}
+{"instruction": "The moose faces north. The carp faces east. Which way does the carp face?", "response": "east"}
+{"instruction": "The moose faces north. The carp faces west. Which way does the moose face?", "response": "north"}
+{"instruction": "The moose faces north. The carp faces west. Which way does the carp face?", "response": "west"}
+{"instruction": "The moose faces south. The carp faces north. Which way does the moose face?", "response": "south"}
+{"instruction": "The moose faces south. The carp faces north. Which way does the carp face?", "response": "north"}
+{"instruction": "The moose faces south. The carp faces east. Which way does the moose face?", "response": "south"}
+{"instruction": "The moose faces south. The carp faces east. Which way does the carp face?", "response": "east"}
+{"instruction": "The moose faces south. The carp faces west. Which way does the moose face?", "response": "south"}
+{"instruction": "The moose faces south. The carp faces west. Which way does the carp face?", "response": "west"}
+{"instruction": "The moose faces east. The carp faces north. Which way does the moose face?", "response": "east"}
+{"instruction": "The moose faces east. The carp faces north. Which way does the carp face?", "response": "north"}
+{"instruction": "The moose faces east. The carp faces south. Which way does the moose face?", "response": "east"}
+{"instruction": "The moose faces east. The carp faces south. Which way does the carp face?", "response": "south"}
+{"instruction": "The moose faces east. The carp faces west. Which way does the moose face?", "response": "east"}
+{"instruction": "The moose faces east. The carp faces west. Which way does the carp face?", "response": "west"}
+{"instruction": "The moose faces west. The carp faces north. Which way does the moose face?", "response": "west"}
+{"instruction": "The moose faces west. The carp faces north. Which way does the carp face?", "response": "north"}
+{"instruction": "The moose faces west. The carp faces south. Which way does the moose face?", "response": "west"}
+{"instruction": "The moose faces west. The carp faces south. Which way does the carp face?", "response": "south"}
+{"instruction": "The moose faces west. The carp faces east. Which way does the moose face?", "response": "west"}
+{"instruction": "The moose faces west. The carp faces east. Which way does the carp face?", "response": "east"}
+{"instruction": "The raven faces north. The bull faces south. Which way does the raven face?", "response": "north"}
+{"instruction": "The raven faces north. The bull faces south. Which way does the bull face?", "response": "south"}
+{"instruction": "The raven faces north. The bull faces east. Which way does the raven face?", "response": "north"}
+{"instruction": "The raven faces north. The bull faces east. Which way does the bull face?", "response": "east"}
+{"instruction": "The raven faces north. The bull faces west. Which way does the raven face?", "response": "north"}
+{"instruction": "The raven faces north. The bull faces west. Which way does the bull face?", "response": "west"}
+{"instruction": "The raven faces south. The bull faces north. Which way does the raven face?", "response": "south"}
+{"instruction": "The raven faces south. The bull faces north. Which way does the bull face?", "response": "north"}
+{"instruction": "The raven faces south. The bull faces east. Which way does the raven face?", "response": "south"}
+{"instruction": "The raven faces south. The bull faces east. Which way does the bull face?", "response": "east"}
+{"instruction": "The raven faces south. The bull faces west. Which way does the raven face?", "response": "south"}
+{"instruction": "The raven faces south. The bull faces west. Which way does the bull face?", "response": "west"}
+{"instruction": "The raven faces east. The bull faces north. Which way does the raven face?", "response": "east"}
+{"instruction": "The raven faces east. The bull faces north. Which way does the bull face?", "response": "north"}
+{"instruction": "The raven faces east. The bull faces south. Which way does the raven face?", "response": "east"}
+{"instruction": "The raven faces east. The bull faces south. Which way does the bull face?", "response": "south"}
+{"instruction": "The raven faces east. The bull faces west. Which way does the raven face?", "response": "east"}
+{"instruction": "The raven faces east. The bull faces west. Which way does the bull face?", "response": "west"}
+{"instruction": "The raven faces west. The bull faces north. Which way does the raven face?", "response": "west"}
+{"instruction": "The raven faces west. The bull faces north. Which way does the bull face?", "response": "north"}
+{"instruction": "The raven faces west. The bull faces south. Which way does the raven face?", "response": "west"}
+{"instruction": "The raven faces west. The bull faces south. Which way does the bull face?", "response": "south"}
+{"instruction": "The raven faces west. The bull faces east. Which way does the raven face?", "response": "west"}
+{"instruction": "The raven faces west. The bull faces east. Which way does the bull face?", "response": "east"}
+{"instruction": "A rook is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A rook is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A rook is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A rook is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A shark is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A shark is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A shark is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A shark is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A mouse is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A mouse is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A mouse is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A mouse is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A tiger is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A tiger is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A tiger is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A tiger is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A moose is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A moose is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A moose is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A moose is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A carp is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A carp is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A carp is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A carp is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A raven is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A raven is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A raven is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A raven is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "A bull is facing north. In which direction is it looking?", "response": "north"}
+{"instruction": "A bull is facing south. In which direction is it looking?", "response": "south"}
+{"instruction": "A bull is facing east. In which direction is it looking?", "response": "east"}
+{"instruction": "A bull is facing west. In which direction is it looking?", "response": "west"}
+{"instruction": "The rook faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The rook faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The rook faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The rook faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The shark faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The shark faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The shark faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The shark faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The mouse faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The mouse faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The mouse faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The mouse faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The tiger faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The tiger faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The tiger faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The tiger faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The moose faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The moose faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The moose faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The moose faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The carp faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The carp faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The carp faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The carp faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The raven faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The raven faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The raven faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The raven faces west. It turns around. Which way does it face now?", "response": "east"}
+{"instruction": "The bull faces north. It turns around. Which way does it face now?", "response": "south"}
+{"instruction": "The bull faces south. It turns around. Which way does it face now?", "response": "north"}
+{"instruction": "The bull faces east. It turns around. Which way does it face now?", "response": "west"}
+{"instruction": "The bull faces west. It turns around. Which way does it face now?", "response": "east"}

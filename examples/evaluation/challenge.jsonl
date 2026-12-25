@@ -1,0 +1,306 @@
+{"instruction": "Give the code for the van painted red?", "response": "Q"}
+{"instruction": "Give the code for the van painted green?", "response": "D"}
+{"instruction": "Give the code for the van painted orange?", "response": "F"}
+{"instruction": "Give the code for the van painted blue?", "response": "A"}
+{"instruction": "Give the code for the cape painted red?", "response": "Q"}
+{"instruction": "Give the code for the cape painted green?", "response": "D"}
+{"instruction": "Give the code for the cape painted orange?", "response": "F"}
+{"instruction": "Give the code for the cape painted blue?", "response": "A"}
+{"instruction": "Give the code for the hat painted red?", "response": "Q"}
+{"instruction": "Give the code for the hat painted green?", "response": "D"}
+{"instruction": "Give the code for the hat painted orange?", "response": "F"}
+{"instruction": "Give the code for the hat painted blue?", "response": "A"}
+{"instruction": "Give the code for the kite painted red?", "response": "Q"}
+{"instruction": "Give the code for the kite painted green?", "response": "D"}
+{"instruction": "Give the code for the kite painted orange?", "response": "F"}
+{"instruction": "Give the code for the kite painted blue?", "response": "A"}
+{"instruction": "Which code fits a scarf painted red?", "response": "Q"}
+{"instruction": "Which code fits a scarf painted green?", "response": "D"}
+{"instruction": "Which code fits a scarf painted orange?", "response": "F"}
+{"instruction": "Which code fits a scarf painted blue?", "response": "A"}
+{"instruction": "Which code fits a drum painted red?", "response": "Q"}
+{"instruction": "Which code fits a drum painted green?", "response": "D"}
+{"instruction": "Which code fits a drum painted orange?", "response": "F"}
+{"instruction": "Which code fits a drum painted blue?", "response": "A"}
+{"instruction": "Which code fits a spoon painted red?", "response": "Q"}
+{"instruction": "Which code fits a spoon painted green?", "response": "D"}
+{"instruction": "Which code fits a spoon painted orange?", "response": "F"}
+{"instruction": "Which code fits a spoon painted blue?", "response": "A"}
+{"instruction": "Which code fits a book painted red?", "response": "Q"}
+{"instruction": "Which code fits a book painted green?", "response": "D"}
+{"instruction": "Which code fits a book painted orange?", "response": "F"}
+{"instruction": "Which code fits a book painted blue?", "response": "A"}
+{"instruction": "Which code fits a mug painted red?", "response": "Q"}
+{"instruction": "Which code fits a mug painted green?", "response": "D"}
+{"instruction": "Which code fits a mug painted orange?", "response": "F"}
+{"instruction": "Which code fits a mug painted blue?", "response": "A"}
+{"instruction": "Which code fits a boat painted red?", "response": "Q"}
+{"instruction": "Which code fits a boat painted green?", "response": "D"}
+{"instruction": "Which code fits a boat painted orange?", "response": "F"}
+{"instruction": "Which code fits a boat painted blue?", "response": "A"}
+{"instruction": "Which code fits a cone painted red?", "response": "Q"}
+{"instruction": "Which code fits a cone painted green?", "response": "D"}
+{"instruction": "Which code fits a cone painted orange?", "response": "F"}
+{"instruction": "Which code fits a cone painted blue?", "response": "A"}
+{"instruction": "Which code fits a tile painted red?", "response": "Q"}
+{"instruction": "Which code fits a tile painted green?", "response": "D"}
+{"instruction": "Which code fits a tile painted orange?", "response": "F"}
+{"instruction": "Which code fits a tile painted blue?", "response": "A"}
+{"instruction": "Read the mark on this van: !", "response": "!"}
+{"instruction": "Read the mark on this van: @", "response": "@"}
+{"instruction": "Read the mark on this van: #", "response": "#"}
+{"instruction": "Read the mark on this van: $", "response": "$"}
+{"instruction": "Read the mark on this van: %", "response": "%"}
+{"instruction": "Read the mark on this van: &", "response": "&"}
+{"instruction": "Read the mark on this van: *", "response": "*"}
+{"instruction": "Read the mark on this van: +", "response": "+"}
+{"instruction": "Read the mark on this cape: !", "response": "!"}
+{"instruction": "Read the mark on this cape: @", "response": "@"}
+{"instruction": "Read the mark on this cape: #", "response": "#"}
+{"instruction": "Read the mark on this cape: $", "response": "$"}
+{"instruction": "Read the mark on this cape: %", "response": "%"}
+{"instruction": "Read the mark on this cape: &", "response": "&"}
+{"instruction": "Read the mark on this cape: *", "response": "*"}
+{"instruction": "Read the mark on this cape: +", "response": "+"}
+{"instruction": "Read the label attached to the scarf: !", "response": "!"}
+{"instruction": "Read the label attached to the scarf: @", "response": "@"}
+{"instruction": "Read the label attached to the scarf: #", "response": "#"}
+{"instruction": "Read the label attached to the scarf: $", "response": "$"}
+{"instruction": "Read the label attached to the scarf: %", "response": "%"}
+{"instruction": "Read the label attached to the scarf: &", "response": "&"}
+{"instruction": "Read the label attached to the scarf: *", "response": "*"}
+{"instruction": "Read the label attached to the scarf: +", "response": "+"}
+{"instruction": "Read the label attached to the drum: !", "response": "!"}
+{"instruction": "Read the label attached to the drum: @", "response": "@"}
+{"instruction": "Read the label attached to the drum: #", "response": "#"}
+{"instruction": "Read the label attached to the drum: $", "response": "$"}
+{"instruction": "Read the label attached to the drum: %", "response": "%"}
+{"instruction": "Read the label attached to the drum: &", "response": "&"}
+{"instruction": "Read the label attached to the drum: *", "response": "*"}
+{"instruction": "Read the label attached to the drum: +", "response": "+"}
+{"instruction": "Read the label attached to the spoon: !", "response": "!"}
+{"instruction": "Read the label attached to the spoon: @", "response": "@"}
+{"instruction": "Read the label attached to the spoon: #", "response": "#"}
+{"instruction": "Read the label attached to the spoon: $", "response": "$"}
+{"instruction": "Read the label attached to the spoon: %", "response": "%"}
+{"instruction": "Read the label attached to the spoon: &", "response": "&"}
+{"instruction": "Read the label attached to the spoon: *", "response": "*"}
+{"instruction": "Read the label attached to the spoon: +", "response": "+"}
+{"instruction": "Read the label attached to the book: !", "response": "!"}
+{"instruction": "Read the label attached to the book: @", "response": "@"}
+{"instruction": "Read the label attached to the book: #", "response": "#"}
+{"instruction": "Read the label attached to the book: $", "response": "$"}
+{"instruction": "Read the label attached to the book: %", "response": "%"}
+{"instruction": "Read the label attached to the book: &", "response": "&"}
+{"instruction": "Read the label attached to the book: *", "response": "*"}
+{"instruction": "Read the label attached to the book: +", "response": "+"}
+{"instruction": "Read the label attached to the mug: !", "response": "!"}
+{"instruction": "Read the label attached to the mug: @", "response": "@"}
+{"instruction": "Read the label attached to the mug: #", "response": "#"}
+{"instruction": "Read the label attached to the mug: $", "response": "$"}
+{"instruction": "Read the label attached to the mug: %", "response": "%"}
+{"instruction": "Read the label attached to the mug: &", "response": "&"}
+{"instruction": "Read the label attached to the mug: *", "response": "*"}
+{"instruction": "Read the label attached to the mug: +", "response": "+"}
+{"instruction": "Read the label attached to the boat: !", "response": "!"}
+{"instruction": "Read the label attached to the boat: @", "response": "@"}
+{"instruction": "Read the label attached to the boat: #", "response": "#"}
+{"instruction": "Read the label attached to the boat: $", "response": "$"}
+{"instruction": "Read the label attached to the boat: %", "response": "%"}
+{"instruction": "Read the label attached to the boat: &", "response": "&"}
+{"instruction": "Read the label attached to the boat: *", "response": "*"}
+{"instruction": "Read the label attached to the boat: +", "response": "+"}
+{"instruction": "Read the label attached to the cone: !", "response": "!"}
+{"instruction": "Read the label attached to the cone: @", "response": "@"}
+{"instruction": "Read the label attached to the cone: #", "response": "#"}
+{"instruction": "Read the label attached to the cone: $", "response": "$"}
+{"instruction": "Read the label attached to the cone: %", "response": "%"}
+{"instruction": "Read the label attached to the cone: &", "response": "&"}
+{"instruction": "Read the label attached to the cone: *", "response": "*"}
+{"instruction": "Read the label attached to the cone: +", "response": "+"}
+{"instruction": "Read the label attached to the tile: !", "response": "!"}
+{"instruction": "Read the label attached to the tile: @", "response": "@"}
+{"instruction": "Read the label attached to the tile: #", "response": "#"}
+{"instruction": "Read the label attached to the tile: $", "response": "$"}
+{"instruction": "Read the label attached to the tile: %", "response": "%"}
+{"instruction": "Read the label attached to the tile: &", "response": "&"}
+{"instruction": "Read the label attached to the tile: *", "response": "*"}
+{"instruction": "Read the label attached to the tile: +", "response": "+"}
+{"instruction": "Which number is larger, 0 or 2?", "response": "2"}
+{"instruction": "Which number is larger, 0 or 3?", "response": "3"}
+{"instruction": "Which number is larger, 0 or 4?", "response": "4"}
+{"instruction": "Which number is larger, 0 or 6?", "response": "6"}
+{"instruction": "Which number is larger, 0 or 7?", "response": "7"}
+{"instruction": "Which number is larger, 0 or 8?", "response": "8"}
+{"instruction": "Which number is larger, 1 or 2?", "response": "2"}
+{"instruction": "Which number is larger, 1 or 3?", "response": "3"}
+{"instruction": "Which number is larger, 1 or 5?", "response": "5"}
+{"instruction": "Which number is larger, 1 or 6?", "response": "6"}
+{"instruction": "Which number is larger, 1 or 7?", "response": "7"}
+{"instruction": "Which number is larger, 1 or 9?", "response": "9"}
+{"instruction": "Which number is larger, 2 or 0?", "response": "2"}
+{"instruction": "Which number is larger, 2 or 1?", "response": "2"}
+{"instruction": "Which number is larger, 2 or 4?", "response": "4"}
+{"instruction": "Which number is larger, 2 or 5?", "response": "5"}
+{"instruction": "Which number is larger, 0 or 1?", "response": "1"}
+{"instruction": "Which number is larger, 0 or 5?", "response": "5"}
+{"instruction": "Which number is larger, 0 or 9?", "response": "9"}
+{"instruction": "Which number is larger, 1 or 0?", "response": "1"}
+{"instruction": "Which number is larger, 1 or 4?", "response": "4"}
+{"instruction": "Which number is larger, 1 or 8?", "response": "8"}
+{"instruction": "Which number is larger, 2 or 3?", "response": "3"}
+{"instruction": "Which number is larger, 2 or 7?", "response": "7"}
+{"instruction": "Which number is larger, 3 or 2?", "response": "3"}
+{"instruction": "Which number is larger, 3 or 6?", "response": "6"}
+{"instruction": "Which number is larger, 4 or 1?", "response": "4"}
+{"instruction": "Which number is larger, 4 or 5?", "response": "5"}
+{"instruction": "Which number is larger, 4 or 9?", "response": "9"}
+{"instruction": "Which number is larger, 5 or 0?", "response": "5"}
+{"instruction": "Which number is larger, 5 or 4?", "response": "5"}
+{"instruction": "Which number is larger, 5 or 8?", "response": "8"}
+{"instruction": "Which number is larger, 6 or 3?", "response": "6"}
+{"instruction": "Which number is larger, 6 or 7?", "response": "7"}
+{"instruction": "Which number is larger, 7 or 2?", "response": "7"}
+{"instruction": "Which number is larger, 7 or 6?", "response": "7"}
+{"instruction": "Which number is larger, 8 or 1?", "response": "8"}
+{"instruction": "Which number is larger, 8 or 5?", "response": "8"}
+{"instruction": "Which number is larger, 8 or 9?", "response": "9"}
+{"instruction": "Which number is larger, 9 or 0?", "response": "9"}
+{"instruction": "Which number is larger, 9 or 4?", "response": "9"}
+{"instruction": "Which number is larger, 9 or 8?", "response": "9"}
+{"instruction": "Does the van have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the van have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the van have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the van have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the cape have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the cape have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the cape have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the cape have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the hat have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the hat have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the hat have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the hat have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the kite have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the kite have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the kite have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the kite have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the scarf have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the scarf have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the scarf have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the scarf have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the drum have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the drum have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the drum have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the drum have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the spoon have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the spoon have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the spoon have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the spoon have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the book have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the book have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the book have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the book have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the mug have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the mug have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the mug have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the mug have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the boat have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the boat have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the boat have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the boat have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the cone have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the cone have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the cone have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the cone have a warm color if it is blue?", "response": "no"}
+{"instruction": "Does the tile have a warm color if it is red?", "response": "yes"}
+{"instruction": "Does the tile have a warm color if it is green?", "response": "no"}
+{"instruction": "Does the tile have a warm color if it is orange?", "response": "yes"}
+{"instruction": "Does the tile have a warm color if it is blue?", "response": "no"}
+{"instruction": "Dan is taller than Jan. Is Dan taller than Jan?", "response": "yes"}
+{"instruction": "Jan is taller than Dan. Is Dan taller than Jan?", "response": "no"}
+{"instruction": "Dan is taller than Roy. Is Dan taller than Roy?", "response": "yes"}
+{"instruction": "Roy is taller than Dan. Is Dan taller than Roy?", "response": "no"}
+{"instruction": "Dan is taller than Liz. Is Dan taller than Liz?", "response": "yes"}
+{"instruction": "Liz is taller than Dan. Is Dan taller than Liz?", "response": "no"}
+{"instruction": "Dan is taller than Flo. Is Dan taller than Flo?", "response": "yes"}
+{"instruction": "Flo is taller than Dan. Is Dan taller than Flo?", "response": "no"}
+{"instruction": "Dan is taller than Lee. Is Dan taller than Lee?", "response": "yes"}
+{"instruction": "Lee is taller than Dan. Is Dan taller than Lee?", "response": "no"}
+{"instruction": "Dan is taller than Cal. Is Dan taller than Cal?", "response": "yes"}
+{"instruction": "Cal is taller than Dan. Is Dan taller than Cal?", "response": "no"}
+{"instruction": "Dan is taller than Gus. Is Dan taller than Gus?", "response": "yes"}
+{"instruction": "Gus is taller than Dan. Is Dan taller than Gus?", "response": "no"}
+{"instruction": "Dan is taller than Max. Is Dan taller than Max?", "response": "yes"}
+{"instruction": "Max is taller than Dan. Is Dan taller than Max?", "response": "no"}
+{"instruction": "Dan is taller than Amy. Is Dan taller than Amy?", "response": "yes"}
+{"instruction": "Amy is taller than Dan. Is Dan taller than Amy?", "response": "no"}
+{"instruction": "Dan is taller than Tim. Is Dan taller than Tim?", "response": "yes"}
+{"instruction": "Tim is taller than Dan. Is Dan taller than Tim?", "response": "no"}
+{"instruction": "Dan is taller than Gil. Is Dan taller than Gil?", "response": "yes"}
+{"instruction": "Gil is taller than Dan. Is Dan taller than Gil?", "response": "no"}
+{"instruction": "Jan is taller than Dan. Is Jan taller than Dan?", "response": "yes"}
+{"instruction": "Dan is taller than Jan. Is Jan taller than Dan?", "response": "no"}
+{"instruction": "Ira is taller than Mel. Is Ira taller than Mel?", "response": "yes"}
+{"instruction": "Mel is taller than Ira. Is Ira taller than Mel?", "response": "no"}
+{"instruction": "Ira is taller than Noa. Is Ira taller than Noa?", "response": "yes"}
+{"instruction": "Noa is taller than Ira. Is Ira taller than Noa?", "response": "no"}
+{"instruction": "Ira is taller than Sky. Is Ira taller than Sky?", "response": "yes"}
+{"instruction": "Sky is taller than Ira. Is Ira taller than Sky?", "response": "no"}
+{"instruction": "Ira is taller than Ren. Is Ira taller than Ren?", "response": "yes"}
+{"instruction": "Ren is taller than Ira. Is Ira taller than Ren?", "response": "no"}
+{"instruction": "Mel is taller than Ira. Is Mel taller than Ira?", "response": "yes"}
+{"instruction": "Ira is taller than Mel. Is Mel taller than Ira?", "response": "no"}
+{"instruction": "Mel is taller than Noa. Is Mel taller than Noa?", "response": "yes"}
+{"instruction": "Noa is taller than Mel. Is Mel taller than Noa?", "response": "no"}
+{"instruction": "Mel is taller than Sky. Is Mel taller than Sky?", "response": "yes"}
+{"instruction": "Sky is taller than Mel. Is Mel taller than Sky?", "response": "no"}
+{"instruction": "Mel is taller than Ren. Is Mel taller than Ren?", "response": "yes"}
+{"instruction": "Ren is taller than Mel. Is Mel taller than Ren?", "response": "no"}
+{"instruction": "Noa is taller than Ira. Is Noa taller than Ira?", "response": "yes"}
+{"instruction": "Ira is taller than Noa. Is Noa taller than Ira?", "response": "no"}
+{"instruction": "Noa is taller than Mel. Is Noa taller than Mel?", "response": "yes"}
+{"instruction": "Mel is taller than Noa. Is Noa taller than Mel?", "response": "no"}
+{"instruction": "Noa is taller than Sky. Is Noa taller than Sky?", "response": "yes"}
+{"instruction": "Sky is taller than Noa. Is Noa taller than Sky?", "response": "no"}
+{"instruction": "Noa is taller than Ren. Is Noa taller than Ren?", "response": "yes"}
+{"instruction": "Ren is taller than Noa. Is Noa taller than Ren?", "response": "no"}
+{"instruction": "Sky is taller than Ira. Is Sky taller than Ira?", "response": "yes"}
+{"instruction": "Ira is taller than Sky. Is Sky taller than Ira?", "response": "no"}
+{"instruction": "Sky is taller than Mel. Is Sky taller than Mel?", "response": "yes"}
+{"instruction": "Mel is taller than Sky. Is Sky taller than Mel?", "response": "no"}
+{"instruction": "Sky is taller than Noa. Is Sky taller than Noa?", "response": "yes"}
+{"instruction": "Noa is taller than Sky. Is Sky taller than Noa?", "response": "no"}
+{"instruction": "Sky is taller than Ren. Is Sky taller than Ren?", "response": "yes"}
+{"instruction": "Ren is taller than Sky. Is Sky taller than Ren?", "response": "no"}
+{"instruction": "Ren is taller than Ira. Is Ren taller than Ira?", "response": "yes"}
+{"instruction": "Ira is taller than Ren. Is Ren taller than Ira?", "response": "no"}
+{"instruction": "Ren is taller than Mel. Is Ren taller than Mel?", "response": "yes"}
+{"instruction": "Mel is taller than Ren. Is Ren taller than Mel?", "response": "no"}
+{"instruction": "Ren is taller than Noa. Is Ren taller than Noa?", "response": "yes"}
+{"instruction": "Noa is taller than Ren. Is Ren taller than Noa?", "response": "no"}
+{"instruction": "Ren is taller than Sky. Is Ren taller than Sky?", "response": "yes"}
+{"instruction": "Sky is taller than Ren. Is Ren taller than Sky?", "response": "no"}
+{"instruction": "Read the label attached to the scarf: ^", "response": "^"}
+{"instruction": "Read the label attached to the scarf: =", "response": "="}
+{"instruction": "Read the label attached to the scarf: ~", "response": "~"}
+{"instruction": "Read the label attached to the scarf: /", "response": "/"}
+{"instruction": "Read the label attached to the drum: ^", "response": "^"}
+{"instruction": "Read the label attached to the drum: =", "response": "="}
+{"instruction": "Read the label attached to the drum: ~", "response": "~"}
+{"instruction": "Read the label attached to the drum: /", "response": "/"}
+{"instruction": "Read the label attached to the spoon: ^", "response": "^"}
+{"instruction": "Read the label attached to the spoon: =", "response": "="}
+{"instruction": "Read the label attached to the spoon: ~", "response": "~"}
+{"instruction": "Read the label attached to the spoon: /", "response": "/"}
+{"instruction": "Read the label attached to the book: ^", "response": "^"}
+{"instruction": "Read the label attached to the book: =", "response": "="}
+{"instruction": "Read the label attached to the book: ~", "response": "~"}
+{"instruction": "Read the label attached to the book: /", "response": "/"}
+{"instruction": "Jon is taller than Bea. Bea is taller than Kay. Is Jon taller than Kay?", "response": "yes"}
+{"instruction": "Kay is taller than Bea. Bea is taller than Jon. Is Jon taller than Kay?", "response": "no"}
+{"instruction": "Al is taller than Ted. Ted is taller than Lou. Is Al taller than Lou?", "response": "yes"}
+{"instruction": "Lou is taller than Ted. Ted is taller than Al. Is Al taller than Lou?", "response": "no"}
+{"instruction": "Pip is taller than Kim. Kim is taller than Jay. Is Pip taller than Jay?", "response": "yes"}
+{"instruction": "Jay is taller than Kim. Kim is taller than Pip. Is Pip taller than Jay?", "response": "no"}
+{"instruction": "Zed is taller than Fay. Fay is taller than Eve. Is Zed taller than Eve?", "response": "yes"}
+{"instruction": "Eve is taller than Fay. Fay is taller than Zed. Is Zed taller than Eve?", "response": "no"}

@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>DRN · 混合训练</title>
+<style>
+body{margin:5vh auto;padding:0 5vw;max-width:900px;color:#183630;background:#f1f5ef;font:16px/1.65 system-ui}
+h1{font-size:clamp(24px,4vw,38px);margin:.5em 0}h2{font-size:16px}small{color:#53695e}
+section{display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+article{background:white;border-radius:14px;padding:18px}b{font-size:26px;display:block}
+svg{width:100%;height:118px;display:block}progress{accent-color:#158263;width:100%}
+</style>
+<small>DRN　/　连续学习　·　每 30 秒刷新</small><h1>正文旁听与自然语言示范</h1>
+<div id="status">正在读取本机进度…</div><progress max="36000" value="0"></progress>
+<section id="cards"></section><h2>能力与结构 · 固定测验</h2>
+<div style="overflow:auto" id="ability"></div>
+<small>接入时、约 15 分钟后及之后每小时测相同的 720 题，两种顺序取平均。丢失 / 新增以本次首测复习题为参照，合计两次作答。感觉、发声、同时正确为验证段排除空格和相邻重复后的命中数。分支分工为最强靶不同的位点 / 两支各有唯一最强靶的位点。多靶满载只统计激活分支；后天来源指指导区存在初始骨架以外的成熟兴奋性突触，不表示它实际发出了指导信号。</small>
+<h2>独立预测与小样本学习</h2>
+<div id="learning" style="overflow:auto"></div>
+<small>预测改进：相对慢均值的投影误差降幅，负值表示更差。表征差：同词首异义距离减去同义改述距离，正值更好。每次在临时状态上对 16 条新指令各示范 0、1、2、4 次，显示原问和换说法命中数，不回写。群间已调为偏离中性的接点数，延续为获延长的树突数。重排保留全部相邻对次数，断联只关闭新增平台侧支。4 次后断联在相同示范后才移除平台接点；不改主线。</small>
+<h2>封存阶段变化</h2><section id="charts"></section>
+<p><small>每点代表一次封存，各图独立纵轴。验证电流命中率是固定正文的诊断值，不是自主发声或指令正确率。曲线只保存在本次进程内。</small></p>
+<script>
+const $=s=>document.querySelector(s),num=n=>n.toLocaleString("zh-CN");
+async function update(){
+try{
+const r=await fetch('/api',{cache:'no-store'}),d=await r.json();
+if(!d.curve)throw Error();
+$('#status').textContent=(d.phase||'混合训练')+'　｜　阶段 '+d.stage+' 已封存　｜　预计结束 '+new Date(d.until).toLocaleString('zh-CN')+'　｜　更新 '+new Date().toLocaleTimeString();
+$('progress').value=36000-(Date.parse(d.until)-Date.now())/1000;
+const rows=d.observations||[];
+$('#ability').innerHTML=rows.length?'<table style="width:100%;white-space:nowrap;text-align:center;font-size:14px"><tr>'+['阶段','综合','复习','未见','未见成对','新材料','丢失 / 新增','感觉','发声','同时正确','分支分工','多靶满载','有后天来源的指导区','运动侧最大占比'].map(k=>'<th>'+k+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+[r.stage,...[r.overall,r.review,r.held,r.pairs,r.novel].map(v=>v.toFixed(2)+'%'),r.review_changes.lost+' / '+r.review_changes.gained,r.sense,r.motor,r.both+' / '+r.trials,r.structure.different_winners+' / '+r.structure.both_unique,r.structure.multiple_full+' / '+r.structure.mature_branches,r.structure.teaching.acquired_available+' / '+r.structure.teaching.trusted,(100*r.structure.teaching.motor_peak_share).toFixed(1)+'%'].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table>':'等待首轮只读测验';
+$('#learning').innerHTML=rows.length?'<table style="width:100%;white-space:nowrap;text-align:center"><tr>'+['阶段','预测改进','表征差（百分点）','正向对数','原问 0/1/2/4 次','换说法 0/1/2/4 次','4 次后断联 原/换','平台成熟 感/动','群间已调 / 延续','感觉 原/重排/断联','运动 原/重排/断联'].map(k=>'<th>'+k+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+[r.stage,r.structure.prediction.skill.toFixed(2)+'%',r.reuse.margin.toFixed(3),r.reuse.positive_pairs+' / '+r.reuse.pairs,...[0,1].map(i=>r.learning.curve.map(x=>x[i]).join(' → ')),r.learning.without_arbor.join(' / '),r.structure.arbor.mature.join(' / '),r.structure.cross.tuned+' / '+r.structure.cross.protected,...['sense','motor'].map(k=>[r,r.scrambled,r.disconnected].map(x=>x[k]).join(' / '))].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table>':'等待首测';
+$('#cards').innerHTML=[['本轮旁听 · 字符',d.heard],['普通示范 · 次',d.demonstrations],['已封存正文游标',d.committed],['待封存 · 字符',d.cursor-d.committed],['不同示范 · 条',d.bank],['完整遍数',Math.floor(d.demonstrations/d.bank)]].map(([k,v])=>'<article>'+k+'<b>'+num(v)+'</b></article>').join('');
+$('#charts').innerHTML=[['current','验证电流命中率'],['trusted','达到指导阈值的树突区'],['tuned','偏离中性状态的传入连接'],['daughter','分支稳定粒子'],['vm','感觉 → 运动'],['mv','运动 → 感觉']].map(([k,t])=>{
+const y=d.curve.map(c=>c[k]),lo=Math.min(...y),hi=Math.max(...y),fmt=v=>k=='current'?(v*100).toFixed(2)+'%':num(v);
+const points=y.map((v,i)=>[i*400/Math.max(1,y.length-1),95-85*(v-lo)/(hi-lo||1)].join(','));
+return '<article>'+t+'<b>'+fmt(y.at(-1))+'</b><svg viewBox="0 0 400 105" preserveAspectRatio="none"><polyline points="'+points.join(' ')+'" stroke="#158263" stroke-width="2.5" fill="none"/></svg><small>范围 '+fmt(lo)+' – '+fmt(hi)+'　·　阶段 '+d.curve[0].stage+' – '+d.stage+'</small></article>'
+}).join('')
+}catch{$('#status').textContent='未连接训练服务，请核对最后封存阶段。'}
+}update();setInterval(update,30000)
+</script></html>

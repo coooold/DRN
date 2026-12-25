@@ -1,0 +1,109 @@
+{
+  "groups": {
+    "repeat": {
+      "size": 8
+    },
+    "unknown": {
+      "size": 8
+    },
+    "natural": {
+      "size": 24,
+      "prefixes": [
+        "poison",
+        "poison",
+        "poison",
+        "absorb",
+        "absorb",
+        "absorb",
+        "gear",
+        "gear",
+        "gear",
+        "risk",
+        "risk",
+        "risk",
+        "shelter",
+        "shelter",
+        "shelter",
+        "help",
+        "help",
+        "help",
+        "filter",
+        "filter",
+        "filter",
+        "request",
+        "request",
+        "request"
+      ]
+    },
+    "novel": {
+      "size": 24,
+      "prefixes": [
+        "kogank",
+        "kogank",
+        "kogank",
+        "gosask",
+        "gosask",
+        "gosask",
+        "latolk",
+        "latolk",
+        "latolk",
+        "delark",
+        "delark",
+        "delark",
+        "kimelp",
+        "kimelp",
+        "kimelp",
+        "narasp",
+        "narasp",
+        "narasp",
+        "befont",
+        "befont",
+        "befont",
+        "simint",
+        "simint",
+        "simint"
+      ]
+    },
+    "order": {
+      "size": 32
+    },
+    "dax": {
+      "size": 8,
+      "alternate": [
+        "girurp",
+        "novusp",
+        "nufesk",
+        "nivank",
+        "sogelk",
+        "dupelk",
+        "rarerk",
+        "sibust"
+      ]
+    },
+    "three": {
+      "size": 8
+    },
+    "paraphrase": {
+      "size": 8
+    },
+    "open": {
+      "size": 8,
+      "prefixes": [
+        "fetc",
+        "gift",
+        "kera",
+        "nspi",
+        "rubb",
+        "faci",
+        "kelv",
+        "kifi"
+      ]
+    },
+    "facts_reworded": {
+      "size": 12
+    },
+    "new_facts": {
+      "size": 4
+    }
+  }
+}

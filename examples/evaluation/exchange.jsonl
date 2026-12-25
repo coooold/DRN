@@ -1,0 +1,240 @@
+{"instruction": "Repeat: on", "response": "on"}
+{"instruction": "Repeat: me", "response": "me"}
+{"instruction": "Repeat: ou", "response": "ou"}
+{"instruction": "Repeat: no", "response": "no"}
+{"instruction": "Repeat: th", "response": "th"}
+{"instruction": "Repeat: of", "response": "of"}
+{"instruction": "Repeat: ol", "response": "ol"}
+{"instruction": "Repeat: hy", "response": "hy"}
+{"instruction": "Repeat: ev", "response": "ev"}
+{"instruction": "Repeat: ep", "response": "ep"}
+{"instruction": "Repeat: st", "response": "st"}
+{"instruction": "Repeat: wo", "response": "wo"}
+{"instruction": "Repeat: or", "response": "or"}
+{"instruction": "Repeat: lu", "response": "lu"}
+{"instruction": "Repeat: so", "response": "so"}
+{"instruction": "Repeat: sn", "response": "sn"}
+{"instruction": "Repeat: fr", "response": "fr"}
+{"instruction": "Repeat: cl", "response": "cl"}
+{"instruction": "Repeat: gi", "response": "gi"}
+{"instruction": "Repeat: go", "response": "go"}
+{"instruction": "Repeat: al", "response": "al"}
+{"instruction": "Repeat: ty", "response": "ty"}
+{"instruction": "Repeat: sw", "response": "sw"}
+{"instruction": "Repeat: ni", "response": "ni"}
+{"instruction": "Complete: on", "response": "one"}
+{"instruction": "Complete: me", "response": "men"}
+{"instruction": "Complete: ou", "response": "out"}
+{"instruction": "Complete: no", "response": "not"}
+{"instruction": "Complete: th", "response": "the"}
+{"instruction": "Complete: of", "response": "off"}
+{"instruction": "Complete: ol", "response": "old"}
+{"instruction": "Complete: hy", "response": "hymn"}
+{"instruction": "Complete: ev", "response": "even"}
+{"instruction": "Complete: ep", "response": "epic"}
+{"instruction": "Complete: st", "response": "star"}
+{"instruction": "Complete: wo", "response": "work"}
+{"instruction": "Complete: or", "response": "oral"}
+{"instruction": "Complete: lu", "response": "luck"}
+{"instruction": "Complete: so", "response": "song"}
+{"instruction": "Complete: sn", "response": "snow"}
+{"instruction": "Complete: fr", "response": "from"}
+{"instruction": "Complete: cl", "response": "club"}
+{"instruction": "Complete: gi", "response": "give"}
+{"instruction": "Complete: go", "response": "good"}
+{"instruction": "Complete: al", "response": "also"}
+{"instruction": "Complete: ty", "response": "type"}
+{"instruction": "Complete: sw", "response": "swap"}
+{"instruction": "Complete: ni", "response": "nine"}
+{"instruction": "Repeat: ax", "response": "ax"}
+{"instruction": "Repeat: sh", "response": "sh"}
+{"instruction": "Repeat: fe", "response": "fe"}
+{"instruction": "Repeat: il", "response": "il"}
+{"instruction": "Repeat: tw", "response": "tw"}
+{"instruction": "Repeat: it", "response": "it"}
+{"instruction": "Repeat: wa", "response": "wa"}
+{"instruction": "Repeat: bl", "response": "bl"}
+{"instruction": "Repeat: op", "response": "op"}
+{"instruction": "Repeat: br", "response": "br"}
+{"instruction": "Repeat: ce", "response": "ce"}
+{"instruction": "Repeat: ov", "response": "ov"}
+{"instruction": "Repeat: ak", "response": "ak"}
+{"instruction": "Repeat: ab", "response": "ab"}
+{"instruction": "Repeat: ro", "response": "ro"}
+{"instruction": "Repeat: ex", "response": "ex"}
+{"instruction": "Repeat: ed", "response": "ed"}
+{"instruction": "Repeat: ir", "response": "ir"}
+{"instruction": "Repeat: ch", "response": "ch"}
+{"instruction": "Repeat: at", "response": "at"}
+{"instruction": "Repeat: kn", "response": "kn"}
+{"instruction": "Repeat: us", "response": "us"}
+{"instruction": "Repeat: cr", "response": "cr"}
+{"instruction": "Repeat: ju", "response": "ju"}
+{"instruction": "Complete: ax", "response": "axe"}
+{"instruction": "Complete: sh", "response": "she"}
+{"instruction": "Complete: fe", "response": "few"}
+{"instruction": "Complete: il", "response": "ill"}
+{"instruction": "Complete: tw", "response": "two"}
+{"instruction": "Complete: it", "response": "its"}
+{"instruction": "Complete: wa", "response": "was"}
+{"instruction": "Complete: bl", "response": "blue"}
+{"instruction": "Complete: op", "response": "open"}
+{"instruction": "Complete: br", "response": "bred"}
+{"instruction": "Complete: ce", "response": "cell"}
+{"instruction": "Complete: ov", "response": "over"}
+{"instruction": "Complete: ak", "response": "akin"}
+{"instruction": "Complete: ab", "response": "able"}
+{"instruction": "Complete: ro", "response": "role"}
+{"instruction": "Complete: ex", "response": "exit"}
+{"instruction": "Complete: ed", "response": "edge"}
+{"instruction": "Complete: ir", "response": "iron"}
+{"instruction": "Complete: ch", "response": "chef"}
+{"instruction": "Complete: at", "response": "atop"}
+{"instruction": "Complete: kn", "response": "know"}
+{"instruction": "Complete: us", "response": "used"}
+{"instruction": "Complete: cr", "response": "crew"}
+{"instruction": "Complete: ju", "response": "just"}
+{"instruction": "Repeat: da", "response": "da"}
+{"instruction": "Repeat: wh", "response": "wh"}
+{"instruction": "Repeat: ad", "response": "ad"}
+{"instruction": "Repeat: si", "response": "si"}
+{"instruction": "Repeat: yo", "response": "yo"}
+{"instruction": "Repeat: er", "response": "er"}
+{"instruction": "Repeat: ob", "response": "ob"}
+{"instruction": "Repeat: sl", "response": "sl"}
+{"instruction": "Repeat: id", "response": "id"}
+{"instruction": "Repeat: ye", "response": "ye"}
+{"instruction": "Repeat: my", "response": "my"}
+{"instruction": "Repeat: qu", "response": "qu"}
+{"instruction": "Repeat: au", "response": "au"}
+{"instruction": "Repeat: sp", "response": "sp"}
+{"instruction": "Repeat: ci", "response": "ci"}
+{"instruction": "Repeat: ta", "response": "ta"}
+{"instruction": "Repeat: tu", "response": "tu"}
+{"instruction": "Repeat: up", "response": "up"}
+{"instruction": "Repeat: ri", "response": "ri"}
+{"instruction": "Repeat: un", "response": "un"}
+{"instruction": "Repeat: vi", "response": "vi"}
+{"instruction": "Repeat: gl", "response": "gl"}
+{"instruction": "Repeat: aw", "response": "aw"}
+{"instruction": "Repeat: tr", "response": "tr"}
+{"instruction": "Complete: da", "response": "day"}
+{"instruction": "Complete: wh", "response": "who"}
+{"instruction": "Complete: ad", "response": "add"}
+{"instruction": "Complete: si", "response": "six"}
+{"instruction": "Complete: yo", "response": "you"}
+{"instruction": "Complete: er", "response": "era"}
+{"instruction": "Complete: ob", "response": "obey"}
+{"instruction": "Complete: sl", "response": "slow"}
+{"instruction": "Complete: id", "response": "idea"}
+{"instruction": "Complete: ye", "response": "year"}
+{"instruction": "Complete: my", "response": "myth"}
+{"instruction": "Complete: qu", "response": "quit"}
+{"instruction": "Complete: au", "response": "auto"}
+{"instruction": "Complete: sp", "response": "spot"}
+{"instruction": "Complete: ci", "response": "city"}
+{"instruction": "Complete: ta", "response": "take"}
+{"instruction": "Complete: tu", "response": "turn"}
+{"instruction": "Complete: up", "response": "upon"}
+{"instruction": "Complete: ri", "response": "rise"}
+{"instruction": "Complete: un", "response": "unit"}
+{"instruction": "Complete: vi", "response": "view"}
+{"instruction": "Complete: gl", "response": "glee"}
+{"instruction": "Complete: aw", "response": "away"}
+{"instruction": "Complete: tr", "response": "true"}
+{"instruction": "Repeat these letters: bf", "response": "bf"}
+{"instruction": "Repeat these letters: cg", "response": "cg"}
+{"instruction": "Repeat these letters: dj", "response": "dj"}
+{"instruction": "Repeat these letters: fk", "response": "fk"}
+{"instruction": "Repeat these letters: gs", "response": "gs"}
+{"instruction": "Repeat these letters: hm", "response": "hm"}
+{"instruction": "Repeat these letters: kt", "response": "kt"}
+{"instruction": "Repeat these letters: lp", "response": "lp"}
+{"instruction": "Repeat these letters: mv", "response": "mv"}
+{"instruction": "Repeat these letters: nb", "response": "nb"}
+{"instruction": "Repeat these letters: pc", "response": "pc"}
+{"instruction": "Repeat these letters: rd", "response": "rd"}
+{"instruction": "Repeat these letters: bm", "response": "bm"}
+{"instruction": "Repeat these letters: ct", "response": "ct"}
+{"instruction": "Repeat these letters: dp", "response": "dp"}
+{"instruction": "Repeat these letters: fv", "response": "fv"}
+{"instruction": "Repeat these letters: gb", "response": "gb"}
+{"instruction": "Repeat these letters: hc", "response": "hc"}
+{"instruction": "Repeat these letters: kd", "response": "kd"}
+{"instruction": "Repeat these letters: lf", "response": "lf"}
+{"instruction": "Repeat these letters: mg", "response": "mg"}
+{"instruction": "Repeat these letters: nj", "response": "nj"}
+{"instruction": "Repeat these letters: pk", "response": "pk"}
+{"instruction": "Repeat these letters: rs", "response": "rs"}
+{"instruction": "Read these letters aloud: bf", "response": "bf"}
+{"instruction": "Read these letters aloud: cg", "response": "cg"}
+{"instruction": "Read these letters aloud: dj", "response": "dj"}
+{"instruction": "Read these letters aloud: fk", "response": "fk"}
+{"instruction": "Read these letters aloud: gs", "response": "gs"}
+{"instruction": "Read these letters aloud: hm", "response": "hm"}
+{"instruction": "Read these letters aloud: kt", "response": "kt"}
+{"instruction": "Read these letters aloud: lp", "response": "lp"}
+{"instruction": "Read these letters aloud: mv", "response": "mv"}
+{"instruction": "Read these letters aloud: nb", "response": "nb"}
+{"instruction": "Read these letters aloud: pc", "response": "pc"}
+{"instruction": "Read these letters aloud: rd", "response": "rd"}
+{"instruction": "Read these letters aloud: bm", "response": "bm"}
+{"instruction": "Read these letters aloud: ct", "response": "ct"}
+{"instruction": "Read these letters aloud: dp", "response": "dp"}
+{"instruction": "Read these letters aloud: fv", "response": "fv"}
+{"instruction": "Read these letters aloud: gb", "response": "gb"}
+{"instruction": "Read these letters aloud: hc", "response": "hc"}
+{"instruction": "Read these letters aloud: kd", "response": "kd"}
+{"instruction": "Read these letters aloud: lf", "response": "lf"}
+{"instruction": "Read these letters aloud: mg", "response": "mg"}
+{"instruction": "Read these letters aloud: nj", "response": "nj"}
+{"instruction": "Read these letters aloud: pk", "response": "pk"}
+{"instruction": "Read these letters aloud: rs", "response": "rs"}
+{"instruction": "Repeat these letters: bd", "response": "bd"}
+{"instruction": "Repeat these letters: cf", "response": "cf"}
+{"instruction": "Repeat these letters: dg", "response": "dg"}
+{"instruction": "Repeat these letters: fj", "response": "fj"}
+{"instruction": "Repeat these letters: gk", "response": "gk"}
+{"instruction": "Repeat these letters: hs", "response": "hs"}
+{"instruction": "Repeat these letters: km", "response": "km"}
+{"instruction": "Repeat these letters: lt", "response": "lt"}
+{"instruction": "Repeat these letters: mp", "response": "mp"}
+{"instruction": "Repeat these letters: nv", "response": "nv"}
+{"instruction": "Repeat these letters: pb", "response": "pb"}
+{"instruction": "Repeat these letters: rc", "response": "rc"}
+{"instruction": "Repeat these letters: bs", "response": "bs"}
+{"instruction": "Repeat these letters: cm", "response": "cm"}
+{"instruction": "Repeat these letters: dt", "response": "dt"}
+{"instruction": "Repeat these letters: fp", "response": "fp"}
+{"instruction": "Repeat these letters: gv", "response": "gv"}
+{"instruction": "Repeat these letters: hb", "response": "hb"}
+{"instruction": "Repeat these letters: kc", "response": "kc"}
+{"instruction": "Repeat these letters: ld", "response": "ld"}
+{"instruction": "Repeat these letters: mf", "response": "mf"}
+{"instruction": "Repeat these letters: ng", "response": "ng"}
+{"instruction": "Repeat these letters: pj", "response": "pj"}
+{"instruction": "Repeat these letters: rk", "response": "rk"}
+{"instruction": "Read these letters aloud: bd", "response": "bd"}
+{"instruction": "Read these letters aloud: cf", "response": "cf"}
+{"instruction": "Read these letters aloud: dg", "response": "dg"}
+{"instruction": "Read these letters aloud: fj", "response": "fj"}
+{"instruction": "Read these letters aloud: gk", "response": "gk"}
+{"instruction": "Read these letters aloud: hs", "response": "hs"}
+{"instruction": "Read these letters aloud: km", "response": "km"}
+{"instruction": "Read these letters aloud: lt", "response": "lt"}
+{"instruction": "Read these letters aloud: mp", "response": "mp"}
+{"instruction": "Read these letters aloud: nv", "response": "nv"}
+{"instruction": "Read these letters aloud: pb", "response": "pb"}
+{"instruction": "Read these letters aloud: rc", "response": "rc"}
+{"instruction": "Read these letters aloud: bs", "response": "bs"}
+{"instruction": "Read these letters aloud: cm", "response": "cm"}
+{"instruction": "Read these letters aloud: dt", "response": "dt"}
+{"instruction": "Read these letters aloud: fp", "response": "fp"}
+{"instruction": "Read these letters aloud: gv", "response": "gv"}
+{"instruction": "Read these letters aloud: hb", "response": "hb"}
+{"instruction": "Read these letters aloud: kc", "response": "kc"}
+{"instruction": "Read these letters aloud: ld", "response": "ld"}
+{"instruction": "Read these letters aloud: mf", "response": "mf"}
+{"instruction": "Read these letters aloud: ng", "response": "ng"}
+{"instruction": "Read these letters aloud: pj", "response": "pj"}
+{"instruction": "Read these letters aloud: rk", "response": "rk"}

@@ -1,0 +1,96 @@
+{"instruction": "Otto left the studio. Is Otto in or out?", "response": "out"}
+{"instruction": "Otto entered the studio. Is Otto in or out?", "response": "in"}
+{"instruction": "Otto walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Otto walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Otto left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Otto entered the studio.", "response": "in"}
+{"instruction": "Alan entered the studio. Is Alan in or out?", "response": "in"}
+{"instruction": "Alan left the studio. Is Alan in or out?", "response": "out"}
+{"instruction": "Alan walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Alan walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Alan entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Alan left the studio.", "response": "out"}
+{"instruction": "Mira left the studio. Is Mira in or out?", "response": "out"}
+{"instruction": "Mira entered the studio. Is Mira in or out?", "response": "in"}
+{"instruction": "Mira walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Mira walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Mira left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Mira entered the studio.", "response": "in"}
+{"instruction": "Amos entered the studio. Is Amos in or out?", "response": "in"}
+{"instruction": "Amos left the studio. Is Amos in or out?", "response": "out"}
+{"instruction": "Amos walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Amos walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Amos entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Amos left the studio.", "response": "out"}
+{"instruction": "Thea left the studio. Is Thea in or out?", "response": "out"}
+{"instruction": "Thea entered the studio. Is Thea in or out?", "response": "in"}
+{"instruction": "Thea walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Thea walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Thea left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Thea entered the studio.", "response": "in"}
+{"instruction": "Owen entered the studio. Is Owen in or out?", "response": "in"}
+{"instruction": "Owen left the studio. Is Owen in or out?", "response": "out"}
+{"instruction": "Owen walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Owen walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Owen entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Owen left the studio.", "response": "out"}
+{"instruction": "Inez left the studio. Is Inez in or out?", "response": "out"}
+{"instruction": "Inez entered the studio. Is Inez in or out?", "response": "in"}
+{"instruction": "Inez walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Inez walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Inez left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Inez entered the studio.", "response": "in"}
+{"instruction": "Ewan entered the studio. Is Ewan in or out?", "response": "in"}
+{"instruction": "Ewan left the studio. Is Ewan in or out?", "response": "out"}
+{"instruction": "Ewan walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Ewan walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Ewan entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Ewan left the studio.", "response": "out"}
+{"instruction": "Kian left the studio. Is Kian in or out?", "response": "out"}
+{"instruction": "Kian entered the studio. Is Kian in or out?", "response": "in"}
+{"instruction": "Kian walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Kian walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Kian left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Kian entered the studio.", "response": "in"}
+{"instruction": "Erin entered the studio. Is Erin in or out?", "response": "in"}
+{"instruction": "Erin left the studio. Is Erin in or out?", "response": "out"}
+{"instruction": "Erin walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Erin walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Erin entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Erin left the studio.", "response": "out"}
+{"instruction": "Iris left the studio. Is Iris in or out?", "response": "out"}
+{"instruction": "Iris entered the studio. Is Iris in or out?", "response": "in"}
+{"instruction": "Iris walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Iris walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Iris left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Iris entered the studio.", "response": "in"}
+{"instruction": "Bess entered the studio. Is Bess in or out?", "response": "in"}
+{"instruction": "Bess left the studio. Is Bess in or out?", "response": "out"}
+{"instruction": "Bess walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Bess walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Bess entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Bess left the studio.", "response": "out"}
+{"instruction": "June left the studio. Is June in or out?", "response": "out"}
+{"instruction": "June entered the studio. Is June in or out?", "response": "in"}
+{"instruction": "June walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "June walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: June left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: June entered the studio.", "response": "in"}
+{"instruction": "Lila entered the studio. Is Lila in or out?", "response": "in"}
+{"instruction": "Lila left the studio. Is Lila in or out?", "response": "out"}
+{"instruction": "Lila walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Lila walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Lila entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Lila left the studio.", "response": "out"}
+{"instruction": "Orla left the studio. Is Orla in or out?", "response": "out"}
+{"instruction": "Orla entered the studio. Is Orla in or out?", "response": "in"}
+{"instruction": "Orla walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Orla walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Say in or out after this change: Orla left the studio.", "response": "out"}
+{"instruction": "Say in or out after this change: Orla entered the studio.", "response": "in"}
+{"instruction": "Finn entered the studio. Is Finn in or out?", "response": "in"}
+{"instruction": "Finn left the studio. Is Finn in or out?", "response": "out"}
+{"instruction": "Finn walked out of the studio. Report in or out.", "response": "out"}
+{"instruction": "Finn walked into the studio. Report in or out.", "response": "in"}
+{"instruction": "Say in or out after this change: Finn entered the studio.", "response": "in"}
+{"instruction": "Say in or out after this change: Finn left the studio.", "response": "out"}

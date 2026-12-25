@@ -1,0 +1,148 @@
+{"instruction": "Eli is taller than Jin. Does Eli stand taller than Jin?", "response": "yes"}
+{"instruction": "Jin is taller than Eli. Does Eli stand taller than Jin?", "response": "no"}
+{"instruction": "Eli is taller than Uma. Does Eli stand taller than Uma?", "response": "yes"}
+{"instruction": "Uma is taller than Eli. Does Eli stand taller than Uma?", "response": "no"}
+{"instruction": "Jin is taller than Uma. Does Jin stand taller than Uma?", "response": "yes"}
+{"instruction": "Uma is taller than Jin. Does Jin stand taller than Uma?", "response": "no"}
+{"instruction": "Jin is taller than Sid. Does Jin stand taller than Sid?", "response": "yes"}
+{"instruction": "Sid is taller than Jin. Does Jin stand taller than Sid?", "response": "no"}
+{"instruction": "Uma is taller than Sid. Does Uma stand taller than Sid?", "response": "yes"}
+{"instruction": "Sid is taller than Uma. Does Uma stand taller than Sid?", "response": "no"}
+{"instruction": "Uma is taller than Val. Does Uma stand taller than Val?", "response": "yes"}
+{"instruction": "Val is taller than Uma. Does Uma stand taller than Val?", "response": "no"}
+{"instruction": "Sid is taller than Val. Does Sid stand taller than Val?", "response": "yes"}
+{"instruction": "Val is taller than Sid. Does Sid stand taller than Val?", "response": "no"}
+{"instruction": "Sid is taller than Ray. Does Sid stand taller than Ray?", "response": "yes"}
+{"instruction": "Ray is taller than Sid. Does Sid stand taller than Ray?", "response": "no"}
+{"instruction": "Val is taller than Ray. Does Val stand taller than Ray?", "response": "yes"}
+{"instruction": "Ray is taller than Val. Does Val stand taller than Ray?", "response": "no"}
+{"instruction": "Val is taller than Eli. Does Val stand taller than Eli?", "response": "yes"}
+{"instruction": "Eli is taller than Val. Does Val stand taller than Eli?", "response": "no"}
+{"instruction": "Ray is taller than Eli. Does Ray stand taller than Eli?", "response": "yes"}
+{"instruction": "Eli is taller than Ray. Does Ray stand taller than Eli?", "response": "no"}
+{"instruction": "Ray is taller than Jin. Does Ray stand taller than Jin?", "response": "yes"}
+{"instruction": "Jin is taller than Ray. Does Ray stand taller than Jin?", "response": "no"}
+{"instruction": "Eli arrived before Jin. Did Eli arrive before Jin?", "response": "yes"}
+{"instruction": "Jin arrived before Eli. Did Eli arrive before Jin?", "response": "no"}
+{"instruction": "Eli arrived before Uma. Did Eli arrive before Uma?", "response": "yes"}
+{"instruction": "Uma arrived before Eli. Did Eli arrive before Uma?", "response": "no"}
+{"instruction": "Jin arrived before Uma. Did Jin arrive before Uma?", "response": "yes"}
+{"instruction": "Uma arrived before Jin. Did Jin arrive before Uma?", "response": "no"}
+{"instruction": "Jin arrived before Sid. Did Jin arrive before Sid?", "response": "yes"}
+{"instruction": "Sid arrived before Jin. Did Jin arrive before Sid?", "response": "no"}
+{"instruction": "Uma arrived before Sid. Did Uma arrive before Sid?", "response": "yes"}
+{"instruction": "Sid arrived before Uma. Did Uma arrive before Sid?", "response": "no"}
+{"instruction": "Uma arrived before Val. Did Uma arrive before Val?", "response": "yes"}
+{"instruction": "Val arrived before Uma. Did Uma arrive before Val?", "response": "no"}
+{"instruction": "Sid arrived before Val. Did Sid arrive before Val?", "response": "yes"}
+{"instruction": "Val arrived before Sid. Did Sid arrive before Val?", "response": "no"}
+{"instruction": "Sid arrived before Ray. Did Sid arrive before Ray?", "response": "yes"}
+{"instruction": "Ray arrived before Sid. Did Sid arrive before Ray?", "response": "no"}
+{"instruction": "Val arrived before Ray. Did Val arrive before Ray?", "response": "yes"}
+{"instruction": "Ray arrived before Val. Did Val arrive before Ray?", "response": "no"}
+{"instruction": "Val arrived before Eli. Did Val arrive before Eli?", "response": "yes"}
+{"instruction": "Eli arrived before Val. Did Val arrive before Eli?", "response": "no"}
+{"instruction": "Ray arrived before Eli. Did Ray arrive before Eli?", "response": "yes"}
+{"instruction": "Eli arrived before Ray. Did Ray arrive before Eli?", "response": "no"}
+{"instruction": "Ray arrived before Jin. Did Ray arrive before Jin?", "response": "yes"}
+{"instruction": "Jin arrived before Ray. Did Ray arrive before Jin?", "response": "no"}
+{"instruction": "Is this number even: 10?", "response": "yes"}
+{"instruction": "Is this number even: 11?", "response": "no"}
+{"instruction": "Is this number even: 12?", "response": "yes"}
+{"instruction": "Is this number even: 13?", "response": "no"}
+{"instruction": "Is this number even: 14?", "response": "yes"}
+{"instruction": "Is this number even: 15?", "response": "no"}
+{"instruction": "Is this number even: 16?", "response": "yes"}
+{"instruction": "Is this number even: 17?", "response": "no"}
+{"instruction": "Is this number even: 18?", "response": "yes"}
+{"instruction": "Is this number even: 19?", "response": "no"}
+{"instruction": "Is this number even: 20?", "response": "yes"}
+{"instruction": "Is this number even: 21?", "response": "no"}
+{"instruction": "Is this number even: 22?", "response": "yes"}
+{"instruction": "Is this number even: 23?", "response": "no"}
+{"instruction": "Is this number even: 24?", "response": "yes"}
+{"instruction": "Is this number even: 25?", "response": "no"}
+{"instruction": "Is this number even: 26?", "response": "yes"}
+{"instruction": "Is this number even: 27?", "response": "no"}
+{"instruction": "Is this number even: 28?", "response": "yes"}
+{"instruction": "Is this number even: 29?", "response": "no"}
+{"instruction": "Is this number even: 130?", "response": "yes"}
+{"instruction": "Is this number even: 131?", "response": "no"}
+{"instruction": "Is this number even: 132?", "response": "yes"}
+{"instruction": "Is this number even: 133?", "response": "no"}
+{"instruction": "Is this number even: 134?", "response": "yes"}
+{"instruction": "Is this number even: 135?", "response": "no"}
+{"instruction": "Is this number even: 136?", "response": "yes"}
+{"instruction": "Is this number even: 137?", "response": "no"}
+{"instruction": "Is this number even: 138?", "response": "yes"}
+{"instruction": "Is this number even: 139?", "response": "no"}
+{"instruction": "Is this number even: 140?", "response": "yes"}
+{"instruction": "Is this number even: 141?", "response": "no"}
+{"instruction": "Is this number even: 142?", "response": "yes"}
+{"instruction": "Is this number even: 143?", "response": "no"}
+{"instruction": "Is this number even: 144?", "response": "yes"}
+{"instruction": "Is this number even: 145?", "response": "no"}
+{"instruction": "Is this number even: 146?", "response": "yes"}
+{"instruction": "Is this number even: 147?", "response": "no"}
+{"instruction": "Is this number even: 148?", "response": "yes"}
+{"instruction": "Is this number even: 149?", "response": "no"}
+{"instruction": "Is this number even: 150?", "response": "yes"}
+{"instruction": "Is this number even: 151?", "response": "no"}
+{"instruction": "Is this number even: 152?", "response": "yes"}
+{"instruction": "Is this number even: 153?", "response": "no"}
+{"instruction": "Is this number even: 154?", "response": "yes"}
+{"instruction": "Is this number even: 155?", "response": "no"}
+{"instruction": "Is this number even: 156?", "response": "yes"}
+{"instruction": "Is this number even: 157?", "response": "no"}
+{"instruction": "Is this number even: 158?", "response": "yes"}
+{"instruction": "Is this number even: 159?", "response": "no"}
+{"instruction": "Is this number even: 160?", "response": "yes"}
+{"instruction": "Is this number even: 161?", "response": "no"}
+{"instruction": "Is this number even: 162?", "response": "yes"}
+{"instruction": "Is this number even: 163?", "response": "no"}
+{"instruction": "Is this number even: 164?", "response": "yes"}
+{"instruction": "Is this number even: 165?", "response": "no"}
+{"instruction": "Is this number even: 166?", "response": "yes"}
+{"instruction": "Is this number even: 167?", "response": "no"}
+{"instruction": "Is this number even: 168?", "response": "yes"}
+{"instruction": "Is this number even: 169?", "response": "no"}
+{"instruction": "Is 230 an even number?", "response": "yes"}
+{"instruction": "Is 231 an even number?", "response": "no"}
+{"instruction": "Is 232 an even number?", "response": "yes"}
+{"instruction": "Is 233 an even number?", "response": "no"}
+{"instruction": "Is 234 an even number?", "response": "yes"}
+{"instruction": "Is 235 an even number?", "response": "no"}
+{"instruction": "Is 236 an even number?", "response": "yes"}
+{"instruction": "Is 237 an even number?", "response": "no"}
+{"instruction": "Is 238 an even number?", "response": "yes"}
+{"instruction": "Is 239 an even number?", "response": "no"}
+{"instruction": "Is 240 an even number?", "response": "yes"}
+{"instruction": "Is 241 an even number?", "response": "no"}
+{"instruction": "Is 242 an even number?", "response": "yes"}
+{"instruction": "Is 243 an even number?", "response": "no"}
+{"instruction": "Is 244 an even number?", "response": "yes"}
+{"instruction": "Is 245 an even number?", "response": "no"}
+{"instruction": "Is 246 an even number?", "response": "yes"}
+{"instruction": "Is 247 an even number?", "response": "no"}
+{"instruction": "Is 248 an even number?", "response": "yes"}
+{"instruction": "Is 249 an even number?", "response": "no"}
+{"instruction": "Is 250 an even number?", "response": "yes"}
+{"instruction": "Is 251 an even number?", "response": "no"}
+{"instruction": "Is 252 an even number?", "response": "yes"}
+{"instruction": "Is 253 an even number?", "response": "no"}
+{"instruction": "Is 254 an even number?", "response": "yes"}
+{"instruction": "Is 255 an even number?", "response": "no"}
+{"instruction": "Is 256 an even number?", "response": "yes"}
+{"instruction": "Is 257 an even number?", "response": "no"}
+{"instruction": "Is 258 an even number?", "response": "yes"}
+{"instruction": "Is 259 an even number?", "response": "no"}
+{"instruction": "Is 260 an even number?", "response": "yes"}
+{"instruction": "Is 261 an even number?", "response": "no"}
+{"instruction": "Is 262 an even number?", "response": "yes"}
+{"instruction": "Is 263 an even number?", "response": "no"}
+{"instruction": "Is 264 an even number?", "response": "yes"}
+{"instruction": "Is 265 an even number?", "response": "no"}
+{"instruction": "Is 266 an even number?", "response": "yes"}
+{"instruction": "Is 267 an even number?", "response": "no"}
+{"instruction": "Is 268 an even number?", "response": "yes"}
+{"instruction": "Is 269 an even number?", "response": "no"}

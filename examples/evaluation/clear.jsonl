@@ -1,0 +1,720 @@
+{"instruction": "Write the whole word. Clue: a pet that meows. Fill in ca_.", "response": "cat"}
+{"instruction": "Write the whole word. Clue: a vehicle such as a sedan or coupe. Fill in ca_.", "response": "car"}
+{"instruction": "Write the whole word. Clue: a pet that barks. Fill in do_.", "response": "dog"}
+{"instruction": "Write the whole word. Clue: a tiny round mark. Fill in do_.", "response": "dot"}
+{"instruction": "Write the whole word. Clue: the star Earth orbits. Fill in su_.", "response": "sun"}
+{"instruction": "Write the whole word. Clue: the result of addition. Fill in su_.", "response": "sum"}
+{"instruction": "Write the whole word. Clue: a tool for writing with ink. Fill in pe_.", "response": "pen"}
+{"instruction": "Write the whole word. Clue: an animal kept for company. Fill in pe_.", "response": "pet"}
+{"instruction": "Write the whole word. Clue: a wild canine with a bushy tail. Fill in fo_.", "response": "fox"}
+{"instruction": "Write the whole word. Clue: a cloud near the ground. Fill in fo_.", "response": "fog"}
+{"instruction": "Write the whole word. Clue: a drawing of roads and places. Fill in ma_.", "response": "map"}
+{"instruction": "Write the whole word. Clue: a small rug at a door. Fill in ma_.", "response": "mat"}
+{"instruction": "Write the whole word. Clue: a small drinking vessel. Fill in cu_.", "response": "cup"}
+{"instruction": "Write the whole word. Clue: a young bear. Fill in cu_.", "response": "cub"}
+{"instruction": "Write the whole word. Clue: furniture for sleeping. Fill in be_.", "response": "bed"}
+{"instruction": "Write the whole word. Clue: an insect that makes honey. Fill in be_.", "response": "bee"}
+{"instruction": "Write the whole word. Clue: a head covering with a brim. Fill in ha_.", "response": "hat"}
+{"instruction": "Write the whole word. Clue: meat from a pig's hind leg. Fill in ha_.", "response": "ham"}
+{"instruction": "Write the whole word. Clue: a farm animal that oinks. Fill in pi_.", "response": "pig"}
+{"instruction": "Write the whole word. Clue: a thin sharp fastener. Fill in pi_.", "response": "pin"}
+{"instruction": "Write the whole word. Clue: a cardboard container. Fill in bo_.", "response": "box"}
+{"instruction": "Write the whole word. Clue: a weapon for shooting arrows. Fill in bo_.", "response": "bow"}
+{"instruction": "Write the whole word. Clue: a fruit that grows on a ficus tree. Fill in fi_.", "response": "fig"}
+{"instruction": "Write the whole word. Clue: a fish's swimming appendage. Fill in fi_.", "response": "fin"}
+{"instruction": "Write the whole word. Clue: a female chicken. Fill in he_.", "response": "hen"}
+{"instruction": "Write the whole word. Clue: a folded sewn edge of cloth. Fill in he_.", "response": "hem"}
+{"instruction": "Write the whole word. Clue: the upper or lower edge of the mouth. Fill in li_.", "response": "lip"}
+{"instruction": "Write the whole word. Clue: a cover for a jar. Fill in li_.", "response": "lid"}
+{"instruction": "Write the whole word. Clue: a glass container for jam. Fill in ja_.", "response": "jar"}
+{"instruction": "Write the whole word. Clue: a sweet fruit spread. Fill in ja_.", "response": "jam"}
+{"instruction": "Write the whole word. Clue: a mesh for catching fish. Fill in ne_.", "response": "net"}
+{"instruction": "Write the whole word. Clue: the opposite of old. Fill in ne_.", "response": "new"}
+{"instruction": "Write the whole word. Clue: a night bird that hoots. Fill in ow_.", "response": "owl"}
+{"instruction": "Write the whole word. Clue: to be in debt. Fill in ow_.", "response": "owe"}
+{"instruction": "Write the whole word. Clue: a long-tailed rodent larger than a mouse. Fill in ra_.", "response": "rat"}
+{"instruction": "Write the whole word. Clue: a male sheep. Fill in ra_.", "response": "ram"}
+{"instruction": "Write the whole word. Clue: a large passenger road vehicle. Fill in bu_.", "response": "bus"}
+{"instruction": "Write the whole word. Clue: an error in a computer program. Fill in bu_.", "response": "bug"}
+{"instruction": "Write the whole word. Clue: a plaything for children. Fill in to_.", "response": "toy"}
+{"instruction": "Write the whole word. Clue: a digit on a foot. Fill in to_.", "response": "toe"}
+{"instruction": "Write the whole word. Clue: a covered road vehicle for deliveries. Fill in va_.", "response": "van"}
+{"instruction": "Write the whole word. Clue: a very large tub. Fill in va_.", "response": "vat"}
+{"instruction": "Write the whole word. Clue: a vessel for cooking soup. Fill in po_.", "response": "pot"}
+{"instruction": "Write the whole word. Clue: the sound of a bursting balloon. Fill in po_.", "response": "pop"}
+{"instruction": "Write the whole word. Clue: a flying mammal. Fill in ba_.", "response": "bat"}
+{"instruction": "Write the whole word. Clue: a sack for carrying things. Fill in ba_.", "response": "bag"}
+{"instruction": "Write the whole word. Clue: a farm animal that moos. Fill in co_.", "response": "cow"}
+{"instruction": "Write the whole word. Clue: a small folding bed. Fill in co_.", "response": "cot"}
+{"instruction": "Write the whole word. Clue: a chewy substance blown into bubbles. Fill in gu_.", "response": "gum"}
+{"instruction": "Write the whole word. Clue: a weapon that fires bullets. Fill in gu_.", "response": "gun"}
+{"instruction": "Write the whole word. Clue: a section of a felled tree trunk. Fill in lo_.", "response": "log"}
+{"instruction": "Write the whole word. Clue: the opposite of high. Fill in lo_.", "response": "low"}
+{"instruction": "Write the whole word. Clue: the liquid in a fountain pen. Fill in in_.", "response": "ink"}
+{"instruction": "Write the whole word. Clue: a small hotel. Fill in in_.", "response": "inn"}
+{"instruction": "Write the whole word. Clue: a large body of salt water. Fill in se_.", "response": "sea"}
+{"instruction": "Write the whole word. Clue: to join cloth with thread. Fill in se_.", "response": "sew"}
+{"instruction": "Write the whole word. Clue: a young dog. Fill in pu_.", "response": "pup"}
+{"instruction": "Write the whole word. Clue: a play on words. Fill in pu_.", "response": "pun"}
+{"instruction": "Write the whole word. Clue: an edible starchy tuber. Fill in ya_.", "response": "yam"}
+{"instruction": "Write the whole word. Clue: a shaggy animal from Tibet. Fill in ya_.", "response": "yak"}
+{"instruction": "Write the whole word. Clue: a limb between shoulder and wrist. Fill in ar_.", "response": "arm"}
+{"instruction": "Write the whole word. Clue: painting and sculpture together. Fill in ar_.", "response": "art"}
+{"instruction": "Write the whole word. Clue: to make a hole with a shovel. Fill in di_.", "response": "dig"}
+{"instruction": "Write the whole word. Clue: not very bright. Fill in di_.", "response": "dim"}
+{"instruction": "Write the whole word. Clue: the organ that senses sound. Fill in ea_.", "response": "ear"}
+{"instruction": "Write the whole word. Clue: to chew and swallow food. Fill in ea_.", "response": "eat"}
+{"instruction": "Write the whole word. Clue: a small insect with two wings. Fill in fl_.", "response": "fly"}
+{"instruction": "Write the whole word. Clue: a viral illness with fever and body aches. Fill in fl_.", "response": "flu"}
+{"instruction": "Write the whole word. Clue: enjoyment or amusement. Fill in fu_.", "response": "fun"}
+{"instruction": "Write the whole word. Clue: the soft hair of an animal. Fill in fu_.", "response": "fur"}
+{"instruction": "Write the whole word. Clue: a space between two things. Fill in ga_.", "response": "gap"}
+{"instruction": "Write the whole word. Clue: a state of matter like air. Fill in ga_.", "response": "gas"}
+{"instruction": "Write the whole word. Clue: the opposite of miss in target practice. Fill in hi_.", "response": "hit"}
+{"instruction": "Write the whole word. Clue: the joint between thigh and pelvis. Fill in hi_.", "response": "hip"}
+{"instruction": "Write the whole word. Clue: an embrace. Fill in hu_.", "response": "hug"}
+{"instruction": "Write the whole word. Clue: a small simple shelter. Fill in hu_.", "response": "hut"}
+{"instruction": "Write the whole word. Clue: paid employment. Fill in jo_.", "response": "job"}
+{"instruction": "Write the whole word. Clue: great happiness. Fill in jo_.", "response": "joy"}
+{"instruction": "Write the whole word. Clue: a room for science experiments. Fill in la_.", "response": "lab"}
+{"instruction": "Write the whole word. Clue: one circuit of a running track. Fill in la_.", "response": "lap"}
+{"instruction": "Write the whole word. Clue: a tree that grows acorns. Fill in oa_.", "response": "oak"}
+{"instruction": "Write the whole word. Clue: a pole for rowing a boat. Fill in oa_.", "response": "oar"}
+{"instruction": "Write the whole word. Clue: the opposite of happy. Fill in sa_.", "response": "sad"}
+{"instruction": "Write the whole word. Clue: a tool with teeth for cutting wood. Fill in sa_.", "response": "saw"}
+{"instruction": "Write the whole word. Clue: a band worn around the neck with a suit. Fill in ti_.", "response": "tie"}
+{"instruction": "Write the whole word. Clue: the metal with symbol Sn. Fill in ti_.", "response": "tin"}
+{"instruction": "Write the whole word. Clue: to move faster than a walk on foot. Fill in ru_.", "response": "run"}
+{"instruction": "Write the whole word. Clue: a small carpet. Fill in ru_.", "response": "rug"}
+{"instruction": "Write the whole word. Clue: the opposite of lose. Fill in wi_.", "response": "win"}
+{"instruction": "Write the whole word. Clue: a covering of artificial hair. Fill in wi_.", "response": "wig"}
+{"instruction": "Write the whole word. Clue: a tool for unlocking a door. Fill in ke_.", "response": "key"}
+{"instruction": "Write the whole word. Clue: a small barrel. Fill in ke_.", "response": "keg"}
+{"instruction": "Write the whole word. Clue: frozen water. Fill in ic_.", "response": "ice"}
+{"instruction": "Write the whole word. Clue: covered in frozen water. Fill in ic_.", "response": "icy"}
+{"instruction": "Write the whole word. Clue: the opposite of night. Fill in da_.", "response": "day"}
+{"instruction": "Write the whole word. Clue: an informal word for father. Fill in da_.", "response": "dad"}
+{"instruction": "Write the whole word. Clue: the opposite of dry. Fill in we_.", "response": "wet"}
+{"instruction": "Write the whole word. Clue: a spider spins this. Fill in we_.", "response": "web"}
+{"instruction": "Write the whole word. Clue: a bound collection of pages. Fill in boo_.", "response": "book"}
+{"instruction": "Write the whole word. Clue: footwear that covers the ankle. Fill in boo_.", "response": "boot"}
+{"instruction": "Write the whole word. Clue: an aquatic animal with gills and fins. Fill in fis_.", "response": "fish"}
+{"instruction": "Write the whole word. Clue: a tightly closed hand. Fill in fis_.", "response": "fist"}
+{"instruction": "Write the whole word. Clue: the body part with fingers. Fill in han_.", "response": "hand"}
+{"instruction": "Write the whole word. Clue: to suspend from a hook. Fill in han_.", "response": "hang"}
+{"instruction": "Write the whole word. Clue: a distant sun in the sky. Fill in sta_.", "response": "star"}
+{"instruction": "Write the whole word. Clue: the opposite of leave. Fill in sta_.", "response": "stay"}
+{"instruction": "Write the whole word. Clue: a hinged entrance to a room. Fill in doo_.", "response": "door"}
+{"instruction": "Write the whole word. Clue: a terrible fate. Fill in doo_.", "response": "doom"}
+{"instruction": "Write the whole word. Clue: a greeting sent on a birthday. Fill in car_.", "response": "card"}
+{"instruction": "Write the whole word. Clue: a wheeled basket for shopping. Fill in car_.", "response": "cart"}
+{"instruction": "Write the whole word. Clue: the opposite of hot. Fill in col_.", "response": "cold"}
+{"instruction": "Write the whole word. Clue: a young male horse. Fill in col_.", "response": "colt"}
+{"instruction": "Write the whole word. Clue: a large mammal that may hibernate. Fill in bea_.", "response": "bear"}
+{"instruction": "Write the whole word. Clue: an edible seed in a pod. Fill in bea_.", "response": "bean"}
+{"instruction": "Write the whole word. Clue: a small vessel on water. Fill in boa_.", "response": "boat"}
+{"instruction": "Write the whole word. Clue: a male pig. Fill in boa_.", "response": "boar"}
+{"instruction": "Write the whole word. Clue: a farm animal with a beard and horns. Fill in goa_.", "response": "goat"}
+{"instruction": "Write the whole word. Clue: the target in soccer. Fill in goa_.", "response": "goal"}
+{"instruction": "Write the whole word. Clue: an outer garment for winter. Fill in coa_.", "response": "coat"}
+{"instruction": "Write the whole word. Clue: a black rock burned for fuel. Fill in coa_.", "response": "coal"}
+{"instruction": "Write the whole word. Clue: a flower with a thorny stem. Fill in ros_.", "response": "rose"}
+{"instruction": "Write the whole word. Clue: pink like a blush. Fill in ros_.", "response": "rosy"}
+{"instruction": "Write the whole word. Clue: a band worn on a finger. Fill in rin_.", "response": "ring"}
+{"instruction": "Write the whole word. Clue: a place to skate on ice. Fill in rin_.", "response": "rink"}
+{"instruction": "Write the whole word. Clue: the body part containing the brain. Fill in hea_.", "response": "head"}
+{"instruction": "Write the whole word. Clue: thermal energy in transfer. Fill in hea_.", "response": "heat"}
+{"instruction": "Write the whole word. Clue: strands growing on the scalp. Fill in hai_.", "response": "hair"}
+{"instruction": "Write the whole word. Clue: small balls of ice falling from the sky. Fill in hai_.", "response": "hail"}
+{"instruction": "Write the whole word. Clue: a route for cars. Fill in roa_.", "response": "road"}
+{"instruction": "Write the whole word. Clue: a lion's loud cry. Fill in roa_.", "response": "roar"}
+{"instruction": "Write the whole word. Clue: the material of tree trunks. Fill in woo_.", "response": "wood"}
+{"instruction": "Write the whole word. Clue: the fleece of a sheep. Fill in woo_.", "response": "wool"}
+{"instruction": "Write the whole word. Clue: a pale shade of red. Fill in pin_.", "response": "pink"}
+{"instruction": "Write the whole word. Clue: an evergreen tree with needles. Fill in pin_.", "response": "pine"}
+{"instruction": "Write the whole word. Clue: a moving ridge on water. Fill in wav_.", "response": "wave"}
+{"instruction": "Write the whole word. Clue: having a series of curves. Fill in wav_.", "response": "wavy"}
+{"instruction": "Write the whole word. Clue: a bird that quacks. Fill in duc_.", "response": "duck"}
+{"instruction": "Write the whole word. Clue: a tube carrying air. Fill in duc_.", "response": "duct"}
+{"instruction": "Write the whole word. Clue: an arm or a leg. Fill in lim_.", "response": "limb"}
+{"instruction": "Write the whole word. Clue: a small green citrus fruit. Fill in lim_.", "response": "lime"}
+{"instruction": "Write the whole word. Clue: a grain that grows into a plant. Fill in see_.", "response": "seed"}
+{"instruction": "Write the whole word. Clue: to search for. Fill in see_.", "response": "seek"}
+{"instruction": "Write the whole word. Clue: animal flesh used as food. Fill in mea_.", "response": "meat"}
+{"instruction": "Write the whole word. Clue: breakfast or dinner. Fill in mea_.", "response": "meal"}
+{"instruction": "Write the whole word. Clue: a place to sit. Fill in sea_.", "response": "seat"}
+{"instruction": "Write the whole word. Clue: a marine mammal with flippers. Fill in sea_.", "response": "seal"}
+{"instruction": "Write the whole word. Clue: a device opened by a key. Fill in loc_.", "response": "lock"}
+{"instruction": "Write the whole word. Clue: a Scottish lake. Fill in loc_.", "response": "loch"}
+{"instruction": "Write the whole word. Clue: a baby sheep. Fill in lam_.", "response": "lamb"}
+{"instruction": "Write the whole word. Clue: a light on a bedside table. Fill in lam_.", "response": "lamp"}
+{"instruction": "Write the whole word. Clue: the plural of foot. Fill in fee_.", "response": "feet"}
+{"instruction": "Write the whole word. Clue: to sense by touch. Fill in fee_.", "response": "feel"}
+{"instruction": "Write the whole word. Clue: to understand written words. Fill in rea_.", "response": "read"}
+{"instruction": "Write the whole word. Clue: the opposite of imaginary. Fill in rea_.", "response": "real"}
+{"instruction": "Write the whole word. Clue: a place to deposit money. Fill in ban_.", "response": "bank"}
+{"instruction": "Write the whole word. Clue: a group of musicians. Fill in ban_.", "response": "band"}
+{"instruction": "Write the whole word. Clue: a public green space in a city. Fill in par_.", "response": "park"}
+{"instruction": "Write the whole word. Clue: a piece of a whole. Fill in par_.", "response": "part"}
+{"instruction": "Write the whole word. Clue: the opposite of shallow. Fill in dee_.", "response": "deep"}
+{"instruction": "Write the whole word. Clue: a wild animal with antlers. Fill in dee_.", "response": "deer"}
+{"instruction": "Use this hint: a pet that meows. Write the complete word: ca_.", "response": "cat"}
+{"instruction": "Use this hint: a vehicle such as a sedan or coupe. Write the complete word: ca_.", "response": "car"}
+{"instruction": "Use this hint: a pet that barks. Write the complete word: do_.", "response": "dog"}
+{"instruction": "Use this hint: a tiny round mark. Write the complete word: do_.", "response": "dot"}
+{"instruction": "Use this hint: the star Earth orbits. Write the complete word: su_.", "response": "sun"}
+{"instruction": "Use this hint: the result of addition. Write the complete word: su_.", "response": "sum"}
+{"instruction": "Use this hint: a tool for writing with ink. Write the complete word: pe_.", "response": "pen"}
+{"instruction": "Use this hint: an animal kept for company. Write the complete word: pe_.", "response": "pet"}
+{"instruction": "Use this hint: a wild canine with a bushy tail. Write the complete word: fo_.", "response": "fox"}
+{"instruction": "Use this hint: a cloud near the ground. Write the complete word: fo_.", "response": "fog"}
+{"instruction": "Use this hint: a drawing of roads and places. Write the complete word: ma_.", "response": "map"}
+{"instruction": "Use this hint: a small rug at a door. Write the complete word: ma_.", "response": "mat"}
+{"instruction": "Use this hint: a small drinking vessel. Write the complete word: cu_.", "response": "cup"}
+{"instruction": "Use this hint: a young bear. Write the complete word: cu_.", "response": "cub"}
+{"instruction": "Use this hint: furniture for sleeping. Write the complete word: be_.", "response": "bed"}
+{"instruction": "Use this hint: an insect that makes honey. Write the complete word: be_.", "response": "bee"}
+{"instruction": "Use this hint: a head covering with a brim. Write the complete word: ha_.", "response": "hat"}
+{"instruction": "Use this hint: meat from a pig's hind leg. Write the complete word: ha_.", "response": "ham"}
+{"instruction": "Use this hint: a farm animal that oinks. Write the complete word: pi_.", "response": "pig"}
+{"instruction": "Use this hint: a thin sharp fastener. Write the complete word: pi_.", "response": "pin"}
+{"instruction": "Use this hint: a cardboard container. Write the complete word: bo_.", "response": "box"}
+{"instruction": "Use this hint: a weapon for shooting arrows. Write the complete word: bo_.", "response": "bow"}
+{"instruction": "Use this hint: a fruit that grows on a ficus tree. Write the complete word: fi_.", "response": "fig"}
+{"instruction": "Use this hint: a fish's swimming appendage. Write the complete word: fi_.", "response": "fin"}
+{"instruction": "Use this hint: a female chicken. Write the complete word: he_.", "response": "hen"}
+{"instruction": "Use this hint: a folded sewn edge of cloth. Write the complete word: he_.", "response": "hem"}
+{"instruction": "Use this hint: the upper or lower edge of the mouth. Write the complete word: li_.", "response": "lip"}
+{"instruction": "Use this hint: a cover for a jar. Write the complete word: li_.", "response": "lid"}
+{"instruction": "Use this hint: a glass container for jam. Write the complete word: ja_.", "response": "jar"}
+{"instruction": "Use this hint: a sweet fruit spread. Write the complete word: ja_.", "response": "jam"}
+{"instruction": "Use this hint: a mesh for catching fish. Write the complete word: ne_.", "response": "net"}
+{"instruction": "Use this hint: the opposite of old. Write the complete word: ne_.", "response": "new"}
+{"instruction": "Use this hint: a night bird that hoots. Write the complete word: ow_.", "response": "owl"}
+{"instruction": "Use this hint: to be in debt. Write the complete word: ow_.", "response": "owe"}
+{"instruction": "Use this hint: a long-tailed rodent larger than a mouse. Write the complete word: ra_.", "response": "rat"}
+{"instruction": "Use this hint: a male sheep. Write the complete word: ra_.", "response": "ram"}
+{"instruction": "Use this hint: a large passenger road vehicle. Write the complete word: bu_.", "response": "bus"}
+{"instruction": "Use this hint: an error in a computer program. Write the complete word: bu_.", "response": "bug"}
+{"instruction": "Use this hint: a plaything for children. Write the complete word: to_.", "response": "toy"}
+{"instruction": "Use this hint: a digit on a foot. Write the complete word: to_.", "response": "toe"}
+{"instruction": "Use this hint: a covered road vehicle for deliveries. Write the complete word: va_.", "response": "van"}
+{"instruction": "Use this hint: a very large tub. Write the complete word: va_.", "response": "vat"}
+{"instruction": "Use this hint: a vessel for cooking soup. Write the complete word: po_.", "response": "pot"}
+{"instruction": "Use this hint: the sound of a bursting balloon. Write the complete word: po_.", "response": "pop"}
+{"instruction": "Use this hint: a flying mammal. Write the complete word: ba_.", "response": "bat"}
+{"instruction": "Use this hint: a sack for carrying things. Write the complete word: ba_.", "response": "bag"}
+{"instruction": "Use this hint: a farm animal that moos. Write the complete word: co_.", "response": "cow"}
+{"instruction": "Use this hint: a small folding bed. Write the complete word: co_.", "response": "cot"}
+{"instruction": "Use this hint: a chewy substance blown into bubbles. Write the complete word: gu_.", "response": "gum"}
+{"instruction": "Use this hint: a weapon that fires bullets. Write the complete word: gu_.", "response": "gun"}
+{"instruction": "Use this hint: a section of a felled tree trunk. Write the complete word: lo_.", "response": "log"}
+{"instruction": "Use this hint: the opposite of high. Write the complete word: lo_.", "response": "low"}
+{"instruction": "Use this hint: the liquid in a fountain pen. Write the complete word: in_.", "response": "ink"}
+{"instruction": "Use this hint: a small hotel. Write the complete word: in_.", "response": "inn"}
+{"instruction": "Use this hint: a large body of salt water. Write the complete word: se_.", "response": "sea"}
+{"instruction": "Use this hint: to join cloth with thread. Write the complete word: se_.", "response": "sew"}
+{"instruction": "Use this hint: a young dog. Write the complete word: pu_.", "response": "pup"}
+{"instruction": "Use this hint: a play on words. Write the complete word: pu_.", "response": "pun"}
+{"instruction": "Use this hint: an edible starchy tuber. Write the complete word: ya_.", "response": "yam"}
+{"instruction": "Use this hint: a shaggy animal from Tibet. Write the complete word: ya_.", "response": "yak"}
+{"instruction": "Use this hint: a limb between shoulder and wrist. Write the complete word: ar_.", "response": "arm"}
+{"instruction": "Use this hint: painting and sculpture together. Write the complete word: ar_.", "response": "art"}
+{"instruction": "Use this hint: to make a hole with a shovel. Write the complete word: di_.", "response": "dig"}
+{"instruction": "Use this hint: not very bright. Write the complete word: di_.", "response": "dim"}
+{"instruction": "Use this hint: the organ that senses sound. Write the complete word: ea_.", "response": "ear"}
+{"instruction": "Use this hint: to chew and swallow food. Write the complete word: ea_.", "response": "eat"}
+{"instruction": "Use this hint: a small insect with two wings. Write the complete word: fl_.", "response": "fly"}
+{"instruction": "Use this hint: a viral illness with fever and body aches. Write the complete word: fl_.", "response": "flu"}
+{"instruction": "Use this hint: enjoyment or amusement. Write the complete word: fu_.", "response": "fun"}
+{"instruction": "Use this hint: the soft hair of an animal. Write the complete word: fu_.", "response": "fur"}
+{"instruction": "Use this hint: a space between two things. Write the complete word: ga_.", "response": "gap"}
+{"instruction": "Use this hint: a state of matter like air. Write the complete word: ga_.", "response": "gas"}
+{"instruction": "Use this hint: the opposite of miss in target practice. Write the complete word: hi_.", "response": "hit"}
+{"instruction": "Use this hint: the joint between thigh and pelvis. Write the complete word: hi_.", "response": "hip"}
+{"instruction": "Use this hint: an embrace. Write the complete word: hu_.", "response": "hug"}
+{"instruction": "Use this hint: a small simple shelter. Write the complete word: hu_.", "response": "hut"}
+{"instruction": "Use this hint: paid employment. Write the complete word: jo_.", "response": "job"}
+{"instruction": "Use this hint: great happiness. Write the complete word: jo_.", "response": "joy"}
+{"instruction": "Use this hint: a room for science experiments. Write the complete word: la_.", "response": "lab"}
+{"instruction": "Use this hint: one circuit of a running track. Write the complete word: la_.", "response": "lap"}
+{"instruction": "Use this hint: a tree that grows acorns. Write the complete word: oa_.", "response": "oak"}
+{"instruction": "Use this hint: a pole for rowing a boat. Write the complete word: oa_.", "response": "oar"}
+{"instruction": "Use this hint: the opposite of happy. Write the complete word: sa_.", "response": "sad"}
+{"instruction": "Use this hint: a tool with teeth for cutting wood. Write the complete word: sa_.", "response": "saw"}
+{"instruction": "Use this hint: a band worn around the neck with a suit. Write the complete word: ti_.", "response": "tie"}
+{"instruction": "Use this hint: the metal with symbol Sn. Write the complete word: ti_.", "response": "tin"}
+{"instruction": "Use this hint: to move faster than a walk on foot. Write the complete word: ru_.", "response": "run"}
+{"instruction": "Use this hint: a small carpet. Write the complete word: ru_.", "response": "rug"}
+{"instruction": "Use this hint: the opposite of lose. Write the complete word: wi_.", "response": "win"}
+{"instruction": "Use this hint: a covering of artificial hair. Write the complete word: wi_.", "response": "wig"}
+{"instruction": "Use this hint: a tool for unlocking a door. Write the complete word: ke_.", "response": "key"}
+{"instruction": "Use this hint: a small barrel. Write the complete word: ke_.", "response": "keg"}
+{"instruction": "Use this hint: frozen water. Write the complete word: ic_.", "response": "ice"}
+{"instruction": "Use this hint: covered in frozen water. Write the complete word: ic_.", "response": "icy"}
+{"instruction": "Use this hint: the opposite of night. Write the complete word: da_.", "response": "day"}
+{"instruction": "Use this hint: an informal word for father. Write the complete word: da_.", "response": "dad"}
+{"instruction": "Use this hint: the opposite of dry. Write the complete word: we_.", "response": "wet"}
+{"instruction": "Use this hint: a spider spins this. Write the complete word: we_.", "response": "web"}
+{"instruction": "Use this hint: a bound collection of pages. Write the complete word: boo_.", "response": "book"}
+{"instruction": "Use this hint: footwear that covers the ankle. Write the complete word: boo_.", "response": "boot"}
+{"instruction": "Use this hint: an aquatic animal with gills and fins. Write the complete word: fis_.", "response": "fish"}
+{"instruction": "Use this hint: a tightly closed hand. Write the complete word: fis_.", "response": "fist"}
+{"instruction": "Use this hint: the body part with fingers. Write the complete word: han_.", "response": "hand"}
+{"instruction": "Use this hint: to suspend from a hook. Write the complete word: han_.", "response": "hang"}
+{"instruction": "Use this hint: a distant sun in the sky. Write the complete word: sta_.", "response": "star"}
+{"instruction": "Use this hint: the opposite of leave. Write the complete word: sta_.", "response": "stay"}
+{"instruction": "Use this hint: a hinged entrance to a room. Write the complete word: doo_.", "response": "door"}
+{"instruction": "Use this hint: a terrible fate. Write the complete word: doo_.", "response": "doom"}
+{"instruction": "Use this hint: a greeting sent on a birthday. Write the complete word: car_.", "response": "card"}
+{"instruction": "Use this hint: a wheeled basket for shopping. Write the complete word: car_.", "response": "cart"}
+{"instruction": "Use this hint: the opposite of hot. Write the complete word: col_.", "response": "cold"}
+{"instruction": "Use this hint: a young male horse. Write the complete word: col_.", "response": "colt"}
+{"instruction": "Use this hint: a large mammal that may hibernate. Write the complete word: bea_.", "response": "bear"}
+{"instruction": "Use this hint: an edible seed in a pod. Write the complete word: bea_.", "response": "bean"}
+{"instruction": "Use this hint: a small vessel on water. Write the complete word: boa_.", "response": "boat"}
+{"instruction": "Use this hint: a male pig. Write the complete word: boa_.", "response": "boar"}
+{"instruction": "Use this hint: a farm animal with a beard and horns. Write the complete word: goa_.", "response": "goat"}
+{"instruction": "Use this hint: the target in soccer. Write the complete word: goa_.", "response": "goal"}
+{"instruction": "Use this hint: an outer garment for winter. Write the complete word: coa_.", "response": "coat"}
+{"instruction": "Use this hint: a black rock burned for fuel. Write the complete word: coa_.", "response": "coal"}
+{"instruction": "Use this hint: a flower with a thorny stem. Write the complete word: ros_.", "response": "rose"}
+{"instruction": "Use this hint: pink like a blush. Write the complete word: ros_.", "response": "rosy"}
+{"instruction": "Use this hint: a band worn on a finger. Write the complete word: rin_.", "response": "ring"}
+{"instruction": "Use this hint: a place to skate on ice. Write the complete word: rin_.", "response": "rink"}
+{"instruction": "Use this hint: the body part containing the brain. Write the complete word: hea_.", "response": "head"}
+{"instruction": "Use this hint: thermal energy in transfer. Write the complete word: hea_.", "response": "heat"}
+{"instruction": "Use this hint: strands growing on the scalp. Write the complete word: hai_.", "response": "hair"}
+{"instruction": "Use this hint: small balls of ice falling from the sky. Write the complete word: hai_.", "response": "hail"}
+{"instruction": "Use this hint: a route for cars. Write the complete word: roa_.", "response": "road"}
+{"instruction": "Use this hint: a lion's loud cry. Write the complete word: roa_.", "response": "roar"}
+{"instruction": "Use this hint: the material of tree trunks. Write the complete word: woo_.", "response": "wood"}
+{"instruction": "Use this hint: the fleece of a sheep. Write the complete word: woo_.", "response": "wool"}
+{"instruction": "Use this hint: a pale shade of red. Write the complete word: pin_.", "response": "pink"}
+{"instruction": "Use this hint: an evergreen tree with needles. Write the complete word: pin_.", "response": "pine"}
+{"instruction": "Use this hint: a moving ridge on water. Write the complete word: wav_.", "response": "wave"}
+{"instruction": "Use this hint: having a series of curves. Write the complete word: wav_.", "response": "wavy"}
+{"instruction": "Use this hint: a bird that quacks. Write the complete word: duc_.", "response": "duck"}
+{"instruction": "Use this hint: a tube carrying air. Write the complete word: duc_.", "response": "duct"}
+{"instruction": "Use this hint: an arm or a leg. Write the complete word: lim_.", "response": "limb"}
+{"instruction": "Use this hint: a small green citrus fruit. Write the complete word: lim_.", "response": "lime"}
+{"instruction": "Use this hint: a grain that grows into a plant. Write the complete word: see_.", "response": "seed"}
+{"instruction": "Use this hint: to search for. Write the complete word: see_.", "response": "seek"}
+{"instruction": "Use this hint: animal flesh used as food. Write the complete word: mea_.", "response": "meat"}
+{"instruction": "Use this hint: breakfast or dinner. Write the complete word: mea_.", "response": "meal"}
+{"instruction": "Use this hint: a place to sit. Write the complete word: sea_.", "response": "seat"}
+{"instruction": "Use this hint: a marine mammal with flippers. Write the complete word: sea_.", "response": "seal"}
+{"instruction": "Use this hint: a device opened by a key. Write the complete word: loc_.", "response": "lock"}
+{"instruction": "Use this hint: a Scottish lake. Write the complete word: loc_.", "response": "loch"}
+{"instruction": "Use this hint: a baby sheep. Write the complete word: lam_.", "response": "lamb"}
+{"instruction": "Use this hint: a light on a bedside table. Write the complete word: lam_.", "response": "lamp"}
+{"instruction": "Use this hint: the plural of foot. Write the complete word: fee_.", "response": "feet"}
+{"instruction": "Use this hint: to sense by touch. Write the complete word: fee_.", "response": "feel"}
+{"instruction": "Use this hint: to understand written words. Write the complete word: rea_.", "response": "read"}
+{"instruction": "Use this hint: the opposite of imaginary. Write the complete word: rea_.", "response": "real"}
+{"instruction": "Use this hint: a place to deposit money. Write the complete word: ban_.", "response": "bank"}
+{"instruction": "Use this hint: a group of musicians. Write the complete word: ban_.", "response": "band"}
+{"instruction": "Use this hint: a public green space in a city. Write the complete word: par_.", "response": "park"}
+{"instruction": "Use this hint: a piece of a whole. Write the complete word: par_.", "response": "part"}
+{"instruction": "Use this hint: the opposite of shallow. Write the complete word: dee_.", "response": "deep"}
+{"instruction": "Use this hint: a wild animal with antlers. Write the complete word: dee_.", "response": "deer"}
+{"instruction": "Write the whole word. Clue: a chicken that lays eggs. Fill in he_.", "response": "hen"}
+{"instruction": "Write the whole word. Clue: the stitched bottom edge of a skirt. Fill in he_.", "response": "hem"}
+{"instruction": "Write the whole word. Clue: a rodent with a long bare tail. Fill in ra_.", "response": "rat"}
+{"instruction": "Write the whole word. Clue: the male of a ewe. Fill in ra_.", "response": "ram"}
+{"instruction": "Write the whole word. Clue: something chewed but not swallowed. Fill in gu_.", "response": "gum"}
+{"instruction": "Write the whole word. Clue: a pistol is one. Fill in gu_.", "response": "gun"}
+{"instruction": "Write the whole word. Clue: a tropical root vegetable. Fill in ya_.", "response": "yam"}
+{"instruction": "Write the whole word. Clue: a long-haired Himalayan bovine. Fill in ya_.", "response": "yak"}
+{"instruction": "Write the whole word. Clue: something enjoyable. Fill in fu_.", "response": "fun"}
+{"instruction": "Write the whole word. Clue: a coat of animal hair. Fill in fu_.", "response": "fur"}
+{"instruction": "Write the whole word. Clue: work you do for pay. Fill in jo_.", "response": "job"}
+{"instruction": "Write the whole word. Clue: a feeling of delight. Fill in jo_.", "response": "joy"}
+{"instruction": "Write the whole word. Clue: a room where chemists work. Fill in la_.", "response": "lab"}
+{"instruction": "Write the whole word. Clue: one trip around a racetrack. Fill in la_.", "response": "lap"}
+{"instruction": "Write the whole word. Clue: a game with equal scores. Fill in ti_.", "response": "tie"}
+{"instruction": "Write the whole word. Clue: a metal can for food. Fill in ti_.", "response": "tin"}
+{"instruction": "Write the whole word. Clue: to move on foot at racing speed. Fill in ru_.", "response": "run"}
+{"instruction": "Write the whole word. Clue: a movable floor covering. Fill in ru_.", "response": "rug"}
+{"instruction": "Write the whole word. Clue: a metal object that opens a lock. Fill in ke_.", "response": "key"}
+{"instruction": "Write the whole word. Clue: a small cask. Fill in ke_.", "response": "keg"}
+{"instruction": "Write the whole word. Clue: water in solid form. Fill in ic_.", "response": "ice"}
+{"instruction": "Write the whole word. Clue: slippery with frost. Fill in ic_.", "response": "icy"}
+{"instruction": "Write the whole word. Clue: the part at the end of the wrist. Fill in han_.", "response": "hand"}
+{"instruction": "Write the whole word. Clue: to put a coat on a peg. Fill in han_.", "response": "hang"}
+{"instruction": "Write the whole word. Clue: a small craft with oars. Fill in boa_.", "response": "boat"}
+{"instruction": "Write the whole word. Clue: a wild pig with tusks. Fill in boa_.", "response": "boar"}
+{"instruction": "Write the whole word. Clue: a fragrant flower often given on Valentine's Day. Fill in ros_.", "response": "rose"}
+{"instruction": "Write the whole word. Clue: pink and healthy in color. Fill in ros_.", "response": "rosy"}
+{"instruction": "Write the whole word. Clue: the part above the neck. Fill in hea_.", "response": "head"}
+{"instruction": "Write the whole word. Clue: warmth from a fire. Fill in hea_.", "response": "heat"}
+{"instruction": "Write the whole word. Clue: a water bird that quacks. Fill in duc_.", "response": "duck"}
+{"instruction": "Write the whole word. Clue: a channel for air in a building. Fill in duc_.", "response": "duct"}
+{"instruction": "Write the whole word. Clue: the part of a plant that sprouts. Fill in see_.", "response": "seed"}
+{"instruction": "Write the whole word. Clue: to try to find. Fill in see_.", "response": "seek"}
+{"instruction": "Write the whole word. Clue: beef and pork are types of this. Fill in mea_.", "response": "meat"}
+{"instruction": "Write the whole word. Clue: lunch is one. Fill in mea_.", "response": "meal"}
+{"instruction": "Write the whole word. Clue: a place on a bus to sit. Fill in sea_.", "response": "seat"}
+{"instruction": "Write the whole word. Clue: a whiskered marine mammal. Fill in sea_.", "response": "seal"}
+{"instruction": "Write the whole word. Clue: a young sheep. Fill in lam_.", "response": "lamb"}
+{"instruction": "Write the whole word. Clue: a device that lights a desk. Fill in lam_.", "response": "lamp"}
+{"instruction": "Write the whole word. Clue: to pull along the ground. Fill in dra_.", "response": "drag"}
+{"instruction": "Write the whole word. Clue: to sketch a picture. Fill in dra_.", "response": "draw"}
+{"instruction": "Write the whole word. Clue: the opposite of small. Fill in bi_.", "response": "big"}
+{"instruction": "Write the whole word. Clue: a binary digit. Fill in bi_.", "response": "bit"}
+{"instruction": "Write the whole word. Clue: wet sticky soil. Fill in mu_.", "response": "mud"}
+{"instruction": "Write the whole word. Clue: a large cup with a handle. Fill in mu_.", "response": "mug"}
+{"instruction": "Write the whole word. Clue: a device that blows air. Fill in fa_.", "response": "fan"}
+{"instruction": "Write the whole word. Clue: a nutrient found in butter. Fill in fa_.", "response": "fat"}
+{"instruction": "Write the whole word. Clue: a faucet. Fill in ta_.", "response": "tap"}
+{"instruction": "Write the whole word. Clue: a small label. Fill in ta_.", "response": "tag"}
+{"instruction": "Write the whole word. Clue: water falling from clouds. Fill in rai_.", "response": "rain"}
+{"instruction": "Write the whole word. Clue: a steel bar under train wheels. Fill in rai_.", "response": "rail"}
+{"instruction": "Write the whole word. Clue: Earth's natural satellite. Fill in moo_.", "response": "moon"}
+{"instruction": "Write the whole word. Clue: a temporary state of mind. Fill in moo_.", "response": "mood"}
+{"instruction": "Write the whole word. Clue: a white drink from a cow. Fill in mil_.", "response": "milk"}
+{"instruction": "Write the whole word. Clue: a building where grain is ground. Fill in mil_.", "response": "mill"}
+{"instruction": "Write the whole word. Clue: moving air outdoors. Fill in win_.", "response": "wind"}
+{"instruction": "Write the whole word. Clue: a bird's limb for flying. Fill in win_.", "response": "wing"}
+{"instruction": "Write the whole word. Clue: a flat green part of a plant. Fill in lea_.", "response": "leaf"}
+{"instruction": "Write the whole word. Clue: to tilt to one side. Fill in lea_.", "response": "lean"}
+{"instruction": "Write the whole word. Clue: tiny grains on a beach. Fill in san_.", "response": "sand"}
+{"instruction": "Write the whole word. Clue: the past tense of sing. Fill in san_.", "response": "sang"}
+{"instruction": "Write the whole word. Clue: a metal instrument that rings. Fill in bel_.", "response": "bell"}
+{"instruction": "Write the whole word. Clue: a strap worn around the waist. Fill in bel_.", "response": "belt"}
+{"instruction": "Write the whole word. Clue: a fruit narrow at the stem. Fill in pea_.", "response": "pear"}
+{"instruction": "Write the whole word. Clue: the highest point of a mountain. Fill in pea_.", "response": "peak"}
+{"instruction": "Write the whole word. Clue: a utensil with prongs. Fill in for_.", "response": "fork"}
+{"instruction": "Write the whole word. Clue: a military stronghold. Fill in for_.", "response": "fort"}
+{"instruction": "Write the whole word. Clue: a large vessel at sea. Fill in shi_.", "response": "ship"}
+{"instruction": "Write the whole word. Clue: the front of the lower leg. Fill in shi_.", "response": "shin"}
+{"instruction": "Write the whole word. Clue: to leave in water. Fill in soa_.", "response": "soak"}
+{"instruction": "Write the whole word. Clue: a bar used for washing. Fill in soa_.", "response": "soap"}
+{"instruction": "Write the whole word. Clue: letters delivered by a postal worker. Fill in mai_.", "response": "mail"}
+{"instruction": "Write the whole word. Clue: most important. Fill in mai_.", "response": "main"}
+{"instruction": "Write the whole word. Clue: a small rise in the land. Fill in hil_.", "response": "hill"}
+{"instruction": "Write the whole word. Clue: the handle of a sword. Fill in hil_.", "response": "hilt"}
+{"instruction": "Write the whole word. Clue: a grain used in sushi. Fill in ric_.", "response": "rice"}
+{"instruction": "Write the whole word. Clue: the opposite of poor. Fill in ric_.", "response": "rich"}
+{"instruction": "Write the whole word. Clue: a feeling of physical hurt. Fill in pai_.", "response": "pain"}
+{"instruction": "Write the whole word. Clue: a set of two. Fill in pai_.", "response": "pair"}
+{"instruction": "Copy this: owl", "response": "owl"}
+{"instruction": "Copy this: band", "response": "band"}
+{"instruction": "Copy this: oar", "response": "oar"}
+{"instruction": "Copy this: win", "response": "win"}
+{"instruction": "Copy this: gum", "response": "gum"}
+{"instruction": "Copy this: ear", "response": "ear"}
+{"instruction": "Copy this: feel", "response": "feel"}
+{"instruction": "Copy this: lamp", "response": "lamp"}
+{"instruction": "Copy this: job", "response": "job"}
+{"instruction": "Copy this: flu", "response": "flu"}
+{"instruction": "Copy this: goal", "response": "goal"}
+{"instruction": "Copy this: low", "response": "low"}
+{"instruction": "Copy this: map", "response": "map"}
+{"instruction": "Copy this: bug", "response": "bug"}
+{"instruction": "Copy this: ham", "response": "ham"}
+{"instruction": "Copy this: deer", "response": "deer"}
+{"instruction": "Copy this: vat", "response": "vat"}
+{"instruction": "Copy this: web", "response": "web"}
+{"instruction": "Copy this: wood", "response": "wood"}
+{"instruction": "Copy this: keg", "response": "keg"}
+{"instruction": "Copy this: lid", "response": "lid"}
+{"instruction": "Copy this: star", "response": "star"}
+{"instruction": "Copy this: card", "response": "card"}
+{"instruction": "Copy this: bean", "response": "bean"}
+{"instruction": "Copy this: cow", "response": "cow"}
+{"instruction": "Copy this: fin", "response": "fin"}
+{"instruction": "Copy this: coat", "response": "coat"}
+{"instruction": "Copy this: cup", "response": "cup"}
+{"instruction": "Copy this: rug", "response": "rug"}
+{"instruction": "Copy this: bow", "response": "bow"}
+{"instruction": "Copy this: seed", "response": "seed"}
+{"instruction": "Copy this: eat", "response": "eat"}
+{"instruction": "Copy this: cot", "response": "cot"}
+{"instruction": "Copy this: roar", "response": "roar"}
+{"instruction": "Copy this: sun", "response": "sun"}
+{"instruction": "Copy this: gap", "response": "gap"}
+{"instruction": "Copy this: fox", "response": "fox"}
+{"instruction": "Copy this: car", "response": "car"}
+{"instruction": "Copy this: boar", "response": "boar"}
+{"instruction": "Copy this: day", "response": "day"}
+{"instruction": "Write it as given: owl", "response": "owl"}
+{"instruction": "Write it as given: band", "response": "band"}
+{"instruction": "Write it as given: oar", "response": "oar"}
+{"instruction": "Write it as given: win", "response": "win"}
+{"instruction": "Write it as given: gum", "response": "gum"}
+{"instruction": "Write it as given: ear", "response": "ear"}
+{"instruction": "Write it as given: feel", "response": "feel"}
+{"instruction": "Write it as given: lamp", "response": "lamp"}
+{"instruction": "Write it as given: job", "response": "job"}
+{"instruction": "Write it as given: flu", "response": "flu"}
+{"instruction": "Write it as given: goal", "response": "goal"}
+{"instruction": "Write it as given: low", "response": "low"}
+{"instruction": "Write it as given: map", "response": "map"}
+{"instruction": "Write it as given: bug", "response": "bug"}
+{"instruction": "Write it as given: ham", "response": "ham"}
+{"instruction": "Write it as given: deer", "response": "deer"}
+{"instruction": "Write it as given: vat", "response": "vat"}
+{"instruction": "Write it as given: web", "response": "web"}
+{"instruction": "Write it as given: wood", "response": "wood"}
+{"instruction": "Write it as given: keg", "response": "keg"}
+{"instruction": "Write it as given: lid", "response": "lid"}
+{"instruction": "Write it as given: star", "response": "star"}
+{"instruction": "Write it as given: card", "response": "card"}
+{"instruction": "Write it as given: bean", "response": "bean"}
+{"instruction": "Write it as given: cow", "response": "cow"}
+{"instruction": "Write it as given: fin", "response": "fin"}
+{"instruction": "Write it as given: coat", "response": "coat"}
+{"instruction": "Write it as given: cup", "response": "cup"}
+{"instruction": "Write it as given: rug", "response": "rug"}
+{"instruction": "Write it as given: bow", "response": "bow"}
+{"instruction": "Write it as given: seed", "response": "seed"}
+{"instruction": "Write it as given: eat", "response": "eat"}
+{"instruction": "Write it as given: cot", "response": "cot"}
+{"instruction": "Write it as given: roar", "response": "roar"}
+{"instruction": "Write it as given: sun", "response": "sun"}
+{"instruction": "Write it as given: gap", "response": "gap"}
+{"instruction": "Write it as given: fox", "response": "fox"}
+{"instruction": "Write it as given: car", "response": "car"}
+{"instruction": "Write it as given: boar", "response": "boar"}
+{"instruction": "Write it as given: day", "response": "day"}
+{"instruction": "Copy this: drag", "response": "drag"}
+{"instruction": "Copy this: draw", "response": "draw"}
+{"instruction": "Copy this: big", "response": "big"}
+{"instruction": "Copy this: bit", "response": "bit"}
+{"instruction": "Copy this: mud", "response": "mud"}
+{"instruction": "Copy this: mug", "response": "mug"}
+{"instruction": "Copy this: fan", "response": "fan"}
+{"instruction": "Copy this: fat", "response": "fat"}
+{"instruction": "Copy this: tap", "response": "tap"}
+{"instruction": "Copy this: tag", "response": "tag"}
+{"instruction": "Copy this: rain", "response": "rain"}
+{"instruction": "Copy this: rail", "response": "rail"}
+{"instruction": "Copy this: moon", "response": "moon"}
+{"instruction": "Copy this: mood", "response": "mood"}
+{"instruction": "Copy this: milk", "response": "milk"}
+{"instruction": "Copy this: mill", "response": "mill"}
+{"instruction": "Copy this: wind", "response": "wind"}
+{"instruction": "Copy this: wing", "response": "wing"}
+{"instruction": "Copy this: leaf", "response": "leaf"}
+{"instruction": "Copy this: lean", "response": "lean"}
+{"instruction": "Copy this: sand", "response": "sand"}
+{"instruction": "Copy this: sang", "response": "sang"}
+{"instruction": "Copy this: bell", "response": "bell"}
+{"instruction": "Copy this: belt", "response": "belt"}
+{"instruction": "Copy this: pear", "response": "pear"}
+{"instruction": "Copy this: peak", "response": "peak"}
+{"instruction": "Copy this: fork", "response": "fork"}
+{"instruction": "Copy this: fort", "response": "fort"}
+{"instruction": "Copy this: ship", "response": "ship"}
+{"instruction": "Copy this: shin", "response": "shin"}
+{"instruction": "Copy this: soak", "response": "soak"}
+{"instruction": "Copy this: soap", "response": "soap"}
+{"instruction": "Copy this: mail", "response": "mail"}
+{"instruction": "Copy this: main", "response": "main"}
+{"instruction": "Copy this: hill", "response": "hill"}
+{"instruction": "Copy this: hilt", "response": "hilt"}
+{"instruction": "Copy this: rice", "response": "rice"}
+{"instruction": "Copy this: rich", "response": "rich"}
+{"instruction": "Copy this: pain", "response": "pain"}
+{"instruction": "Copy this: pair", "response": "pair"}
+{"instruction": "The cup is red. What color is it?", "response": "red"}
+{"instruction": "The hat is blue. What color is it?", "response": "blue"}
+{"instruction": "The box is green. What color is it?", "response": "green"}
+{"instruction": "The bag is pink. What color is it?", "response": "pink"}
+{"instruction": "The pen is black. What color is it?", "response": "black"}
+{"instruction": "The toy is white. What color is it?", "response": "white"}
+{"instruction": "The sock is gold. What color is it?", "response": "gold"}
+{"instruction": "The ball is gray. What color is it?", "response": "gray"}
+{"instruction": "The coat is brown. What color is it?", "response": "brown"}
+{"instruction": "The flag is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The plate is red. What color is it?", "response": "red"}
+{"instruction": "The bowl is blue. What color is it?", "response": "blue"}
+{"instruction": "The shoe is green. What color is it?", "response": "green"}
+{"instruction": "The shirt is pink. What color is it?", "response": "pink"}
+{"instruction": "The lamp is black. What color is it?", "response": "black"}
+{"instruction": "The key is white. What color is it?", "response": "white"}
+{"instruction": "The button is gold. What color is it?", "response": "gold"}
+{"instruction": "The drum is gray. What color is it?", "response": "gray"}
+{"instruction": "The cap is brown. What color is it?", "response": "brown"}
+{"instruction": "The jar is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The dress is red. What color is it?", "response": "red"}
+{"instruction": "The clock is blue. What color is it?", "response": "blue"}
+{"instruction": "The glove is green. What color is it?", "response": "green"}
+{"instruction": "The scarf is pink. What color is it?", "response": "pink"}
+{"instruction": "The pillow is black. What color is it?", "response": "black"}
+{"instruction": "The vase is white. What color is it?", "response": "white"}
+{"instruction": "The doll is gold. What color is it?", "response": "gold"}
+{"instruction": "The spoon is gray. What color is it?", "response": "gray"}
+{"instruction": "The ribbon is brown. What color is it?", "response": "brown"}
+{"instruction": "The folder is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The brush is red. What color is it?", "response": "red"}
+{"instruction": "The bucket is blue. What color is it?", "response": "blue"}
+{"instruction": "The pencil is green. What color is it?", "response": "green"}
+{"instruction": "The basket is pink. What color is it?", "response": "pink"}
+{"instruction": "The candle is black. What color is it?", "response": "black"}
+{"instruction": "The comb is white. What color is it?", "response": "white"}
+{"instruction": "The pot is gold. What color is it?", "response": "gold"}
+{"instruction": "The towel is gray. What color is it?", "response": "gray"}
+{"instruction": "The lid is brown. What color is it?", "response": "brown"}
+{"instruction": "The coin is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The card is red. What color is it?", "response": "red"}
+{"instruction": "The notebook is blue. What color is it?", "response": "blue"}
+{"instruction": "The pouch is green. What color is it?", "response": "green"}
+{"instruction": "The flute is pink. What color is it?", "response": "pink"}
+{"instruction": "The watch is black. What color is it?", "response": "black"}
+{"instruction": "The marble is white. What color is it?", "response": "white"}
+{"instruction": "The napkin is gold. What color is it?", "response": "gold"}
+{"instruction": "The block is gray. What color is it?", "response": "gray"}
+{"instruction": "The bottle is brown. What color is it?", "response": "brown"}
+{"instruction": "The crayon is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The cup is blue. What color is it?", "response": "blue"}
+{"instruction": "The hat is green. What color is it?", "response": "green"}
+{"instruction": "The box is pink. What color is it?", "response": "pink"}
+{"instruction": "The bag is black. What color is it?", "response": "black"}
+{"instruction": "The pen is white. What color is it?", "response": "white"}
+{"instruction": "The toy is gold. What color is it?", "response": "gold"}
+{"instruction": "The sock is gray. What color is it?", "response": "gray"}
+{"instruction": "The ball is brown. What color is it?", "response": "brown"}
+{"instruction": "The coat is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The flag is red. What color is it?", "response": "red"}
+{"instruction": "The plate is blue. What color is it?", "response": "blue"}
+{"instruction": "The bowl is green. What color is it?", "response": "green"}
+{"instruction": "The shoe is pink. What color is it?", "response": "pink"}
+{"instruction": "The shirt is black. What color is it?", "response": "black"}
+{"instruction": "The lamp is white. What color is it?", "response": "white"}
+{"instruction": "The key is gold. What color is it?", "response": "gold"}
+{"instruction": "The button is gray. What color is it?", "response": "gray"}
+{"instruction": "The drum is brown. What color is it?", "response": "brown"}
+{"instruction": "The cap is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The jar is red. What color is it?", "response": "red"}
+{"instruction": "The dress is blue. What color is it?", "response": "blue"}
+{"instruction": "The clock is green. What color is it?", "response": "green"}
+{"instruction": "The glove is pink. What color is it?", "response": "pink"}
+{"instruction": "The scarf is black. What color is it?", "response": "black"}
+{"instruction": "The pillow is white. What color is it?", "response": "white"}
+{"instruction": "The vase is gold. What color is it?", "response": "gold"}
+{"instruction": "The doll is gray. What color is it?", "response": "gray"}
+{"instruction": "The spoon is brown. What color is it?", "response": "brown"}
+{"instruction": "The ribbon is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The folder is red. What color is it?", "response": "red"}
+{"instruction": "The brush is blue. What color is it?", "response": "blue"}
+{"instruction": "The bucket is green. What color is it?", "response": "green"}
+{"instruction": "The pencil is pink. What color is it?", "response": "pink"}
+{"instruction": "The basket is black. What color is it?", "response": "black"}
+{"instruction": "The candle is white. What color is it?", "response": "white"}
+{"instruction": "The comb is gold. What color is it?", "response": "gold"}
+{"instruction": "The pot is gray. What color is it?", "response": "gray"}
+{"instruction": "The towel is brown. What color is it?", "response": "brown"}
+{"instruction": "The lid is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The coin is red. What color is it?", "response": "red"}
+{"instruction": "The card is blue. What color is it?", "response": "blue"}
+{"instruction": "The notebook is green. What color is it?", "response": "green"}
+{"instruction": "The pouch is pink. What color is it?", "response": "pink"}
+{"instruction": "The flute is black. What color is it?", "response": "black"}
+{"instruction": "The watch is white. What color is it?", "response": "white"}
+{"instruction": "The marble is gold. What color is it?", "response": "gold"}
+{"instruction": "The napkin is gray. What color is it?", "response": "gray"}
+{"instruction": "The block is brown. What color is it?", "response": "brown"}
+{"instruction": "The bottle is yellow. What color is it?", "response": "yellow"}
+{"instruction": "The crayon is red. What color is it?", "response": "red"}
+{"instruction": "The cup is on the table. What is it on?", "response": "table"}
+{"instruction": "The hat is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The box is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The bag is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The pen is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The toy is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The sock is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The ball is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The coat is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The flag is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The plate is on the table. What is it on?", "response": "table"}
+{"instruction": "The bowl is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The shoe is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The shirt is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The lamp is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The key is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The button is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The drum is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The cap is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The jar is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The dress is on the table. What is it on?", "response": "table"}
+{"instruction": "The clock is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The glove is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The scarf is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The pillow is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The vase is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The doll is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The spoon is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The ribbon is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The folder is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The brush is on the table. What is it on?", "response": "table"}
+{"instruction": "The bucket is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The pencil is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The basket is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The candle is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The comb is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The pot is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The towel is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The lid is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The coin is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The card is on the table. What is it on?", "response": "table"}
+{"instruction": "The notebook is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The pouch is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The flute is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The watch is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The marble is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The napkin is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The block is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The bottle is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The crayon is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The cup is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The hat is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The box is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The bag is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The pen is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The toy is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The sock is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The ball is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The coat is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The flag is on the table. What is it on?", "response": "table"}
+{"instruction": "The plate is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The bowl is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The shoe is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The shirt is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The lamp is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The key is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The button is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The drum is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The cap is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The jar is on the table. What is it on?", "response": "table"}
+{"instruction": "The dress is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The clock is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The glove is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The scarf is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The pillow is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The vase is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The doll is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The spoon is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The ribbon is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The folder is on the table. What is it on?", "response": "table"}
+{"instruction": "The brush is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The bucket is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The pencil is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The basket is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The candle is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The comb is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The pot is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The towel is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The lid is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The coin is on the table. What is it on?", "response": "table"}
+{"instruction": "The card is on the rug. What is it on?", "response": "rug"}
+{"instruction": "The notebook is on the bench. What is it on?", "response": "bench"}
+{"instruction": "The pouch is on the mat. What is it on?", "response": "mat"}
+{"instruction": "The flute is on the tray. What is it on?", "response": "tray"}
+{"instruction": "The watch is on the desk. What is it on?", "response": "desk"}
+{"instruction": "The marble is on the shelf. What is it on?", "response": "shelf"}
+{"instruction": "The napkin is on the bed. What is it on?", "response": "bed"}
+{"instruction": "The block is on the floor. What is it on?", "response": "floor"}
+{"instruction": "The bottle is on the chair. What is it on?", "response": "chair"}
+{"instruction": "The crayon is on the table. What is it on?", "response": "table"}
